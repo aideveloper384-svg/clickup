@@ -1,0 +1,1038 @@
+<!doctype html>
+<html>
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+		integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+		crossorigin="anonymous" referrerpolicy="no-referrer" />
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link
+		href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Handlee&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+		rel="stylesheet">
+	<link rel="icon" href="./favicon.ico.svg" type="image/x-icon">
+	<link href="./output.css" rel="stylesheet">
+	<title data-next-head="">ClickUp™ | The everything app for work</title>
+</head>
+
+<body>
+	<header class="w-full">
+		<nav class="flex items-center justify-between xl:px-[9rem] px-4 h-16 w-full">
+			<ul class="xs:hidden">
+				<li><img class="w-[6rem] pr-3" src="./logo-v3-clickup-light.svg" alt="logo"></li>
+			</ul>
+			<ul class="xs:flex items-center justify-between cursor-pointer hidden">
+				<li><img class="w-[6rem] pr-3" src="./logo-v3-clickup-light.svg" alt="logo"></li>
+				<li
+					class="text-gray-500 px-3 py-1.5 rounded-lg hover:bg-gray-200/60 font-semibold text-[15px] whitespace-nowrap">
+					Brain AI
+					<i class="text-[13px] text-gray-500 fa-solid fa-angle-down"></i>
+				</li>
+				<li
+					class="text-gray-500 px-3 py-1.5 rounded-lg hover:bg-gray-200/60 font-semibold text-[15px] whitespace-nowrap">
+					Product
+					<i class="text-[13px] text-gray-500 fa-solid fa-angle-down"></i>
+				</li>
+				<li
+					class="text-gray-500 px-3 py-1.5 rounded-lg hover:bg-gray-200/60 font-semibold text-[15px] whitespace-nowrap">
+					Solutions
+					<i class="text-[13px] text-gray-500 fa-solid fa-angle-down"></i>
+				</li>
+				<li
+					class="text-gray-500 px-3 py-1.5 rounded-lg hover:bg-gray-200/60 font-semibold text-[15px] whitespace-nowrap">
+					Resources
+					<i class="text-[13px] text-gray-500 fa-solid fa-angle-down"></i>
+				</li>
+
+				<li
+					class="text-gray-500 px-3 py-1.5 rounded-lg hover:bg-gray-200/60 font-semibold text-[15px] whitespace-nowrap">
+					Pricing
+				</li>
+
+				<li
+					class="lg:block hidden text-gray-500 px-3 py-1.5 rounded-lg hover:bg-gray-200/60 font-semibold text-[15px] whitespace-nowrap">
+					Enterprise
+				</li>
+			</ul>
+
+			<ul class="flex items-center justify-between gap-[1rem] cursor-pointer">
+				<li
+					class="sm:block hidden text-gray-500 px-3 py-1.5 rounded-lg hover:bg-gray-200/60 font-semibold text-[15px] whitespace-nowrap">
+					Contact Sales</li>
+				<li
+					class="sm:block hidden text-black  bg-gray-200/60 px-3 py-1.5 rounded-lg font-semibold text-[15px] whitespace-nowrap">
+					Login</li>
+				<li class="text-white bg-black px-3 py-1.5 rounded-lg font-semibold text-[15px] whitespace-nowrap">Sign
+					UP</li>
+				<li class="xs:hidden">
+					<input class="peer hidden" type="checkbox" id="check">
+					<label class="peer-checked:hidden" for="check">
+						<i class="text-xl fa-solid fa-bars"></i>
+					</label>
+					<label class="peer-checked:block hidden" for="check">
+						<i class="text-xl fa-solid fa-xmark"></i>
+					</label>
+
+					<ul
+						class="absolute left-0 top-[10%] w-full border-2 bo bg-white px-5  z-10 peer-checked:h-full h-0 overflow-hidden transition-all duration-200 space-y-7">
+
+						<li class="flex items-center justify-between mt-5 ">
+							<h1 class="text-3xl font-semibold ">Brain AI</h1>
+							<i class=" fa-solid fa-angle-right"></i>
+						</li>
+						<li class="flex items-center justify-between ">
+							<h1 class="text-3xl font-semibold ">Product</h1>
+							<i class=" fa-solid fa-angle-right"></i>
+						</li>
+						<li class="flex items-center justify-between ">
+							<h1 class="text-3xl font-semibold ">Solutions</h1>
+							<i class=" fa-solid fa-angle-right"></i>
+						</li>
+						<li class="flex items-center justify-between ">
+							<h1 class="text-3xl font-semibold ">Resources</h1>
+							<i class=" fa-solid fa-angle-right"></i>
+						</li>
+						<li class="flex items-center justify-between ">
+							<h1 class="text-3xl font-semibold ">Pricing</h1>
+						</li>
+						<li class="flex items-center justify-between ">
+							<h1 class="text-3xl font-semibold ">Enterprise</h1>
+						</li>
+						<li class="flex items-center justify-between ">
+							<h1 class="text-3xl font-semibold ">Contact Sales</h1>
+						</li>
+
+
+					</ul>
+
+				</li>
+			</ul>
+		</nav>
+	</header>
+
+	<section class="w-full p-4 bg-gradient-to-b from-white via-[#bacde2] to-[#f1f3f5]">
+		<div class="text-center flex flex-col items-center justify-center gap-5 mt-20">
+			<h1 class="font-bold xs:text-[4rem] md:text-[3rem] text-[2rem] text-slate-800 leading-none">The everything
+				app, for work</h1>
+			<p class="text-xl text-slate-800 font-semibold">
+				One app for projects, knowledge, conversations, and more.br <br>
+				Get more done faster—together.
+			</p>
+			<div>
+				<div
+					class="cursor-pointer px-5 py-3 rounded-xl font-bold md:text-2xl text-white w-fit bg-gradient-to-r from-blue-600 via-purple-700 to-pink-500">
+					Get started.it's FREE!&nbsp;
+					<i class="md:hidden fa-solid fa-arrow-right"></i>
+				</div>
+				<p class="text-gray-500 text-sm font-medium pt-1">Free Forever. No Credit Card.</p>
+			</div>
+		</div>
+
+		<div class="hidden xs:flex items-center pt-16">
+			<div class="relative border-t border-white rounded-l-xl pt-4 pl-4 pb-0 pr-0 w-[60%] h-[30rem] ">
+				<img class="w-full h-[28.9rem] rounded-l-xl" src="./Projects.png" alt="img">
+				<div
+					class=" absolute inset-0 rounded-lg bg-gradient-to-r from-white via-[#bacde2] to-[#a9c4e4] opacity-[0.6]">
+				</div>
+			</div>
+
+			<div class="border border-white w-[40%] rounded-2xl p-4">
+				<div class="text-center w-full p-4 bg-white-400 rounded-xl bg-white">
+					<h1 class="font-bold text-xl text-gray-800 ">Set up your Workspace</h1>
+					<p class="text-sm pb-4">Start with what you need, customize as you go.</p>
+					<div class="grid grid-cols-3 grid-rows-4 text-center gap-1 cursor-pointer">
+						<div
+							class="border border-gray-400/50 rounded-lg text-gray-500 px-5 py-4 text-center content-center whitespace-nowrap">
+							<i class="fa-solid fa-list"></i>
+							<p class="font-medium">Tasks</p>
+						</div>
+						<div
+							class="border border-gray-400/50 rounded-lg text-gray-500 px-5 py-4 text-center content-center whitespace-nowrap">
+							<i class="fa-solid fa-hashtag"></i>
+							<p class="font-medium">chat</p>
+						</div>
+						<div
+							class="border border-gray-400/50 rounded-lg text-gray-500 px-5 py-4 text-center content-center whitespace-nowrap">
+							<i class="fa-solid fa-wand-magic-sparkles"></i>
+							<p class="font-medium">AI</p>
+						</div>
+						<div
+							class="border border-gray-400/50 rounded-lg text-gray-500 px-5 py-4 text-center content-center whitespace-nowrap">
+							<i class="fa-solid fa-chart-simple"></i>
+							<p class="font-medium">Sprints</p>
+						</div>
+						<div
+							class="border border-gray-400/50 rounded-lg text-gray-500 px-5 py-4 text-center content-center whitespace-nowrap">
+							<i class="fa-regular fa-clock"></i>
+							<p class="font-medium">Time</p>
+						</div>
+						<div
+							class="border border-gray-400/50 rounded-lg text-gray-500 px-4 py-4 text-center content-center whitespace-nowrap">
+							<i class="fa-solid fa-calendar-days"></i>
+							<p class="text-sm font-medium">Calendar</p>
+						</div>
+						<div
+							class="border border-gray-400/50 rounded-lg text-gray-500 px-5 py-4 text-center content-center whitespace-nowrap">
+							<i class="fa-regular fa-file-lines"></i>
+							<p class="font-medium">Docs</p>
+						</div>
+						<div
+							class="border border-gray-400/50 rounded-lg text-gray-500 px-5 py-4 text-center content-center whitespace-nowrap">
+							<i class="fa-brands fa-golang"></i>
+							<p class="font-medium">Goals</p>
+						</div>
+						<div
+							class="border border-gray-400/50 rounded-lg text-gray-500 px-5 py-4 text-center content-center whitespace-nowrap">
+							<i class="fa-solid fa-table-columns"></i>
+							<p class="font-medium">board</p>
+						</div>
+						<div
+							class="border border-gray-400/50 rounded-lg text-gray-500 px-0 py-4 text-center content-center whitespace-nowrap">
+							<i class="fa-solid fa-chart-line"></i>
+							<p class="font-medium"> line</p>
+						</div>
+						<div
+							class="border border-gray-400/50 rounded-lg text-gray-500 px-5 py-4 text-center content-center whitespace-nowrap">
+							<i class="fa-solid fa-file-waveform"></i>
+							<p class="font-medium">Forms</p>
+						</div>
+						<div
+							class="border border-gray-400/50 rounded-lg text-gray-500 px-0 py-4 text-center content-center whitespace-nowrap">
+							<i class="fa-solid fa-hexagon-nodes"></i>
+							<p class="text-sm font-medium">Automation</p>
+						</div>
+						<div
+							class="mt-2 col-span-3 w-ful cursor-pointer px-5 py-3 rounded-xl font-bold text-2xl text-white text-center content-center bg-gradient-to-r from-blue-600 via-purple-700 to-pink-500">
+							Get started
+						</div>
+					</div>
+
+				</div>
+			</div>
+		</div>
+
+		<div
+			class="xs:hidden grid  sm:grid-cols-4  sm:grid-rows-3 grid-cols-3 grid-rows-4 text-center gap-1 cursor-pointer py-5 border-t border-black/30 mt-5">
+			<div class=" px-5 py-4 flex items-center justify-center flex-col text-gray-500 whitespace-nowrap gap-1">
+				<i
+					class="bg-sky-500 text-2xl text-white flex items-center justify-center rounded-md px-5 py-1 fa-solid fa-list"></i>
+				<p class="md:font-medium">Tasks</p>
+			</div>
+			<div class=" px-5 py-4 flex items-center justify-center flex-col text-gray-500 whitespace-nowrap gap-1">
+				<i
+					class="bg-[#6F00FF] text-2xl text-white flex items-center justify-center rounded-md px-5 py-1 fa-solid fa-hashtag"></i>
+				<p class="md:font-medium">chat</p>
+			</div>
+			<div class=" px-5 py-4 flex items-center justify-center flex-col text-gray-500 whitespace-nowrap gap-1">
+				<i
+					class="bg-[#0046FF] text-2xl text-white flex items-center justify-center rounded-md px-5 py-1 fa-solid fa-wand-magic-sparkles"></i>
+				<p class="md:font-medium">AI</p>
+			</div>
+			<div class=" px-5 py-4 flex items-center justify-center flex-col text-gray-500 whitespace-nowrap gap-1">
+				<i
+					class="bg-pink-500 text-2xl text-white flex items-center justify-center rounded-md px-5 py-1 fa-solid fa-chart-simple"></i>
+				<p class="md:font-medium">Sprints</p>
+			</div>
+			<div class=" px-5 py-4 flex items-center justify-center flex-col text-gray-500 whitespace-nowrap gap-1">
+				<i
+					class="bg-green-500 text-2xl text-white flex items-center justify-center rounded-md px-5 py-1 fa-regular fa-clock"></i>
+				<p class="md:font-medium">Time</p>
+			</div>
+			<div class=" px-5 py-4 flex items-center justify-center flex-col text-gray-500 whitespace-nowrap gap-1">
+				<i
+					class="bg-gray-800 text-2xl text-white flex items-center justify-center rounded-md px-5 py-1 fa-solid fa-calendar-days"></i>
+				<p class="text-sm md:font-medium">Calendar</p>
+			</div>
+			<div class=" px-5 py-4 flex items-center justify-center flex-col text-gray-500 whitespace-nowrap gap-1">
+				<i
+					class="bg-red-500 text-2xl text-white flex items-center justify-center rounded-md px-5 py-1 fa-regular fa-file-lines"></i>
+				<p class="md:font-medium">Docs</p>
+			</div>
+			<div class=" px-5 py-4 flex items-center justify-center flex-col text-gray-500 whitespace-nowrap gap-1">
+				<i
+					class="bg-orange-500 text-2xl text-white flex items-center justify-center rounded-md px-5 py-1 fa-brands fa-golang"></i>
+				<p class="md:font-medium">Goals</p>
+			</div>
+			<div class=" px-5 py-4 flex items-center justify-center flex-col text-gray-500 whitespace-nowrap gap-1">
+				<i
+					class="bg-[#901E3E] text-2xl text-white flex items-center justify-center rounded-md px-5 py-1 fa-solid fa-table-columns"></i>
+				<p class="md:font-medium">board</p>
+			</div>
+			<div class="flex items-center justify-center flex-col text-gray-500 px-0 py-4 whitespace-nowrap gap-1">
+				<i
+					class="bg-gray-800 text-2xl text-white flex items-center justify-center rounded-md px-5 py-1 fa-solid fa-chart-line"></i>
+				<p class="md:font-medium">Board line</p>
+			</div>
+			<div class=" px-5 py-4 flex items-center justify-center flex-col text-gray-500 whitespace-nowrap gap-1">
+				<i
+					class="bg-red-600 text-2xl text-white flex items-center justify-center rounded-md px-5 py-1 fa-solid fa-file-waveform"></i>
+				<p class="md:font-medium">Forms</p>
+			</div>
+			<div class="flex items-center justify-center flex-col text-gray-500 px-0 py-4 whitespace-nowrap gap-1">
+				<i
+					class="bg-yellow-500 text-2xl text-white flex items-center justify-center rounded-md px-5 py-1 fa-solid fa-hexagon-nodes"></i>
+				<p class="md:text-sm md:font-medium">Automation</p>
+			</div>
+			<div
+				class="mt-2 col-span-3 sm:col-span-4 w-ful cursor-pointer px-5 py-3 rounded-xl font-bold text-2xl text-white text-center content-center bg-gradient-to-r from-blue-600 via-purple-700 to-pink-500">
+				Get started
+			</div>
+		</div>
+
+
+
+		<div class="text-center hidden xs:block ">
+			<p class="font-medium py-8 text-gray-600 text-lg">Trusted by the world’s leading businesses</p>
+			<ul class="flex justify-between items-center">
+				<li><img src="https://images.ctfassets.net/w8fc6tgspyjz/1HL4KL58cd7iMAPr65IaeY/309e5ef2949639ff518922340ff48154/siemens.svg"
+						alt="Siemens Logo" width="100" height="16" loading="lazy" decoding="async"></li>
+				<li><img src="https://images.ctfassets.net/w8fc6tgspyjz/48O7yTDdUxTq40wJuLQcd3/fdaa810cc6348f5c73200b24baddab20/at-and-t.svg"
+						alt="AT&amp;T Logo" width="90" height="33" loading="lazy" decoding="async"></li>
+				<li><img src="https://images.ctfassets.net/w8fc6tgspyjz/3gf9CUuRk2Mt50VhY6TIaU/4d72e5a2ce1333aecc6d34c28cf10a90/american-airlines.svg"
+						alt="American Airlines Logo" width="100" height="38" loading="lazy" decoding="async"></li>
+				<li><img src="https://images.ctfassets.net/w8fc6tgspyjz/5jkFQG7pE8b4UC148AlBnn/b19008f9bad8abed37773f5731069ce6/wayfair.svg"
+						alt="Wayfair Logo" width="100" height="22" loading="lazy" decoding="async"></li>
+				<li><img src="https://images.ctfassets.net/w8fc6tgspyjz/4lCcjS7EAABvCH7c4t8HcR/b945eed4759e6c31412bb9278af22a81/logitech.svg"
+						alt="Logitech Logo" width="78" height="31" loading="lazy" decoding="async"></li>
+				<li><img src="https://images.ctfassets.net/w8fc6tgspyjz/5wHb71tCXjwPGG8TWFXMDz/483cdb184ed41fb36d6e3d3758f74cf9/chick-fil-a.svg"
+						alt="Chick-fil-a Logo" width="80" height="33" loading="lazy" decoding="async"></li>
+				<li><img src="https://images.ctfassets.net/w8fc6tgspyjz/7m4JUxNakVJnixrMbPYipQ/379964530942e63ab0f978e88fa44aec/zillow.svg"
+						alt="Zillow Logo" width="100" height="23" loading="lazy" decoding="async"></li>
+				<li><img src="https://images.ctfassets.net/w8fc6tgspyjz/7m4JUxNakVJnixrMbPYipQ/379964530942e63ab0f978e88fa44aec/zillow.svg"
+						alt="Zillow Logo" width="100" height="23" loading="lazy" decoding="async"></li>
+
+			</ul>
+		</div>
+
+	</section>
+
+	<!-- 3rd section -->
+
+	<section
+		class="md:flex items-center justify-center space-y-5 md:space-y-0 gap-5 lg:px-[10rem] xs:px-[5rem] md:px-[3rem] px-4 my-12 py-2 bg-gradient-to-b from-[#fbfdff] via-[#cad7e6] to-[#ffffff]">
+		<div
+			class="flex flex-col gap-4 bg-white md:p-12 p-6 space-y-5 rounded-3xl h-[30rem] md:h-[39rem] sm:h-[50rem] overflow-clip">
+			<div class="flex flex-col gap-4">
+				<h1 class="font-bold text-4xl text-gray-800">Work is broken.</h1>
+				<p class="text-gray-800 text-lg font-semibold ">App-switching fragments work, steals time, and kills
+					productivity</p>
+			</div>
+			<video data-testid="cu-animation" class="CuAnimation_video__mPvJs" height="776" width="857" autoplay=""
+				muted="" loop="" playsinline=""
+				poster="https://images.ctfassets.net/w8fc6tgspyjz/3yqTS3wT8UyZlYGD9jIys5/a67379c860aac92b787e308f6b127cb2/broken.png"
+				preload="auto">
+				<source type="video/mp4"
+					src="https://videos.ctfassets.net/w8fc6tgspyjz/3Y7YYziaKZhhmQPuSppcXr/3ab81599ecbb75e685729d55489da272/CHAT_IS_BROKEN_V02-ezgif.com-gif-to-mp4-converter.mp4"
+					data-src="https://videos.ctfassets.net/w8fc6tgspyjz/3Y7YYziaKZhhmQPuSppcXr/3ab81599ecbb75e685729d55489da272/CHAT_IS_BROKEN_V02-ezgif.com-gif-to-mp4-converter.mp4">
+			</video>
+		</div>
+
+		<div
+			class="bg-black text-white md:p-12 p-6 rounded-3xl space-y-5 h-[39rem] md:h-[39rem] sm:h-[50rem] overflow-clip">
+			<h1 class="font-bold text-4xl">Let's fix it.</h1>
+			<p class="text-lg font-semibold">With all your projects, knowledge, and conversations in one app, everything
+				just clicks.</p>
+			<div class="flex items-center">
+				<button class="bg-slate-200 px-6 py-3 rounded-xl text-black">Get Started</button> &nbsp; &nbsp; &nbsp;
+				<p class="text-sm text-gray-400">converge over 50+ <br>
+					different apps</p>
+			</div>
+			<video data-testid="cu-animation" class="CuAnimation_video__mPvJs" height="776" width="857" autoplay=""
+				muted="" loop="" playsinline=""
+				poster="https://images.ctfassets.net/w8fc6tgspyjz/3ui6sWpFgQy6rA9p07PnZg/2b64f56f31f458329c0bbf19f42e6321/we-fixed-it-dark__1_.png"
+				preload="auto">
+				<source type="video/mp4"
+					src="https://videos.ctfassets.net/w8fc6tgspyjz/6vm22aRpEdepqdDHlhP1rQ/a0b6722cb15efcdfcb028ff92a4fd153/CONVERGENCE_08_GIF_DARKMODE_1mbps_V01.mp4"
+					data-src="https://videos.ctfassets.net/w8fc6tgspyjz/6vm22aRpEdepqdDHlhP1rQ/a0b6722cb15efcdfcb028ff92a4fd153/CONVERGENCE_08_GIF_DARKMODE_1mbps_V01.mp4">
+			</video>
+
+		</div>
+
+
+		</div>
+	</section>
+
+	<section class="xl:px-[9rem] px-4 space-y-5 ">
+		<div class="text-center space-y-4">
+			<p class="text-purple-700 font-hand text-xl font-semibold tracking-wider">The all-in-one workspace</p>
+			<h1 class="md:text-5xl font-bold text-3xl">Do your most important work, faster</h1>
+			<p class="text-xl font-semibold">From campaigns to operations and more, this is just the tip of the iceberg.
+			</p>
+			<button class="bg-black text-white rounded-lg py-2 px-4 font-bold hover:bg-gray-500">See all use cases
+				&nbsp;
+				<i class="fa-solid fa-arrow-right"></i>
+			</button>
+		</div>
+
+		<div class="xs:flex xs:flex-row items-start justify-between gap-10 flex-col space-y-4 xs:space-y-0 ">
+			<div class="space-y-6">
+				<div class="border-l border-purple-600 pl-4">
+					<h1 class="font-bold text-purple-600 text-xl">Launch any campaign</h1>
+					<p class="font-medium text-gray-800">From idea to execution, effortlessly plan, organize, and track
+						campaigns that deliver results.</p>
+				</div>
+				<div class="space-y-5 hidden xs:block">
+					<p
+						class="font-semibold text-xl text-gray-400 hover:text-purple-600 cursor-pointer border-l pl-4 py-3">
+						Triage product issues</p>
+					<p
+						class="font-semibold text-xl text-gray-400 hover:text-purple-600 cursor-pointer border-l pl-4 py-3">
+						Maintain flawless operations</p>
+				</div>
+			</div>
+
+			<div class="border-l border-purple-600 pl-4 xs:border-0 xs:pl-0">
+				<picture class="" data-testid="cu-image">
+					<source
+						srcset="https://images.ctfassets.net/w8fc6tgspyjz/3TJWgPtSJq9aAj7svTnXfb/00dace90df14cf11f541f4ed6191d32a/launch-cover.png?fm=avif&amp;q=50&amp;w=500 500w,https://images.ctfassets.net/w8fc6tgspyjz/3TJWgPtSJq9aAj7svTnXfb/00dace90df14cf11f541f4ed6191d32a/launch-cover.png?fm=avif&amp;q=50&amp;w=600 600w,https://images.ctfassets.net/w8fc6tgspyjz/3TJWgPtSJq9aAj7svTnXfb/00dace90df14cf11f541f4ed6191d32a/launch-cover.png?fm=avif&amp;q=50&amp;w=800 800w,https://images.ctfassets.net/w8fc6tgspyjz/3TJWgPtSJq9aAj7svTnXfb/00dace90df14cf11f541f4ed6191d32a/launch-cover.png?fm=avif&amp;q=50&amp;w=1200 1200w, https://images.ctfassets.net/w8fc6tgspyjz/3TJWgPtSJq9aAj7svTnXfb/00dace90df14cf11f541f4ed6191d32a/launch-cover.png?fm=avif&amp;q=50 1280w"
+						type="image/avif" sizes="(max-width: 900px) 100vw, 50vw">
+					<source
+						srcset="https://images.ctfassets.net/w8fc6tgspyjz/3TJWgPtSJq9aAj7svTnXfb/00dace90df14cf11f541f4ed6191d32a/launch-cover.png?fm=webp&amp;q=50&amp;w=500 500w,https://images.ctfassets.net/w8fc6tgspyjz/3TJWgPtSJq9aAj7svTnXfb/00dace90df14cf11f541f4ed6191d32a/launch-cover.png?fm=webp&amp;q=50&amp;w=600 600w,https://images.ctfassets.net/w8fc6tgspyjz/3TJWgPtSJq9aAj7svTnXfb/00dace90df14cf11f541f4ed6191d32a/launch-cover.png?fm=webp&amp;q=50&amp;w=800 800w,https://images.ctfassets.net/w8fc6tgspyjz/3TJWgPtSJq9aAj7svTnXfb/00dace90df14cf11f541f4ed6191d32a/launch-cover.png?fm=webp&amp;q=50&amp;w=1200 1200w, https://images.ctfassets.net/w8fc6tgspyjz/3TJWgPtSJq9aAj7svTnXfb/00dace90df14cf11f541f4ed6191d32a/launch-cover.png?fm=webp&amp;q=50 1280w"
+						type="image/webp" sizes="(max-width: 900px) 100vw, 50vw"><img
+						src="https://images.ctfassets.net/w8fc6tgspyjz/3TJWgPtSJq9aAj7svTnXfb/00dace90df14cf11f541f4ed6191d32a/launch-cover.png"
+						srcset="https://images.ctfassets.net/w8fc6tgspyjz/3TJWgPtSJq9aAj7svTnXfb/00dace90df14cf11f541f4ed6191d32a/launch-cover.png?w=500 500w,https://images.ctfassets.net/w8fc6tgspyjz/3TJWgPtSJq9aAj7svTnXfb/00dace90df14cf11f541f4ed6191d32a/launch-cover.png?w=600 600w,https://images.ctfassets.net/w8fc6tgspyjz/3TJWgPtSJq9aAj7svTnXfb/00dace90df14cf11f541f4ed6191d32a/launch-cover.png?w=800 800w,https://images.ctfassets.net/w8fc6tgspyjz/3TJWgPtSJq9aAj7svTnXfb/00dace90df14cf11f541f4ed6191d32a/launch-cover.png?w=1200 1200w, https://images.ctfassets.net/w8fc6tgspyjz/3TJWgPtSJq9aAj7svTnXfb/00dace90df14cf11f541f4ed6191d32a/launch-cover.png 1280w"
+						height="810" width="1280" alt="Launch any campaign" loading="eager" decoding="async"
+						sizes="(max-width: 900px) 100vw, 50vw">
+				</picture>
+			</div>
+
+			<div class="space-y-5 xs:hidden">
+				<p class="font-semibold text-xl text-gray-400 hover:text-purple-600 cursor-pointer border-l pl-4 py-3">
+					Triage product issues</p>
+				<p class="font-semibold text-xl text-gray-400 hover:text-purple-600 cursor-pointer border-l pl-4 py-3">
+					Maintain flawless operations</p>
+			</div>
+		</div>
+
+	</section>
+
+
+	<section class="xl:px-[9rem] md:px-[5rem] px-4 space-y-12 mt-[7rem] ">
+		<div class="text-center space-y-4">
+			<p class="text-purple-700 font-hand text-xl font-semibold tracking-wider">10x your work with smarter tools
+			</p>
+			<h1 class="text-5xl sm:font-bold font-semibold">Smart tools for smarter workflows</h1>
+			<p class="text-xl font-semibold">Work smarter in every way.
+			</p>
+
+		</div>
+
+		<div class="xs:flex xs:flex-row items-center justify-between gap-[4rem] flex-col space-y-12 xs:space-y-0 ">
+
+			<div class="max-w-[30rem] border border-black/20 rounded-3xl">
+				<img class="rounded-3xl"
+					src="https://images.ctfassets.net/w8fc6tgspyjz/5TRf10cv3AFIuMvl45fUuk/89d4dab98577db09087b2cb07de566cd/clickup-brain-1.png"
+					srcset="https://images.ctfassets.net/w8fc6tgspyjz/5TRf10cv3AFIuMvl45fUuk/89d4dab98577db09087b2cb07de566cd/clickup-brain-1.png?w=500 500w,https://images.ctfassets.net/w8fc6tgspyjz/5TRf10cv3AFIuMvl45fUuk/89d4dab98577db09087b2cb07de566cd/clickup-brain-1.png?w=600 600w,https://images.ctfassets.net/w8fc6tgspyjz/5TRf10cv3AFIuMvl45fUuk/89d4dab98577db09087b2cb07de566cd/clickup-brain-1.png?w=800 800w, https://images.ctfassets.net/w8fc6tgspyjz/5TRf10cv3AFIuMvl45fUuk/89d4dab98577db09087b2cb07de566cd/clickup-brain-1.png 1068w"
+					height="920" width="1068" alt="ClickUp Brain - One AI for all your work" loading="lazy"
+					decoding="async" sizes="(max-width: 900px) 100vw, 50vw">
+			</div>
+
+			<div class="md:space-y-8 space-y-5">
+				<div class="">
+					<p class="font-semibold tracking-wider font-hand text-purple-600 text-xl">ClickUp Brain</p>
+					<h1 class="font-bold md:text-5xl text-4xl">One AI for all your work</h1>
+					<p class="font-medium text-gray-700"><span class="font-semibold text-black">Instantly power up
+							company-wide AI </span> that connects every aspect of your work, across all your apps.
+					</p>
+				</div>
+				<div class="space-x-5">
+					<button
+						class="text-white font-bold px-5 py-2 rounded-xl bg-gradient-to-r from-blue-600 via-purple-700 to-pink-500">
+						Try for free</button>
+					<button class="text-white bg-black font-bold px-5 py-2 rounded-xl">
+						Try for free</button>
+
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="xl:px-[9rem] md:px-[5rem] px-4 space-y-12 mt-[7rem] ">
+
+		<div class="xs:flex xs:flex-row items-center justify-between gap-[4rem] flex-col space-y-12 xs:space-y-0 ">
+
+			<div class="md:space-y-8 space-y-5">
+				<div class="space-y-3">
+					<p class="font-semibold tracking-wider font-hand text-purple-600 text-xl">Connected Brain</p>
+					<h1 class="font-bold md:text-6xl text-3xl leading-none">Search every app,from one place.</h1>
+					<p class="font-medium text-xl text-gray-600">Enterprise search plus with the power of Ask Al on all
+						your
+						apps. Instantly pull answers from Google Drive, GitHub, Salesforce, Figma, Dropbox, Confluence,
+						Box, and more!</p>
+				</div>
+				<div class="space-x-5">
+					<button
+						class="text-white font-bold px-5 py-2 rounded-xl bg-gradient-to-r from-blue-600 via-purple-700 to-pink-500">
+						Try Connected Brain</button>
+				</div>
+			</div>
+
+			<div class="lg:w-[80rem] max-w-[40rem] border border-black/20 rounded-3xl">
+				<img class="w-full"
+					src="https://images.ctfassets.net/w8fc6tgspyjz/5U24qrdYQdSOJ8UbKyyeYh/297a97b00008121101dfff781f4e6742/clickup-brain-2.png"
+					srcset="https://images.ctfassets.net/w8fc6tgspyjz/5U24qrdYQdSOJ8UbKyyeYh/297a97b00008121101dfff781f4e6742/clickup-brain-2.png?w=500 500w,https://images.ctfassets.net/w8fc6tgspyjz/5U24qrdYQdSOJ8UbKyyeYh/297a97b00008121101dfff781f4e6742/clickup-brain-2.png?w=600 600w,https://images.ctfassets.net/w8fc6tgspyjz/5U24qrdYQdSOJ8UbKyyeYh/297a97b00008121101dfff781f4e6742/clickup-brain-2.png?w=800 800w, https://images.ctfassets.net/w8fc6tgspyjz/5U24qrdYQdSOJ8UbKyyeYh/297a97b00008121101dfff781f4e6742/clickup-brain-2.png 1070w"
+					alt="Connected Brain - Search every app, from one place" loading="lazy" decoding="async">
+			</div>
+
+		</div>
+	</section>
+
+	<section class="xl:px-[5rem] lg:px-[2rem] py-[4rem] md:px-[2rem] px-4 space-y-12 mt-[5rem] bg-purple-100/50">
+		<div class="text-center space-y-4">
+			<p class="text-purple-700 font-hand text-xl font-semibold tracking-wider">Features
+			</p>
+			<h1 class="md:text-5xl text-3xl font-bold">Every feature your team needs to complete work faster</h1>
+			<p class="text-xl font-semibold px-5">100+ features to take productivity to the next level.</p>
+
+			<button class="text-white font-bold px-5 py-2 rounded-xl bg-black">
+				Try Connected Brain</button>
+
+
+		</div>
+
+		<div class="grid xs:grid-cols-8 grid-cols-4 text-center grid-rows-20 md:gap-4 gap-1 cursor-pointer">
+			<div
+				class="border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-500/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80 lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-solid fa-list"></i>
+				<p class="font-medium">Tasks</p>
+			</div>
+			<div
+				class="border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80 lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-solid fa-hashtag"></i>
+				<p class="font-medium">chat</p>
+			</div>
+			<div
+				class="border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80 lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-solid fa-wand-magic-sparkles"></i>
+				<p class="font-medium">AI</p>
+			</div>
+			<div
+				class="border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80 lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-solid fa-chart-simple"></i>
+				<p class="font-medium">Sprints</p>
+			</div>
+			<div
+				class="border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80 lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-regular fa-clock"></i>
+				<p class="font-medium">Time</p>
+			</div>
+			<div
+				class="border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80 lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-solid fa-calendar-days"></i>
+				<p class="text-sm font-medium">Calendar</p>
+			</div>
+			<div
+				class="border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80 lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-regular fa-file-lines"></i>
+				<p class="font-medium">Docs</p>
+			</div>
+			<div
+				class="border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80 lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-brands fa-golang"></i>
+				<p class="font-medium">Goals</p>
+			</div>
+
+			<div
+				class="border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80 lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-solid fa-table-columns"></i>
+				<p class="font-medium">board</p>
+			</div>
+			<div
+				class="border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80 lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-solid fa-chart-line"></i>
+				<p class="font-medium"> line</p>
+			</div>
+
+			<div
+				class="hidden overflow-hidden lg:col-span-2 lg:row-span-2 border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white rounded-3xl text-black lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 lg:flex flex-col justify-center items-center gap-5 whitespace-nowrap">
+				<div class=" w-[15rem] h-32 overflow-hidden"><img class="w-full"
+						src="https://images.ctfassets.net/w8fc6tgspyjz/3SIBpiSpDlsgeZOt1H2pLh/ca8361470a3b4d2abced5749b7c65aa8/feature-projects.png"
+						alt="Projects" loading="eager"></div>
+				<p class="font-bold text-2xl"><span class=" bg-purple-600 rounded-lg"><i
+							class=" text-white fa-solid fa-list"></i></span> Projects</p>
+			</div>
+
+			<div
+				class="hidden overflow-hidden lg:col-span-2 lg:row-span-2 border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white rounded-3xl text-black lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 lg:flex flex-col justify-center items-center gap-5 whitespace-nowrap">
+				<div class=" w-[15rem] h-32 overflow-hidden"><img class="w-full"
+						src="https://images.ctfassets.net/w8fc6tgspyjz/40QMqVkhZZ7P57ASa6bGKG/faeb6e18824b76b2411faab638165ffa/feature-docs.png"
+						alt="Docs" loading="eager"></div>
+				<p class="font-bold text-2xl"><span class=" bg-blue-600 rounded-lg"><i
+							class=" text-white fa-solid fa-hashtag"></i></span>&nbsp;Docs</p>
+			</div>
+
+			<div
+				class="border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80 lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-solid fa-list"></i>
+				<p class="font-medium">Tasks</p>
+			</div>
+			<div
+				class="border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80 lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-solid fa-hashtag"></i>
+				<p class="font-medium">chat</p>
+			</div>
+			<div
+				class="border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80 lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-solid fa-wand-magic-sparkles"></i>
+				<p class="font-medium">AI</p>
+			</div>
+			<div
+				class="border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80 lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-solid fa-chart-simple"></i>
+				<p class="font-medium">Sprints</p>
+			</div>
+			<div
+				class="border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80 lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-regular fa-clock"></i>
+				<p class="font-medium">Time</p>
+			</div>
+			<div
+				class="border border-gray-400/50 hov3r:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80 lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-solid fa-calendar-days"></i>
+				<p class="text-sm font-medium">Calendar</p>
+			</div>
+			<div
+				class="border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80 lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-regular fa-file-lines"></i>
+				<p class="font-medium">Docs</p>
+			</div>
+			<div
+				class="border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80 lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-brands fa-golang"></i>
+				<p class="font-medium">Goals</p>
+			</div>
+			<div
+				class="hidden overflow-hidden lg:col-span-2 lg:row-span-2 border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white rounded-3xl text-black lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 lg:flex flex-col justify-center items-center gap-5 whitespace-nowrap">
+				<div class=" w-[15rem] h-32 overflow-hidden"><img
+						src="https://images.ctfassets.net/w8fc6tgspyjz/5JlnrTeyHc2kkWuaTKLarK/43a99fbb8ecbc842fc474a2be7eed1e1/feature-whiteboards.png"
+						height="125" width="199" alt="Whiteboards" loading="eager" decoding="async"
+						sizes="(max-width: 900px) 100vw, 50vw"></div>
+				<p class="font-bold text-2xl"><span class="bg-yellow-500 rounded-lg"><i
+							class="text-white fa-solid fa-chart-line"></i></span>&nbsp;Whiteboards</p>
+			</div>
+			<div
+				class="hidden overflow-hidden lg:col-span-2 lg:row-span-2 border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white rounded-3xl text-black lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 lg:flex flex-col justify-center items-center gap-5 whitespace-nowrap">
+				<div class="w-[15rem] h-32 overflow-hidden"><img
+						src="https://images.ctfassets.net/w8fc6tgspyjz/B6bvltQxgBHCjofiEQnqX/6785f24509f2de23b078e9612f3935d2/feature-chat.png"
+						height="248" width="396" alt="Chat" loading="eager" decoding="async"
+						sizes="(max-width: 900px) 100vw, 50vw"></div>
+				<p class="font-bold text-2xl"><span class="bg-green-600 rounded-lg"><i
+							class="text-white fa-solid fa-chart-line"></i></span>&nbsp;Chat</p>
+			</div>
+
+			<div
+				class="border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80  lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-solid fa-file-waveform"></i>
+				<p class="font-medium">Forms</p>
+			</div>
+			<div
+				class="border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80  lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-solid fa-hexagon-nodes"></i>
+				<p class="text-sm font-medium">Automation</p>
+			</div>
+			<div
+				class="border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80  lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-solid fa-list"></i>
+				<p class="font-medium">Tasks</p>
+			</div>
+			<div
+				class="border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80  lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-solid fa-hashtag"></i>
+				<p class="font-medium">chat</p>
+			</div>
+			<div
+				class="border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80 lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3  flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-solid fa-wand-magic-sparkles"></i>
+				<p class="font-medium">AI</p>
+			</div>
+			<div
+				class="border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80  lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-solid fa-chart-simple"></i>
+				<p class="font-medium">Sprints</p>
+			</div>
+			<div
+				class="border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80  lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-regular fa-clock"></i>
+				<p class="font-medium">Time</p>
+			</div>
+			<div
+				class="border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80  lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-solid fa-calendar-days"></i>
+				<p class="text-sm font-medium">Calendar</p>
+			</div>
+			<div
+				class="border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80  lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-regular fa-file-lines"></i>
+				<p class="font-medium">Docs</p>
+			</div>
+			<div
+				class="border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80  lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-brands fa-golang"></i>
+				<p class="font-medium">Goals</p>
+			</div>
+			<div
+				class="border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80  lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-solid fa-table-columns"></i>
+				<p class="font-medium">board</p>
+			</div>
+			<div
+				class="border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80  lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-solid fa-chart-line"></i>
+				<p class="font-medium"> line</p>
+			</div>
+			<div
+				class="border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80  lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-solid fa-file-waveform"></i>
+				<p class="font-medium">Forms</p>
+			</div>
+			<div
+				class="border border-gray-400/50 hover:border-purple-600 hover:border hover:shadow-2xl hover:shadow-purple-600/30 hover:text-purple-600  bg-white text-xl rounded-3xl text-slate-900/80  lg:px-5 lg:py-11 xs:px-3 xs:py-7 px-0 py-3 flex flex-col justify-center items-center gap-2 whitespace-nowrap">
+				<i class="fa-solid fa-hexagon-nodes"></i>
+				<p class="text-sm font-medium">Automation</p>
+			</div>
+
+
+
+
+
+
+
+		</div>
+
+
+	</section>
+
+	<section class="py-[8rem] px-4 hidden md:block">
+		<div class="text-center space-y-4">
+			<p class="text-purple-700 font-hand text-xl font-semibold tracking-wider">Testimonials
+			</p>
+			<h1 class="text-5xl sm:font-bold font-semibold">Don’t just take it from us</h1>
+			<p class="text-xl font-semibold">Loved by teams. Backed by awards. Trusted worldwide.</p>
+
+			<div class="flex justify-center items-center gap-5 pt-5 ">
+				<div class="space-y-5">
+					<video class="rounded-3xl" controls="" autoplay="" loop="" class="review-video"
+						src="https://videos.ctfassets.net/w8fc6tgspyjz/yYtQckXYGJOA2tcvsXWof/622551251f7fb9d625c88a1044424a94/FINASTRA.mp4"
+						width="300px"></video>
+					<div class="space-y-3">
+						<h1 class="font-semibold text-sm">Leader on G2</h1>
+						<div>
+							<img src="https://images.ctfassets.net/w8fc6tgspyjz/3C52DufvZVhOFaw3q9apa9/8d31590bd28a6e52c72d695c34a08a63/leader-on-g2.png"
+								alt="" width="280px">
+						</div>
+					</div>
+				</div>
+				<div class="space-y-5">
+					<video class="rounded-3xl" controls="" autoplay="" loop="" class="review-video"
+						src="https://videos.ctfassets.net/w8fc6tgspyjz/yYtQckXYGJOA2tcvsXWof/622551251f7fb9d625c88a1044424a94/FINASTRA.mp4"
+						width="300px"></video>
+					<div class="space-y-3">
+						<h1 class="font-semibold text-sm">Awarded by the press</h1>
+						<div>
+							<img src="https://images.ctfassets.net/w8fc6tgspyjz/6YSuf6zjQdPc0HItwFPPkl/c04fd99c6218c15c44e85a7c7a459cb2/awarded-by-the-press.png"
+								alt="" width="280px">
+						</div>
+					</div>
+				</div>
+				<div class="space-y-5">
+					<video class="rounded-3xl" controls="" autoplay="" loop="" class="review-video"
+						src="https://videos.ctfassets.net/w8fc6tgspyjz/yYtQckXYGJOA2tcvsXWof/622551251f7fb9d625c88a1044424a94/FINASTRA.mp4"
+						width="300px"></video>
+					<div class="space-y-3">
+						<h1 class="font-semibold text-sm">Most Loved on Trust Radius </h1>
+						<div>
+							<img src="https://images.ctfassets.net/w8fc6tgspyjz/2JDeOy15KUVbaddL2QauL6/adece107956f320f6808abb0e885ca81/most-loved-on-truct-radius.png"
+								alt="" width="280px">
+						</div>
+					</div>
+				</div>
+			</div>
+
+
+		</div>
+
+	</section>
+
+	<section class="lg:px-[16rem] xs:px-[10rem] hidden md:flex flex-col gap-9 items-center justify-center pb-[7rem] ">
+		<div class="text-center space-y-4">
+			<h1 class="text-5xl sm:font-bold font-semibold">Everything your team is looking for</h1>
+			<p class="text-xl font-semibold">ClickUp’s exceptional flexibility can handle any type of work.<br>And we
+				never stop innovating.</p>
+		</div>
+
+		<div class="flex items-center gap-3">
+
+			<div
+				class="relative border border-black/20 rounded-3xl h-[25rem] w-[22rem] space-y-8 bg-blue-100/50 overflow-clip">
+				<div class="p-8">
+					<h2 class="text-xl font-semibold">View work your way</h2>
+					<p class="text-lg from-stone-800">Instantly switch between 15 views including list, board, gantt,
+						and more.</p>
+				</div>
+				<div class="absolute bottom-0">
+					<img src="https://clickup.com/assets/home-test/view-work-your-way-v4.png" alt="img">
+				</div>
+			</div>
+
+			<div
+				class="relative border border-black/20 rounded-3xl h-[25rem] w-[22rem] space-y-8 bg-blue-100/50 overflow-clip">
+				<div class="p-8">
+					<h2 class="text-xl font-semibold">Customize in a click</h2>
+					<p class="text-lg from-stone-800">Configuring ClickUp for different types of work is as easy as
+						flipping a switch.</p>
+				</div>
+				<div class="absolute bottom-2">
+					<img src="./Screenshot-2.png" alt="img">
+				</div>
+
+			</div>
+		</div>
+
+		<div class="hidden xl:block">
+			<img class="rounded-3xl" src="./screenshoot.png" alt="img">
+		</div>
+
+
+	</section>
+
+	<section class="xl:px-[9rem] lg:px-[5rem] xs:px-[1rem] p-4 text-center space-y-6 pb-[5rem]">
+		<div class="md:space-y-8 space-y-5">
+			<div class="space-y-2">
+				<p class="font-semibold tracking-wider font-hand text-purple-600 text-xl">Templates for teams</p>
+				<h1 class="font-bold md:text-4xl text-2xl leading-none">Hit the ground running</h1>
+				<p class="font-medium text-xl text-gray-600">Templates for every team to get started instantly.</p>
+			</div>
+			<div class="space-x-5 hidden xs:flex items-center justify-center gap-1 ">
+				<div class="px-3 py-1 border rounded-xl bg-black flex items-center justify-center gap-1 w-fit">
+					<i class="text-white fa-solid fa-camera"></i>
+					<p class="text-white font-semibold">PMO</p>
+				</div>
+
+				<div class="px-3 py-1 border border-black/50 rounded-xl flex items-center justify-center gap-1 w-fit">
+					<i class="text-gray-500 fa-solid fa-comment-dots"></i>
+					<p class="text-gray-500 font-semibold">Marketing</p>
+				</div>
+
+				<div class="px-3 py-1 border border-black/50 rounded-xl flex items-center justify-center gap-1 w-fit">
+					<i class="text-gray-500 fa-solid fa-desktop"></i>
+					<p class="text-gray-500 font-semibold">Product</p>
+				</div>
+
+				<div class="px-3 py-1 border border-black/50 rounded-xl flex items-center justify-center gap-1 w-fit">
+					<i class="text-gray-500 fa-solid fa-sign-hanging"></i>
+					<p class="text-gray-500 font-semibold">Engineering</p>
+				</div>
+
+				<div class="px-3 py-1 border border-black/50 rounded-xl flex items-center justify-center gap-1 w-fit">
+					<i class="text-gray-500 fa-solid fa-pen-to-square"></i>
+					<p class="text-gray-500 font-semibold">Agencies</p>
+				</div>
+				<div class="px-3 py-1 border border-black/50 rounded-xl flex items-center justify-center gap-1 w-fit">
+					<i class="text-gray-500 fa-solid fa-arrow-up-right-dots"></i>
+					<p class="text-gray-500 font-semibold">See all teams</p>
+				</div>
+
+			</div>
+
+		</div>
+
+		<div class="hidden xs:flex justify-center border border-black/20 rounded-2xl p-2">
+			<img src="./Screenshot-3.png" alt="img">
+		</div>
+
+		<div class="flex xs:flex-row justify-between w-full flex-col  gap-5 bg-black rounded-3xl ">
+
+			<div class="flex flex-col justify-center items-start p-8 space-y-5">
+				<div class="text-white text-left space-y-5">
+					<div>
+						<img src="./logo-v3-clickup-dark.svg" alt="img">
+					</div>
+					<h1 class="font-bold text-5xl leading-none">Supercharge your productivity</h1>
+					<p class="font-semibold text-2xl">Supercharge your productivity</p>
+				</div>
+
+				<div class="">
+					<button
+						class=" cursor-pointer md:px-12 px-5 py-2 rounded-xl font-semibold text-xl text-black text-center content-center bg-white">Get
+						started,it's Free &nbsp;
+						<i class="text-sm fa-solid fa-arrow-right"></i>
+					</button>
+
+				</div>
+			</div>
+
+			<div class="xs:w-[35rem] xs:h-[24rem] max-w-[55rem] max-h-[40rem]  relative pl-4">
+				<img class="xs:w-[25rem] max-w-[full]  xs:absolute bottom-0 right-0"
+					src="https://images.ctfassets.net/w8fc6tgspyjz/48U3fEhpi2LVBEmCuC4hF/bf29abf01c4e8633048df708c51c8b97/supercharge-your-productivity.png"
+					srcset="https://images.ctfassets.net/w8fc6tgspyjz/48U3fEhpi2LVBEmCuC4hF/bf29abf01c4e8633048df708c51c8b97/supercharge-your-productivity.png?w=500 500w,https://images.ctfassets.net/w8fc6tgspyjz/48U3fEhpi2LVBEmCuC4hF/bf29abf01c4e8633048df708c51c8b97/supercharge-your-productivity.png?w=600 600w,https://images.ctfassets.net/w8fc6tgspyjz/48U3fEhpi2LVBEmCuC4hF/bf29abf01c4e8633048df708c51c8b97/supercharge-your-productivity.png?w=800 800w, https://images.ctfassets.net/w8fc6tgspyjz/48U3fEhpi2LVBEmCuC4hF/bf29abf01c4e8633048df708c51c8b97/supercharge-your-productivity.png 827w"
+					height="1020" width="827" alt="Supercharge your productivity" loading="lazy" decoding="async"
+					sizes="(max-width: 900px) 100vw, 50vw">
+				<div
+					class="absolute inset-0 rounded-2xl bg-[radial-gradient(circle_at_center,_#7e22ce,_#ec4899,_#f97316)] blur-3xl opacity-60 z-10">
+				</div>
+			</div>
+		</div>
+
+	</section>
+
+	<section class="border border-black/30 py-5 p-2">
+		<div
+			class="flex flex-wrap lg:justify-between gap-5 justify-center items-center xl:px-[9rem] lg:px-[5rem] xs:px-[1rem]">
+			<div class="flex gap-2 font-semibold  hover:underline cursor-pointer w-fit">
+				<img class="w-[1rem]" src="./favicon.ico.svg" alt="img">
+				<p>The everything app, for work.</p>
+			</div>
+			<span class="hidden md:inline-block text-gray-600">|</span>
+			<div class="hidden md:flex gap-1 items-center text-sm text-gray-700 hover:underline cursor-pointer w-fit">
+				<i class="fa-solid fa-business-time"></i>
+				<p>24/7 support</p>
+			</div>
+			<span class="hidden md:inline-block text-gray-600">|</span>
+			<div class="hidden md:flex gap-1 items-center text-sm text-gray-700 hover:underline cursor-pointer w-fit">
+				<i class="fa-solid fa-key"></i>
+				<p>Weekly updates</p>
+			</div>
+			<span class="hidden md:inline-block text-gray-600">|</span>
+			<div class="hidden md:flex gap-1 items-center text-sm text-gray-700 hover:underline cursor-pointer w-fit">
+				<i class="fa-solid fa-lock"></i>
+				<p>Secure and compliant</p>
+			</div>
+			<span class="hidden md:inline-block text-gray-600">|</span>
+			<div class="hidden md:flex gap-1 items-center text-sm text-gray-700 hover:underline cursor-pointer w-fit">
+				<i class="fa-solid fa-brain"></i>
+				<p>99.9% uptime</p>
+			</div>
+		</div>
+	</section>
+
+	<footer class="bg-sky-100/50 xl:px-[9rem] lg:px-[5rem] xs:px-[1rem] p-4 text-center space-y-6 pb-[5rem]">
+
+		<div class="grid grid-cols-[repeat(auto-fit,minmax(150px,1fr))] gap-6">
+			<div class="text-left">
+				<p class="font-semibold text-black hover:bg-white py-1 px-1 cursor-pointer rounded-lg">ClickUp</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">Download</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">About Us</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">Careers</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">Customers</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">Community</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">Affiliate &
+					Referrals</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">Press</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">Brand</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">Product
+					Roadmap</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">Status</p>
+			</div>
+
+			<div class="text-left">
+				<p class="font-semibold text-black hover:bg-white py-1 px-1 cursor-pointer rounded-lg">Features</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">Chat</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">Enterprise
+					Search</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">AI Notetaker
+				</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">Gantt Charts
+				</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">Dashboard</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">Calender</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">Automations
+				</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">Forms</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">Notepad</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">Whiteboards
+				</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">Docs</p>
+			</div>
+
+			<div class="text-left">
+				<p class="font-semibold text-black hover:bg-white py-1 px-1 cursor-pointer rounded-lg">Resources</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">Help Docs</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">On-Demand Demo
+				</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">ClickUp
+					University</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">Webinars</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">Events</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">Templates</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">Import</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">Api</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">Consultants
+				</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">Partners</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">Contact Us</p>
+			</div>
+
+
+			<div class="text-left">
+				<p class="font-semibold text-black hover:bg-white py-1 px-1 cursor-pointer rounded-lg">Compare</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">vs Monday</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">vs Notion</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">vs Asana</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">vs Jira</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">vs Trello</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">vs Slack</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">vs MS Project
+				</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">vs Smartsheet
+				</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">vs Airtable
+				</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">vs Basecamp
+				</p>
+				<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">vs Todoist</p>
+			</div>
+
+			<div class="text-left space-y-5">
+				<div>
+					<p class="font-semibold text-black hover:bg-white py-1 px-1 cursor-pointer rounded-lg">Learn</p>
+					<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">Blog</p>
+					<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">Software
+						Team Hub</p>
+					<p class="text-gray-600 hover:bg-white py-1 px-1 cursor-pointer rounded-lg font-semibold">Agency Hub
+					</p>
+				</div>
+
+				<div>
+					<p class="font-semibold text-black hover:bg-white py-1 px-1 cursor-pointer rounded-lg mb-3">Connect</p>
+					<span class="bg-blue-950 p-1 rounded-lg"><i class="text-white fa-brands fa-linkedin"></i></span>
+					<span class="bg-blue-950 p-1 rounded-lg"><i class="text-white fa-brands fa-facebook"></i></span>
+					<span class="bg-blue-950 p-1 rounded-lg"><i class="text-white fa-brands fa-instagram"></i></span>
+					<span class="bg-blue-950 p-1 rounded-lg"><i class="text-white fa-brands fa-x-twitter"></i></span>
+					
+				</div>
+
+			</div>
+
+
+		</div>
+
+	</footer>
+
+	<footer class="flex md:flex-row flex-col gap-5 justify-between items-center border-t border-black/20 py-[2rem] ">
+		<div class="flex gap-2 xl:pl-[9rem] lg:pl-[5rem] xs:pl-[1rem] p-4">
+			<div>
+				<img class="rounded-lg"src="./apple.png" alt="img">
+			</div>
+			<div>
+				<img class="rounded-lg"src="./playstore.png" alt="img">
+			</div>
+			<div>
+				<img class="rounded-lg"src="./microsoft.png" alt="img">
+			</div>
+		</div>
+
+		<div class="text-sm text-gray-500 flex gap-2 md:pr-[4rem]">
+			<p>© 2025 ClickUp</p>
+			<p>Security</p>
+			<p>Privacy</p>
+			<p>Terms</p>
+		</div>
+
+	</footer>
+
+
+</body>
+
+</html>

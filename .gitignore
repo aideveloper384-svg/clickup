@@ -1,0 +1,12 @@
+# Dependencies (Crucial to ignore)
+node_modules/
+
+# Local configuration and environment variables
+.env
+.env.local
+
+# Build logs and system artifacts
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
