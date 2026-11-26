@@ -26,7 +26,7 @@ Reference checked on 2026-11-26 against the public [ClickUp website](https://cli
 
 | Page name | Original ClickUp URL | Local route | Navigation/footer location | Priority | Required sections | Required interactions | Required assets | Implementation status |
 |---|---|---|---|---|---|---|---|---|
-| Homepage | https://clickup.com/ | `/` | Logo; global | P0 | Preserve all existing homepage sections; repaired semantic header/main/footer | All CTAs; use-case tabs; template filters; shared navigation | Existing local screenshots/logos and existing media composition | Existing baseline captured; repair pending |
+| Homepage | https://clickup.com/ | `/` | Logo; global | P0 | Preserve all existing homepage sections; repaired semantic header/main/footer | All CTAs; use-case tabs; template filters; shared navigation | Existing local screenshots/logos and existing media composition | Shared semantic repair verified at 375/768/1024/1440; linked destination pages remain pending |
 | Brain² / Brain AI | https://clickup.com/brain | `/brain/` | Intelligence; homepage; footer | P0 | Verified Brain² hero, context/intelligence capabilities, artifacts, agents, CTA | Navigation; relevant tabs/accordions; demo-safe CTA | Brain logos; verified reference imagery | Pending |
 | Product overview / All features | https://clickup.com/features | `/features/` | Product; mobile; footer | P0 | Feature-category hero and linked feature catalog | Search/filter; navigation | Local product screenshots and icons | Pending |
 | Pricing | https://clickup.com/pricing | `/pricing/` | Header; mobile; footer | P0 | Verified plan cards, plan comparison, FAQs, CTA | Monthly/yearly toggle; accessible FAQs | Shared branding/icons | Pending |
@@ -34,7 +34,7 @@ Reference checked on 2026-11-26 against the public [ClickUp website](https://cli
 | Contact Sales | https://clickup.com/contact/contact-sales | `/contact/contact-sales/` | Learn/help; CTA | P0 | Contact hero, labeled demo form, expectations/related links | Validation, inline errors, explicit demo success | Shared branding | Pending |
 | Login | https://app.clickup.com/login | `/login/` | Header; mobile | P0 | Login demo explanation and semantic form | Validation; password visibility; demo success | Shared branding | Pending |
 | Signup | https://app.clickup.com/signup | `/signup/` | Header; mobile; homepage CTAs | P0 | Signup demo explanation and semantic form | Validation; password visibility; demo success | Shared branding | Pending |
-| 404 | No original page required | `/404.html` | Unmatched routes | P0 | Not-found message and recovery links | Working home/product/pricing links | Shared branding | Pending |
+| 404 | No original page required | `/404.html` | Unmatched routes | P0 | Not-found message and recovery links | Working home/product/pricing links | Shared branding | Implemented; unknown route returns HTTP 404 and custom page |
 | Super Agents | https://clickup.com/brain/agents | `/brain/agents/` | Intelligence; mobile | P0 | Standard sections tailored to verified agent positioning | Standard interactions | Reference imagery | Pending |
 | Artifacts² | https://clickup.com/brain/artifacts | `/brain/artifacts/` | Intelligence; homepage promo | P0 | Standard sections for prompt-built artifacts | Standard interactions | Reference imagery | Pending |
 | Skills | https://clickup.com/brain/skills | `/brain/skills/` | Intelligence; footer | P0 | Standard sections for reusable AI workflows | Standard interactions | Reference imagery | Pending |
@@ -166,8 +166,10 @@ These are not separate public `clickup.com` marketing page types and will not be
 - [x] Inspect source HTML, input/generated CSS, Tailwind config, scripts, redirects, local images/logos/fonts, and assets.
 - [x] Run untouched homepage and capture/inspect 1440 px and 375 px baseline screenshots.
 - [x] Inspect current rendered desktop header, all four dropdowns, mobile menu, footer destinations, and primary live page content.
-- [ ] Batch 2: add shared partials/data-driven static build, real development/preview servers, complete CSS scanning, multipage 404 redirects, and repair homepage without visual redesign.
-- [ ] Batch 2 verification: production build; direct/refresh homepage; all shared navigation and homepage CTAs; 375/768/1024/1440 checks; console/network checks; screenshots; focused commit.
+- [x] Batch 2: add shared partials/data-driven static build, real development/preview servers, complete CSS scanning, multipage 404 redirects, and repair homepage without visual redesign.
+- [x] Batch 2 verification: production build; direct/refresh homepage; dropdown/mobile/tab interactions; 375/768/1024/1440 overflow checks; zero console errors/failed responses; inspected screenshots. Homepage destination availability is verified in Batch 3 once those routes exist.
+
+Batch 2 evidence is in `qa/batch2/` (ignored by Git). The 1024 px header overflow found in the first pass was fixed and retested. External service links, official social profiles, and store badges are live links in the shared shell.
 - [ ] Batch 3: implement every P0 route and alias above; verify pricing values/toggle, forms, navigation, 404 behavior, routes, four viewports, console/network, screenshots; update statuses and commit.
 - [ ] Batch 4: implement P1 feature/solution pages from structured data; verify routes/interactions/viewports/console/network/screenshots; update statuses and commit.
 - [ ] Batch 5: implement resource indexes and generated template/integration/customer/blog/comparison detail routes; verify search/filter/empty states and direct detail refreshes; update statuses and commit.

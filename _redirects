@@ -1,1 +1,7 @@
-/*    /index.html   200
+/enterprise /plans/enterprise/ 301
+/enterprise/ /plans/enterprise/ 301
+/contact-sales /contact/contact-sales/ 301
+/contact-sales/ /contact/contact-sales/ 301
+/solutions /teams/ 301
+/solutions/ /teams/ 301
+/* /404.html 404
