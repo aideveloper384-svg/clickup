@@ -1,0 +1,177 @@
+# ClickUp public website page inventory
+
+Reference checked on 2026-11-26 against the public [ClickUp website](https://clickup.com), its rendered desktop dropdowns, its opened mobile menu, and the current footer. The existing homepage remains the visual baseline even though the live homepage has since changed.
+
+## Verification and scope
+
+- Baseline screenshots: `qa/baseline/home-desktop.png` (1440 px) and `qa/baseline/home-mobile.png` (375 px). Both were captured from the untouched local site and visually inspected.
+- Reference captures: `qa/reference/`, including all four desktop dropdowns and the opened mobile menu.
+- Verified current yearly prices: Free Forever $0; Core $9/user/month (regular $12); Business $17/user/month (regular $25); Enterprise custom; Max $100/user/month (regular $120). Source: [current pricing](https://clickup.com/pricing).
+- Verified current positioning includes Brain², Super Agents, Artifacts², Skills, Brain MAX, the Core plan, and the Max plan. These replace older assumptions about plan names and Brain branding.
+- `/solutions`, `/resources`, and `/terms/accessibility` returned HTTP 403 through the text reference fetcher. The rendered header establishes `/teams` and `/industries` as the current solution indexes. A local `/resources/` aggregate will satisfy the requested Resources/Learn index, but is not represented as a verified live ClickUp URL.
+- Contact Sales is linked at `/contact/contact-sales`; Enterprise is linked at `/plans/enterprise`. Local routes follow those current URLs. `/contact-sales/` and `/enterprise/` will be local aliases.
+- Login and signup are local, explicitly labeled frontend demonstrations. No account, authentication, payment, email, AI, or CRM request is server-backed.
+- Third-party destinations (app stores, social sites, Help Center, University, developer documentation, status, community, and Kill Work Sprawl) remain useful external links rather than pretending to replicate those separate services.
+- Large collections will be generated from local structured data and shared templates. They are representative local catalogs, not claims to contain every article, template, integration, customer, or partner published by ClickUp.
+
+### Shared requirements used below
+
+- **Standard sections:** shared header/dropdowns/mobile menu, one meaningful `h1`, relevant hero/content/related-links sections, shared CTA, and shared footer.
+- **Standard interactions:** keyboard/click dropdowns, nested mobile navigation, Escape/outside-click dismissal, working local links, visible focus, and reduced-motion support.
+- **Standard assets:** existing ClickUp logos, Urbanist/Fraunces/Handlee, local reference-derived product imagery where available, and local icons. No unrelated stock imagery.
+- **Collection sections:** hero, search/filter controls, generated cards, empty state, related collections, CTA, and footer.
+- **Detail sections:** hero/summary, reusable content body, related items, CTA, and footer.
+
+## P0 — global, primary, and dropdown destinations
+
+| Page name | Original ClickUp URL | Local route | Navigation/footer location | Priority | Required sections | Required interactions | Required assets | Implementation status |
+|---|---|---|---|---|---|---|---|---|
+| Homepage | https://clickup.com/ | `/` | Logo; global | P0 | Preserve all existing homepage sections; repaired semantic header/main/footer | All CTAs; use-case tabs; template filters; shared navigation | Existing local screenshots/logos and existing media composition | Existing baseline captured; repair pending |
+| Brain² / Brain AI | https://clickup.com/brain | `/brain/` | Intelligence; homepage; footer | P0 | Verified Brain² hero, context/intelligence capabilities, artifacts, agents, CTA | Navigation; relevant tabs/accordions; demo-safe CTA | Brain logos; verified reference imagery | Pending |
+| Product overview / All features | https://clickup.com/features | `/features/` | Product; mobile; footer | P0 | Feature-category hero and linked feature catalog | Search/filter; navigation | Local product screenshots and icons | Pending |
+| Pricing | https://clickup.com/pricing | `/pricing/` | Header; mobile; footer | P0 | Verified plan cards, plan comparison, FAQs, CTA | Monthly/yearly toggle; accessible FAQs | Shared branding/icons | Pending |
+| Enterprise | https://clickup.com/plans/enterprise | `/plans/enterprise/` | Header; Solutions; footer | P0 | Verified enterprise AI, customer outcomes, uptime, residency, compliance, support, CTA | Customer carousel if present; CTA | Verified enterprise imagery | Pending |
+| Contact Sales | https://clickup.com/contact/contact-sales | `/contact/contact-sales/` | Learn/help; CTA | P0 | Contact hero, labeled demo form, expectations/related links | Validation, inline errors, explicit demo success | Shared branding | Pending |
+| Login | https://app.clickup.com/login | `/login/` | Header; mobile | P0 | Login demo explanation and semantic form | Validation; password visibility; demo success | Shared branding | Pending |
+| Signup | https://app.clickup.com/signup | `/signup/` | Header; mobile; homepage CTAs | P0 | Signup demo explanation and semantic form | Validation; password visibility; demo success | Shared branding | Pending |
+| 404 | No original page required | `/404.html` | Unmatched routes | P0 | Not-found message and recovery links | Working home/product/pricing links | Shared branding | Pending |
+| Super Agents | https://clickup.com/brain/agents | `/brain/agents/` | Intelligence; mobile | P0 | Standard sections tailored to verified agent positioning | Standard interactions | Reference imagery | Pending |
+| Artifacts² | https://clickup.com/brain/artifacts | `/brain/artifacts/` | Intelligence; homepage promo | P0 | Standard sections for prompt-built artifacts | Standard interactions | Reference imagery | Pending |
+| Skills | https://clickup.com/brain/skills | `/brain/skills/` | Intelligence; footer | P0 | Standard sections for reusable AI workflows | Standard interactions | Reference imagery | Pending |
+| Cloud Agents | https://clickup.com/brain/cloud-agents | `/brain/cloud-agents/` | Intelligence | P0 | Standard sections | Standard interactions | Reference imagery | Pending |
+| Ambient Agents | https://clickup.com/brain/ambient-agents | `/brain/ambient-agents/` | Intelligence; footer | P0 | Standard sections | Standard interactions | Reference imagery | Pending |
+| Subagents | https://clickup.com/brain/subagents | `/brain/subagents/` | Intelligence | P0 | Standard sections | Standard interactions | Reference imagery | Pending |
+| Agent Workflows | https://clickup.com/brain/workflows | `/brain/workflows/` | Intelligence; footer | P0 | Standard sections | Standard interactions | Reference imagery | Pending |
+| Browser Automation | https://clickup.com/brain/browser-automation | `/brain/browser-automation/` | Intelligence; footer | P0 | Standard sections | Standard interactions | Reference imagery | Pending |
+| Process Miner | https://clickup.com/solutions/process-miner | `/solutions/process-miner/` | Intelligence | P0 | Standard sections | Standard interactions | Reference imagery | Pending |
+| Custom Apps | https://clickup.com/brain/custom-apps | `/brain/custom-apps/` | Intelligence | P0 | Standard sections | Standard interactions | Reference imagery | Pending |
+| Brain MAX | https://clickup.com/brain/max | `/brain/max/` | Intelligence; footer/download | P0 | Standard sections; verified model/context claims only | Platform/download links | Brain MAX reference assets | Pending |
+| AI Notetaker | https://clickup.com/brain/ai-notetaker | `/brain/ai-notetaker/` | Intelligence; footer | P0 | Standard sections | Standard interactions | Reference imagery | Pending |
+| Talk to Brain | https://clickup.com/brain/voice | `/brain/voice/` | Intelligence; footer | P0 | Standard sections | Standard interactions | Reference imagery | Pending |
+| Context Engine | https://clickup.com/brain/context-engine | `/brain/context-engine/` | Intelligence | P0 | Standard sections | Standard interactions | Reference imagery | Pending |
+| Enterprise Search | https://clickup.com/brain/enterprise-search | `/brain/enterprise-search/` | Intelligence; footer | P0 | Standard sections | Standard interactions | Reference imagery | Pending |
+| AI Projects | https://clickup.com/brain/projects | `/brain/projects/` | Intelligence; footer | P0 | Standard sections | Standard interactions | Reference imagery | Pending |
+| Creative Studio | https://clickup.com/brain/creative-studio | `/brain/creative-studio/` | Intelligence; footer | P0 | Standard sections | Standard interactions | Reference imagery | Pending |
+| Tasks | https://clickup.com/features/tasks | `/features/tasks/` | Product; homepage; mobile | P0/P1 | Verified tasks hero, without/with comparison, connected work, AI, CTA | Standard interactions | Verified task imagery | Pending |
+| Dashboards | https://clickup.com/features/dashboards | `/features/dashboards/` | Product; footer | P0/P1 | Standard sections | Standard interactions | Reference imagery | Pending |
+| Board | https://clickup.com/features/kanban-board | `/features/kanban-board/` | Product; homepage | P0/P1 | Standard sections | Standard interactions | Reference imagery | Pending |
+| Gantt | https://clickup.com/features/gantt-chart-view | `/features/gantt-chart-view/` | Product; footer | P0/P1 | Standard sections | Standard interactions | Reference imagery | Pending |
+| Views | https://clickup.com/features/views | `/features/views/` | Product; footer | P0/P1 | Standard sections | View tabs if shown | Reference imagery | Pending |
+| Goals | https://clickup.com/features/goals | `/features/goals/` | Product; homepage | P0/P1 | Standard sections | Standard interactions | Reference imagery | Pending |
+| Sprints | https://clickup.com/features/sprints | `/features/sprints/` | Product; homepage | P0/P1 | Standard sections | Standard interactions | Reference imagery | Pending |
+| Chat | https://clickup.com/features/chat | `/features/chat/` | Product; homepage; footer | P0/P1 | Verified chat/work hero and connected chat content | Standard interactions | Verified chat imagery | Pending |
+| SyncUp | https://clickup.com/features/sync-up | `/features/sync-up/` | Product | P0/P1 | Standard sections | Standard interactions | Reference imagery | Pending |
+| Inbox | https://clickup.com/features/inbox | `/features/inbox/` | Product | P0/P1 | Standard sections | Standard interactions | Reference imagery | Pending |
+| Clips | https://clickup.com/features/clips | `/features/clips/` | Product | P0/P1 | Standard sections | Video controls only where functional | Reference imagery | Pending |
+| Docs & Wikis | https://clickup.com/features/docs | `/features/docs/` | Product; homepage; footer | P0/P1 | Verified docs hero, comparison, connected/collaborative/lasting content, AI | Standard interactions | Verified docs imagery | Pending |
+| Sheets | https://clickup.com/features/sheets | `/features/sheets/` | Product; footer | P0/P1 | Standard sections | Standard interactions | Reference imagery | Pending |
+| Notepad | https://clickup.com/features/notepad | `/features/notepad/` | Product; footer | P0/P1 | Standard sections | Standard interactions | Reference imagery | Pending |
+| Whiteboards | https://clickup.com/features/whiteboards | `/features/whiteboards/` | Product; homepage; footer | P0/P1 | Standard sections | Standard interactions | Existing/reference whiteboard imagery | Pending |
+| Mind Maps | https://clickup.com/features/mind-maps | `/features/mind-maps/` | Product; footer | P0/P1 | Standard sections | Standard interactions | Reference imagery | Pending |
+| Wiki / Knowledge Management | https://clickup.com/features/knowledge-management | `/features/knowledge-management/` | Product | P0/P1 | Standard sections | Standard interactions | Reference imagery | Pending |
+| Forms | https://clickup.com/features/forms | `/features/forms/` | Product; homepage | P0/P1 | Standard sections | Any sample form is explicitly local/demo | Reference imagery | Pending |
+| Calendar | https://clickup.com/features/calendar | `/features/calendar/` | Product; homepage; footer | P0/P1 | Standard sections | Calendar controls only if functional | Reference imagery | Pending |
+| Scheduling | https://clickup.com/features/scheduling | `/features/scheduling/` | Product | P0/P1 | Standard sections | Standard interactions | Reference imagery | Pending |
+| Automations | https://clickup.com/features/automations | `/features/automations/` | Product; homepage; footer | P0/P1 | Standard sections | Standard interactions | Reference imagery | Pending |
+| Time Tracking | https://clickup.com/features/project-time-tracking | `/features/project-time-tracking/` | Product; homepage; footer | P0/P1 | Standard sections | Standard interactions | Reference imagery | Pending |
+| Integrations index | https://clickup.com/integrations | `/integrations/` | Product; footer | P0/P1 | Collection sections plus MCP/API/embed content | Search/category filters | Verified integration icons | Pending |
+| Downloads | https://clickup.com/download | `/download/` | Product; footer | P0 | Desktop/mobile/Brain MAX download information | Real external store/download links | Existing store badges | Pending |
+| On-demand demo | https://clickup.com/on-demand-demo | `/on-demand-demo/` | Product; Learn; header | P0 | Demo information and explicit local demo form | Validation and demo feedback | Reference imagery | Pending |
+| Teams / Solutions index | https://clickup.com/teams | `/teams/` | Solutions; mobile | P0/P1 | Verified organization/team/workflow cards and CTA | Filters or working team links | Verified team imagery | Pending |
+| Project management | https://clickup.com/teams/project-management | `/teams/project-management/` | Solutions; homepage | P0/P1 | Standard sections | Standard interactions | Verified solution imagery | Pending |
+| Product development | https://clickup.com/teams/software | `/teams/software/` | Solutions | P0/P1 | Standard sections | Standard interactions | Verified solution imagery | Pending |
+| Operations | https://clickup.com/teams/operations | `/teams/operations/` | Solutions | P0/P1 | Standard sections | Standard interactions | Verified solution imagery | Pending |
+| IT & PMO | https://clickup.com/teams/it-pmo | `/teams/it-pmo/` | Solutions; homepage | P0/P1 | Standard sections | Standard interactions | Verified solution imagery | Pending |
+| Marketing | https://clickup.com/teams/marketing | `/teams/marketing/` | Solutions | P0/P1 | Standard sections | Standard interactions | Verified solution imagery | Pending |
+| Human Resources | https://clickup.com/teams/human-resources | `/teams/human-resources/` | Solutions | P0/P1 | Standard sections | Standard interactions | Verified solution imagery | Pending |
+| Sales | https://clickup.com/teams/sales | `/teams/sales/` | Solutions | P0/P1 | Standard sections | Standard interactions | Verified solution imagery | Pending |
+| Startup | https://clickup.com/teams/startup | `/teams/startup/` | Solutions | P0/P1 | Standard sections | Standard interactions | Verified solution imagery | Pending |
+| Small Business Suite | https://clickup.com/companies/small-business-suite | `/companies/small-business-suite/` | Solutions | P0/P1 | Standard sections | Standard interactions | Verified solution imagery | Pending |
+| Non-profit | https://clickup.com/teams/non-profit | `/teams/non-profit/` | Solutions | P0/P1 | Standard sections | Standard interactions | Verified solution imagery | Pending |
+| Healthcare | https://clickup.com/teams/health | `/teams/health/` | Solutions | P0/P1 | Standard sections | Standard interactions | Verified solution imagery | Pending |
+| Education | https://clickup.com/teams/education | `/teams/education/` | Solutions | P0/P1 | Standard sections | Standard interactions | Verified solution imagery | Pending |
+| Agencies & Services | https://clickup.com/teams/creative-agencies | `/teams/creative-agencies/` | Solutions | P0/P1 | Standard sections | Standard interactions | Verified solution imagery | Pending |
+| Consumer & Retail | https://clickup.com/p/task-management-software/retail-chains | `/p/task-management-software/retail-chains/` | Solutions | P0/P1 | Standard sections | Standard interactions | Verified solution imagery | Pending |
+| Construction | https://clickup.com/teams/construction | `/teams/construction/` | Solutions | P0/P1 | Standard sections | Standard interactions | Verified solution imagery | Pending |
+| Government | https://clickup.com/p/task-management-software/government | `/p/task-management-software/government/` | Solutions | P0/P1 | Standard sections | Standard interactions | Verified solution imagery | Pending |
+| Industries index | https://clickup.com/industries | `/industries/` | Solutions | P0/P1 | Collection sections | Search/filter | Verified solution imagery | Pending |
+| Custom agent solutions | https://clickup.com/ai-solutions/certified-agents | `/ai-solutions/certified-agents/` | Solutions | P0/P1 | Standard sections | Standard interactions | Reference imagery | Pending |
+| Video tutorials | https://clickup.com/videos | `/videos/` | Learn | P0/P1 | Collection sections | Search/filter; usable video links | Local/reference thumbnails | Pending |
+| Webinars | https://clickup.com/webinars | `/webinars/` | Learn; footer | P0/P1 | Collection sections | Search/filter; demo registration feedback if used | Local/reference thumbnails | Pending |
+| Blog index | https://clickup.com/blog | `/blog/` | Learn; footer | P0/P1 | Verified blog hero/categories/articles and demo newsletter | Search/filter; validated demo subscription | Local article imagery | Pending |
+| Customers index | https://clickup.com/customers | `/customers/` | Learn; footer; homepage | P0/P1 | Verified customer outcomes/metrics and generated story cards | Search/filter | Verified customer logos/images | Pending |
+| Guides & reports | https://clickup.com/general-resources/guides-and-reports | `/general-resources/guides-and-reports/` | Learn | P0/P1 | Collection sections | Search/filter | Local/reference covers | Pending |
+| Professional services | https://clickup.com/professional-services | `/professional-services/` | Learn | P0/P1 | Standard sections | Contact/demo links | Reference imagery | Pending |
+| Premium support | https://clickup.com/support-services | `/support-services/` | Learn | P0/P1 | Standard sections | Contact/demo links | Reference imagery | Pending |
+| Partners | https://clickup.com/partners | `/partners/` | Learn; footer | P0/P2 | Verified partner search/filter catalog and CTA | Search and filter | Partner logos where locally available | Pending |
+
+## P1 — resource collections and reusable detail types
+
+| Page name or type | Original ClickUp URL | Local route | Navigation/footer location | Priority | Required sections | Required interactions | Required assets | Implementation status |
+|---|---|---|---|---|---|---|---|---|
+| Resources / Learn aggregate | No live `/resources` page verified | `/resources/` | Repaired Resources/Learn navigation | P1 | Collection sections spanning blog, guides, videos, webinars, customers | Search/category filter | Shared/local collection assets | Pending |
+| Templates index | https://clickup.com/templates | `/templates/` | Homepage; footer | P1 | Collection sections | Search/category/team filters | Local template screenshots | Pending |
+| Template detail type | `https://clickup.com/templates/...` | `/templates/{slug}/` | Template cards | P1 | Detail sections with local sample content | Related template links; demo CTA | Local template screenshots | Pending |
+| Integration detail type | `https://clickup.com/integrations/...` | `/integrations/{slug}/` | Integration cards | P1 | Detail sections with verified integration names | Related integrations; external vendor links only when known | Verified integration icons | Pending |
+| Customer story detail type | `https://clickup.com/customers/...` | `/customers/{slug}/` | Customer cards | P1 | Detail sections; verified quotes/metrics only where sourced | Related stories | Verified customer assets | Pending |
+| Blog article detail type | `https://clickup.com/blog/...` | `/blog/{slug}/` | Blog cards | P1 | Detail sections with title/category/source link and local summary | Article navigation; demo newsletter | Local article imagery | Pending |
+| Comparison index | https://clickup.com/compare | `/compare/` | Product/footer | P1 | Verified comparison overview and comparison links | Comparison selection/links | Verified comparison imagery | Pending |
+| Comparison detail type | `https://clickup.com/compare/...` | `/compare/{slug}/` (preserve nested `/compare/vs/...` where applicable) | Compare cards/footer | P1 | Reusable overview, capability table, FAQ, CTA; no unverified competitor claims | Accessible FAQs | Shared/reference imagery | Pending |
+| Import | https://clickup.com/import | `/import/` | Footer | P1/P2 | Supported import guidance and CTA | Working related links | Shared icons | Pending |
+| ClickUp 4.0 | https://clickup.com/v4 | `/v4/` | Homepage promo | P1 | Standard sections based on verified reference | Standard interactions | Reference imagery | Pending |
+| AI execution solution type | `https://clickup.com/ai-solutions/...` | `/ai-solutions/{slug}/` | Homepage use-case CTAs | P1 | Standard sections for project/campaign/agile/strategic execution | Standard interactions | Reference imagery | Pending |
+| Design team | https://clickup.com/teams/design | `/teams/design/` | Homepage use-case CTA | P1 | Standard sections | Standard interactions | Verified solution imagery | Pending |
+| Personal/task management | Linked from Teams reference | `/teams/personal/` | Teams index | P1 | Standard sections | Standard interactions | Verified solution imagery | Pending |
+| Remote teams | Linked from Teams reference | `/teams/remote-teams/` | Teams index | P1 | Standard sections | Standard interactions | Verified solution imagery | Pending |
+
+## P2 — company, support, and legal destinations
+
+| Page name | Original ClickUp URL | Local route | Navigation/footer location | Priority | Required sections | Required interactions | Required assets | Implementation status |
+|---|---|---|---|---|---|---|---|---|
+| About Us | https://clickup.com/about | `/about/` | Footer | P2 | Verified mission/convergence narrative and CTA | Standard interactions | Verified company imagery | Pending |
+| Careers | https://clickup.com/careers | `/careers/` | Footer | P2 | Verified mission, values, benefits, equal-opportunity text, current listed-role links | Job filtering only if implemented | Verified careers imagery | Pending |
+| Affiliates | https://clickup.com/partners/affiliates | `/partners/affiliates/` | Footer | P2 | Program information and contact CTA | Demo-safe form or real links | Shared branding | Pending |
+| Events | https://clickup.com/events | `/events/` | Footer | P2 | Collection sections | Search/filter | Local/reference event imagery | Pending |
+| Reviews | https://clickup.com/reviews | `/reviews/` | Footer | P2 | Verified review-source content and CTA | External review links where known | Verified award assets | Pending |
+| Press | https://clickup.com/press | `/press/` | Footer | P2 | Verified press intro and generated coverage cards | Working article/source links | Verified press images | Pending |
+| Brand | https://clickup.com/brand | `/brand/` | Footer | P2 | Brand guidance and available local assets | Working asset downloads | Existing local logos | Pending |
+| Research | https://clickup.com/research | `/research/` | Footer | P2 | Research collection and external verified reports | Search/filter | Local/reference covers | Pending |
+| Community | https://clickup.com/community | `/community/` | Footer | P2 | Community information and real external/community links | Standard interactions | Shared branding | Pending |
+| Security | https://clickup.com/terms/security-policy | `/terms/security-policy/` | Footer | P2 | Searchable reusable legal layout; sourced security sections | Table of contents | Shared branding | Pending |
+| Privacy | https://clickup.com/terms/privacy | `/terms/privacy/` | Footer | P2 | Reusable legal layout with verified effective date and key sourced sections | Table of contents | Shared branding | Pending |
+| Terms | https://clickup.com/terms | `/terms/` | Footer | P2 | Reusable legal layout with verified effective date and key sourced sections | Table of contents | Shared branding | Pending |
+| Cookies & Tracking | https://clickup.com/terms/cookies | `/terms/cookies/` | Cookie preferences/legal links | P2 | Reusable legal layout and local cookie preferences | Accessible preference controls with local-only storage | Shared branding | Pending |
+| Accessibility | https://clickup.com/terms/accessibility | `/terms/accessibility/` | Legal links | P2 | Accessibility statement with verification limitation clearly noted | Contact links | Shared branding | Pending |
+| Data Protection Addendum | Linked from current Privacy Policy | `/terms/data-protection-addendum/` | Privacy/legal | P2 | Legal overview and authoritative source link; no invented full legal text | Table of contents/source link | Shared branding | Pending |
+
+## External service destinations retained as real links
+
+These are not separate public `clickup.com` marketing page types and will not be presented as locally implemented pages.
+
+| Destination | Original URL | Location | Status |
+|---|---|---|---|
+| ClickUp University | https://university.clickup.com/ | Learn; footer | External service link pending |
+| 24/7 Help Center | https://help.clickup.com/hc/en-us | Learn; footer | External service link pending |
+| Developer API | https://developer.clickup.com/ | Footer | External service link pending |
+| ClickUp MCP | https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server | Intelligence; footer | External documentation link pending |
+| Status | https://status.clickup.com/ | Footer | External service link pending |
+| Kill Work Sprawl / State of AI | https://sprawl.work/ and `/research/ai-workforce` | Learn; Intelligence | External research links pending |
+| Community platform | Current community destination | Footer | Verify and link; local `/community/` overview pending |
+| iOS, Android, Mac, Windows | Official store/download destinations | Product; footer | Real external/download links pending |
+| LinkedIn, Facebook, Instagram, X | Official ClickUp social profiles | Footer | Verify and link |
+| ClickUp MCP / API | https://developer.clickup.com/ | Integrations | External documentation link pending |
+
+## Verification batches and exact remaining-work checklist
+
+- [x] Inspect source HTML, input/generated CSS, Tailwind config, scripts, redirects, local images/logos/fonts, and assets.
+- [x] Run untouched homepage and capture/inspect 1440 px and 375 px baseline screenshots.
+- [x] Inspect current rendered desktop header, all four dropdowns, mobile menu, footer destinations, and primary live page content.
+- [ ] Batch 2: add shared partials/data-driven static build, real development/preview servers, complete CSS scanning, multipage 404 redirects, and repair homepage without visual redesign.
+- [ ] Batch 2 verification: production build; direct/refresh homepage; all shared navigation and homepage CTAs; 375/768/1024/1440 checks; console/network checks; screenshots; focused commit.
+- [ ] Batch 3: implement every P0 route and alias above; verify pricing values/toggle, forms, navigation, 404 behavior, routes, four viewports, console/network, screenshots; update statuses and commit.
+- [ ] Batch 4: implement P1 feature/solution pages from structured data; verify routes/interactions/viewports/console/network/screenshots; update statuses and commit.
+- [ ] Batch 5: implement resource indexes and generated template/integration/customer/blog/comparison detail routes; verify search/filter/empty states and direct detail refreshes; update statuses and commit.
+- [ ] Batch 6: implement company/legal/remaining footer pages and external links; verify legal source labels and cookie preferences; update statuses and commit.
+- [ ] Batch 7: clean-install build, crawl every local link, open every inventoried local route directly, check one `h1`, overflow at all four widths, keyboard controls, reduced motion, console and failed assets, and inspect representative screenshots for every template.
+- [ ] Update README with installation, real development server, build, preview, routing, content updates, collection generation, and known limitations.
+- [ ] Produce final QA summary with tested routes and any genuinely blocked items. Do not call the replica complete while any required batch remains unchecked.
