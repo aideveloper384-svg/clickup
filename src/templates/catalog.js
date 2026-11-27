@@ -42,7 +42,7 @@ function solutionsIndex(solutions, industries = false) {
 function referenceLanding(route, custom = {}) {
   const source = require('../data/reference-pages.json').find(page => page.route === route);
   const headline = custom.title || source.headings.find(heading => heading.level === 'h1')?.text || source.title;
-  const sections = source.headings.filter(heading => heading.level === 'h2').slice(0, 6).map(title => ({ title, description: custom.description || source.description, icon: custom.icon || 'fa-layer-group' }));
+  const sections = source.headings.filter(heading => heading.level === 'h2').slice(0, 6).map(heading => ({ title: heading.text, description: custom.description || source.description, icon: custom.icon || 'fa-layer-group' }));
   return `<main id="main-content">${hero({ eyebrow: custom.eyebrow || 'CLICKUP RESOURCES', title: escapeHtml(headline), description: escapeHtml(custom.description || source.description), image: custom.image || '/assets/images/Screenshot-3.png', imageAlt: headline })}${sections.length ? sectionGrid(sections) : ''}${verifiedLink(`https://clickup.com${route}`)}{{cta}}</main>`;
 }
 

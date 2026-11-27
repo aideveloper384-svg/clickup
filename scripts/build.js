@@ -120,7 +120,8 @@ function build() {
   renderPage({ route: '/professional-services/', title: 'Professional Services | ClickUp', description: 'Hands-on onboarding, integration, consulting, and training help.', content: catalog.referenceLanding('/professional-services', { eyebrow: 'PROFESSIONAL SERVICES', icon: 'fa-graduation-cap' }) });
   renderPage({ route: '/support-services/', title: 'Support Services | ClickUp', description: 'Explore ClickUp support services.', content: catalog.referenceLanding('/support-services', { eyebrow: 'PREMIUM SUPPORT', icon: 'fa-headset' }) });
   renderPage({ route: '/customers/cartoon-network/', title: 'Cartoon Network Customer Story | ClickUp™', description: 'How Cartoon Network doubles output in less time with ClickUp.', content: catalog.referenceLanding('/customers/cartoon-network', { eyebrow: 'CUSTOMER STORY', icon: 'fa-building' }) });
-  console.log(`Generated ${2 + 9 + features.length + aiPages.length + solutions.length - 1 + 2 + collectionConfigs.length + 3} pages in dist/.`);
+  renderPage({ route: '/v4/', title: 'ClickUp 4.0 | The Future of Work', description: 'Explore the next era of convergence in ClickUp 4.0.', content: catalog.referenceLanding('/v4', { eyebrow: 'NEW · CLICKUP 4.0', image: '/assets/images/Projects.png', icon: 'fa-wand-magic-sparkles' }) });
+  console.log(`Generated ${2 + 10 + features.length + aiPages.length + solutions.length - 1 + 2 + collectionConfigs.length + 3} pages in dist/.`);
 }
 
 module.exports = { build, renderPage, escapeHtml, linkAttributes, copyDirectory, root, dist };

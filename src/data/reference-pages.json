@@ -10002,5 +10002,758 @@
       "What is Real-time Collaboration and How Can It Benefit Your Team? Alex York Senior Content Marketing Manager"
     ],
     "images": []
+  },
+  {
+    "route": "/v4",
+    "status": 200,
+    "title": "ClickUp 4.0 | The Future of Work",
+    "description": "",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "A New Era of Convergence"
+      },
+      {
+        "level": "h2",
+        "text": "Software is converging. We always knew it would. And it's about time, because sprawl kills time."
+      },
+      {
+        "level": "h2",
+        "text": "App Sprawl"
+      },
+      {
+        "level": "h2",
+        "text": "Context Sprawl"
+      },
+      {
+        "level": "h2",
+        "text": "AI Sprawl"
+      },
+      {
+        "level": "h2",
+        "text": "A New Era of Convergence"
+      },
+      {
+        "level": "h2",
+        "text": "More powerful platform. Same flexible features."
+      },
+      {
+        "level": "h2",
+        "text": "A New Era of Craft and Quality"
+      },
+      {
+        "level": "h3",
+        "text": "Every detail, rethought with purpose"
+      },
+      {
+        "level": "h3",
+        "text": "Quality is our new KPI"
+      },
+      {
+        "level": "h2",
+        "text": "A new era of humans, with Super Agents"
+      },
+      {
+        "level": "h3",
+        "text": "ClickUp Brain"
+      },
+      {
+        "level": "h2",
+        "text": "The only AI that works where you work"
+      },
+      {
+        "level": "h3",
+        "text": "Use @Brain for a 24/7 intelligent assistant."
+      },
+      {
+        "level": "h3",
+        "text": "Humans no longer answer questions."
+      },
+      {
+        "level": "h3",
+        "text": "Never manually assign tasks again."
+      },
+      {
+        "level": "h3",
+        "text": "Type 4x faster with AI Talk to Text, instantly perfected to write like you."
+      },
+      {
+        "level": "h3",
+        "text": "Your company's AI"
+      },
+      {
+        "level": "h3",
+        "text": "Connected to 50+ apps"
+      },
+      {
+        "level": "h3",
+        "text": "Every AI"
+      },
+      {
+        "level": "h2",
+        "text": "Try ClickUp today"
+      }
+    ],
+    "paragraphs": [
+      "Intelligence Product Solutions Learn Pricing Enterprise Get a Demo Login Sign Up Coming soon A New Era of Convergence Try 4.0 now Watch keynote Software is converging. We always knew it would. And it's about time, because sprawl kills time. App Sprawl kills 60 min per day",
+      "Home Sections Chat Chat, meet productivity. Context perfectly connected. SyncUps Instant meetings. Stay in flow. Personal Planner Plan your day perfectly. AI Notetaker Meetings managed by your agent. Team Scheduling Optimized schedules for every team. More powerful platform. Same flexible features. Analytics",
+      "Everything about your team - from priorities to performance.",
+      "Keep everyone perfectly focused and always aligned.",
+      "Finally, organization beyond your imagination.",
+      "Your own private list to put tasks. Complete with views, automations, and agents.",
+      "Flexibility that scales - objects with fields of your choice.",
+      "Everything about your team - from priorities to performance.",
+      "Keep everyone perfectly focused and always aligned.",
+      "Finally, organization beyond your imagination.",
+      "Your own private list to put tasks. Complete with views, automations, and agents.",
+      "Flexibility that scales - objects with fields of your choice.",
+      "Craft arrives at ClickUp. Every pixel hand-perfected for a product that’s cleaner and more refined than ever.",
+      "We surveyed 100,000+ users to measure quality satisfaction. Now published publicly.",
+      "Next milestone Coming soon A new era of humans, with Super Agents Build your own agent Learn More Delegate any task Super Agent Works 24/7 Infinite memory 500+ tool superpowers Delegate any task Infinite memory Build your own agent UPDATE TASK CREATE EVENT SEND EMAIL COMPLETE TASK ClickUp Brain The only AI that works where you work Try 4.0 today Learn more @Brain Agent Use @Brain for a 24/7 intelligent assistant. Ambient Answers Humans no longer answer questions. Project Manager Never manually assign tasks again. Type 4x faster with AI Talk to Text, instantly perfected to write like you. Replaces",
+      "Save 2 hours every day, guaranteed.",
+      "Windows, Chrome and Mac Download free Product Hunt",
+      "A superhuman brain built for you and your team.",
+      "Superpowers to complete 500+ human tasks.",
+      "ChatGPT, Claude, Gemini — unlimited."
+    ],
+    "images": []
+  },
+  {
+    "route": "/ai-solutions/project-execution",
+    "status": 200,
+    "title": "Project Execution Agent Suite | ClickUp",
+    "description": "",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "Accelerate project delivery with agents"
+      },
+      {
+        "level": "h2",
+        "text": "Deliver projects faster with 24/7 AI teammates"
+      },
+      {
+        "level": "h3",
+        "text": "Intake Review Agent"
+      },
+      {
+        "level": "h3",
+        "text": "Project Brief Agent"
+      },
+      {
+        "level": "h3",
+        "text": "Project Plan Agent"
+      },
+      {
+        "level": "h3",
+        "text": "Weekly Update Agent"
+      },
+      {
+        "level": "h3",
+        "text": "Custom Certified Agents"
+      },
+      {
+        "level": "h2",
+        "text": "Deliver projects 35% faster"
+      },
+      {
+        "level": "h2",
+        "text": "Work Sprawl stalls projects that drive growth"
+      },
+      {
+        "level": "h2",
+        "text": "Bring tools, teams, and agents together in ClickUp"
+      },
+      {
+        "level": "h2",
+        "text": "The Agent Suite for your project lifecycle"
+      },
+      {
+        "level": "h3",
+        "text": "Initiate"
+      },
+      {
+        "level": "h3",
+        "text": "Schedule"
+      },
+      {
+        "level": "h3",
+        "text": "Execute"
+      },
+      {
+        "level": "h3",
+        "text": "Track & Manage"
+      },
+      {
+        "level": "h3",
+        "text": "Report & Close Out"
+      },
+      {
+        "level": "h2",
+        "text": "A complete system for project execution"
+      },
+      {
+        "level": "h3",
+        "text": "Proven PMO structure ready on day one"
+      },
+      {
+        "level": "h3",
+        "text": "100% context so agents know your workflows"
+      },
+      {
+        "level": "h3",
+        "text": "Alignment you can actually see"
+      },
+      {
+        "level": "h2",
+        "text": "See real results when PMs and agents team up"
+      },
+      {
+        "level": "h3",
+        "text": "35% faster"
+      },
+      {
+        "level": "h3",
+        "text": "6+ tools"
+      },
+      {
+        "level": "h3",
+        "text": "10x revenue"
+      },
+      {
+        "level": "h2",
+        "text": "Bring your project teams together"
+      },
+      {
+        "level": "h3",
+        "text": "Product & Engineering Teams"
+      },
+      {
+        "level": "h3",
+        "text": "Client Service Delivery"
+      },
+      {
+        "level": "h3",
+        "text": "Strategic Initiatives Teams"
+      },
+      {
+        "level": "h2",
+        "text": "Bring your knowledge and data together"
+      },
+      {
+        "level": "h2",
+        "text": "What project leaders are saying"
+      },
+      {
+        "level": "h2",
+        "text": "Master agent-accelerated project execution"
+      },
+      {
+        "level": "h3",
+        "text": "Meet ClickUp Certified Agents"
+      },
+      {
+        "level": "h3",
+        "text": "The PMO's Playbook to AI-native projects"
+      },
+      {
+        "level": "h3",
+        "text": "The ROI of Consolidating Your Tools"
+      },
+      {
+        "level": "h2",
+        "text": "Ready to accelerate project delivery with Certified Agents?"
+      }
+    ],
+    "paragraphs": [
+      "Intelligence Product Solutions Learn Pricing Enterprise Get a Demo Login Sign Up Project Execution Agent Suite Accelerate project delivery with agents Execute more projects that drive growth with Certified Agents embedded in critical project management workflows. Get a live demo Build a project in minutes 25,000+ reviews from Trusted by the best CERTIFIED AGENTS Deliver projects faster with 24/7 AI teammates Built by ClickUp and embedded across your project lifecycle—so managers can focus on strategy, not busywork. Get a live demo Intake Review Agent Every request, launch-ready. I check submissions, flag missing details, and route to the right reviewers. Project Brief Agent Project Plan Agent Weekly Update Agent Custom Certified Agents Every request, launch-ready. I check submissions, flag missing details, and route to the right reviewers. Convergence + AI Deliver projects 35% faster End Work Sprawl with ClickUp's converged AI workspace. Consolidate your tools, teams, and data in one place. Problem Work Sprawl stalls projects that drive growth Agents need context to work—but project managers face disconnected tools, manual status updates, and zero real-time visibility.",
+      "❌ Juggling 6+ tools every day ❌ Missed deadlines ❌ Zero real-time visibility for leadership ❌ Team confusion over roles and priorities ❌ Burnout, delays, and lost revenue",
+      "Solution Bring tools, teams, and agents together in ClickUp Project managers and agents have full context with every work app they need, teams are always aligned, and visibility is automatic.",
+      "✅ One converged AI workspace ✅ On-time project delivery ✅ Real-time visibility for all stakeholders ✅ Clear ownership and alignment ✅ Accelerated execution and growth"
+    ],
+    "images": []
+  },
+  {
+    "route": "/ai-solutions/campaign-execution",
+    "status": 200,
+    "title": "AI-Powered Marketing Campaign Execution in ClickUp",
+    "description": "",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "Unlock more campaign revenue with agents"
+      },
+      {
+        "level": "h2",
+        "text": "Launch campaigns faster with 24/7 AI teammates"
+      },
+      {
+        "level": "h3",
+        "text": "Campaign Brief Builder"
+      },
+      {
+        "level": "h3",
+        "text": "Brand Voice Agent"
+      },
+      {
+        "level": "h3",
+        "text": "Campaign Reporting Agent"
+      },
+      {
+        "level": "h3",
+        "text": "Approval Flow Agent"
+      },
+      {
+        "level": "h3",
+        "text": "Custom Certified Agents"
+      },
+      {
+        "level": "h2",
+        "text": "Launch campaigns 40% faster"
+      },
+      {
+        "level": "h2",
+        "text": "Work Sprawl is slowing your campaign output"
+      },
+      {
+        "level": "h2",
+        "text": "Bring tools, teams, and agents together in ClickUp"
+      },
+      {
+        "level": "h2",
+        "text": "The Agent Suite for your campaign lifecycle"
+      },
+      {
+        "level": "h3",
+        "text": "Plan"
+      },
+      {
+        "level": "h3",
+        "text": "Manage"
+      },
+      {
+        "level": "h3",
+        "text": "Create"
+      },
+      {
+        "level": "h3",
+        "text": "Track"
+      },
+      {
+        "level": "h3",
+        "text": "Report"
+      },
+      {
+        "level": "h2",
+        "text": "A complete system for campaign execution"
+      },
+      {
+        "level": "h3",
+        "text": "Proven campaign structure ready on day one"
+      },
+      {
+        "level": "h3",
+        "text": "100% context so agents know your brand"
+      },
+      {
+        "level": "h3",
+        "text": "Performance you can actually see"
+      },
+      {
+        "level": "h2",
+        "text": "Unlock real value when marketers and AI team up"
+      },
+      {
+        "level": "h3",
+        "text": "40% faster"
+      },
+      {
+        "level": "h3",
+        "text": "5+ tools"
+      },
+      {
+        "level": "h3",
+        "text": "2x efficiency"
+      },
+      {
+        "level": "h2",
+        "text": "Bring your marketing org together"
+      },
+      {
+        "level": "h3",
+        "text": "Content Production"
+      },
+      {
+        "level": "h3",
+        "text": "Event Activation"
+      },
+      {
+        "level": "h3",
+        "text": "Creative Operations"
+      },
+      {
+        "level": "h2",
+        "text": "Bring your knowledge and data together"
+      },
+      {
+        "level": "h2",
+        "text": "AI-powered marketers deliver real results"
+      },
+      {
+        "level": "h2",
+        "text": "Master AI-powered campaign execution"
+      },
+      {
+        "level": "h3",
+        "text": "How to Run High-Velocity Marketing Campaigns in the Age of AI"
+      },
+      {
+        "level": "h3",
+        "text": "How to Execute Marketing Campaigns with AI"
+      },
+      {
+        "level": "h3",
+        "text": "How to Centralize Your Campaign Execution"
+      },
+      {
+        "level": "h2",
+        "text": "Ready to unlock more campaign revenue with Certified Agents?"
+      }
+    ],
+    "paragraphs": [
+      "Intelligence Product Solutions Learn Pricing Enterprise Get a Demo Login Sign Up Campaign Execution Agent Suite Unlock more campaign revenue with agents Execute more winning campaigns with Certified Agents embedded in critical marketing workflows. Get a live demo Build a campaign in minutes 25,000+ reviews from Trusted by the best AI Agents Launch campaigns faster with 24/7 AI teammates Built by ClickUp, ready to embed across your campaign lifecycle—so marketers can focus on strategy, not busywork. Get a live demo Campaign Brief Builder Conversations become execution plans. I organize tasks, assign owners, and set realistic timelines. Brand Voice Agent Campaign Reporting Agent Approval Flow Agent Custom Certified Agents Conversations become execution plans. I organize tasks, assign owners, and set realistic timelines. Convergence + AI Launch campaigns 40% faster End Work Sprawl with ClickUp's converged AI workspace. Consolidate your tools, teams, and data in one place. Problem Work Sprawl is slowing your campaign output Agents need context to work—but marketers face disconnected tools, endless handoffs, and zero visibility.",
+      "❌ Missed revenue ❌ Inefficient workflows ❌ Delays and bottlenecks ❌ AI without work context ❌ Juggling 12+ tools every day",
+      "Solution Bring tools, teams, and agents together in ClickUp Marketers and agents have full context with every work app they need, teams are always aligned, and visibility is automatic.",
+      "✅ Maximized ROI ✅ Agentic workflows ✅ Real-time execution ✅ AI with full work context ✅ One converged AI workspace"
+    ],
+    "images": []
+  },
+  {
+    "route": "/ai-solutions/agile-execution",
+    "status": 200,
+    "title": "AI-powered Agile Execution in ClickUp",
+    "description": "",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "Ship continuous innovation with AI"
+      },
+      {
+        "level": "h2",
+        "text": "Increase sprint velocity with 24/7 AI teammates"
+      },
+      {
+        "level": "h3",
+        "text": "Product Brief Agent"
+      },
+      {
+        "level": "h3",
+        "text": "Cloud Agents"
+      },
+      {
+        "level": "h3",
+        "text": "QA Assistant Agent"
+      },
+      {
+        "level": "h3",
+        "text": "Certified Agents for Agile"
+      },
+      {
+        "level": "h2",
+        "text": "Ship products 37% faster"
+      },
+      {
+        "level": "h2",
+        "text": "Work Sprawl is killing sprint velocity"
+      },
+      {
+        "level": "h2",
+        "text": "Bring tools, teams, and AI together in ClickUp"
+      },
+      {
+        "level": "h2",
+        "text": "The Agent Suite for your sprint lifecycle"
+      },
+      {
+        "level": "h3",
+        "text": "Ideate"
+      },
+      {
+        "level": "h3",
+        "text": "Sprint"
+      },
+      {
+        "level": "h3",
+        "text": "Build"
+      },
+      {
+        "level": "h3",
+        "text": "Test"
+      },
+      {
+        "level": "h3",
+        "text": "Report"
+      },
+      {
+        "level": "h2",
+        "text": "A complete system for agile execution"
+      },
+      {
+        "level": "h3",
+        "text": "Proven agile structure ready on day one"
+      },
+      {
+        "level": "h3",
+        "text": "100% context so agents know your codebase"
+      },
+      {
+        "level": "h3",
+        "text": "Velocity you can actually see"
+      },
+      {
+        "level": "h2",
+        "text": "Unlock real value when product managers and AI team up"
+      },
+      {
+        "level": "h3",
+        "text": "37% faster"
+      },
+      {
+        "level": "h3",
+        "text": "7+ tools"
+      },
+      {
+        "level": "h3",
+        "text": "3x productivity"
+      },
+      {
+        "level": "h2",
+        "text": "Bring software development teams together"
+      },
+      {
+        "level": "h3",
+        "text": "Product Management"
+      },
+      {
+        "level": "h3",
+        "text": "Engineering"
+      },
+      {
+        "level": "h3",
+        "text": "UX Design"
+      },
+      {
+        "level": "h2",
+        "text": "Bring your knowledge and data together"
+      },
+      {
+        "level": "h2",
+        "text": "AI-powered product teams deliver real results."
+      },
+      {
+        "level": "h2",
+        "text": "Master agent-accelerated agile execution"
+      },
+      {
+        "level": "h3",
+        "text": "Agile Execution in the Age of AI Playbook"
+      },
+      {
+        "level": "h3",
+        "text": "How to Use AI for Agile Workflow Optimization"
+      },
+      {
+        "level": "h3",
+        "text": "Top AI Prompts for Agile Project Success"
+      },
+      {
+        "level": "h2",
+        "text": "Ready to innovate faster with Certified Agents?"
+      }
+    ],
+    "paragraphs": [
+      "Intelligence Product Solutions Learn Pricing Enterprise Get a Demo Login Sign Up Agile Execution Agent Suite Ship continuous innovation with AI Ship more quality features with Certified Agents embedded in critical agile development workflows. Get a live demo Plan sprints in minutes 25,000+ reviews from Trusted by the best Certified Agents Increase sprint velocity with 24/7 AI teammates Built by ClickUp, ready to embed across your sprint lifecycle—so teams can focus on shipping, not standups. Get a live demo Product Brief Agent Go from idea to brief instantly. I structure feature requests, connect them to product strategy, and define scope. Cloud Agents QA Assistant Agent Certified Agents for Agile Go from idea to brief instantly. I structure feature requests, connect them to product strategy, and define scope. Convergence + AI Ship products 37% faster End Work Sprawl with ClickUp's converged AI workspace. Consolidate your tools, teams, and data in one place. Problem Work Sprawl is killing sprint velocity AI agents need context to work—but product managers face tool chaos, constant context switching, and sprints that never deliver what was planned.",
+      "❌ Juggling 7+ tools every day ❌ AI without work context ❌ Time wasted on rework ❌ Inefficient daily standups ❌ Sprints misaligned with the roadmap",
+      "Solution Bring tools, teams, and AI together in ClickUp Product managers and agents have full context with every work app they need, engineering and UX stay aligned, and visibility is automatic.",
+      "✅ One converged AI workspace ✅ AI with full work context ✅ No time wasted on rework ✅ Automated standup summaries ✅ Sprints aligned to your roadmap"
+    ],
+    "images": []
+  },
+  {
+    "route": "/ai-solutions/strategic-initiatives-execution",
+    "status": 200,
+    "title": "AI Strategic Initiatives Execution in ClickUp",
+    "description": "",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "Unlock more strategic impact with agents"
+      },
+      {
+        "level": "h2",
+        "text": "Drive strategic outcomes faster with 24/7 AI teammates"
+      },
+      {
+        "level": "h3",
+        "text": "Objective Alignment Agent"
+      },
+      {
+        "level": "h3",
+        "text": "Project Connection Agent"
+      },
+      {
+        "level": "h3",
+        "text": "Key Results Agent"
+      },
+      {
+        "level": "h3",
+        "text": "Weekly OKR Agent"
+      },
+      {
+        "level": "h3",
+        "text": "Certified Agents for Initiatives"
+      },
+      {
+        "level": "h2",
+        "text": "Drive strategic outcomes 40% faster"
+      },
+      {
+        "level": "h2",
+        "text": "Work Sprawl is derailing strategic impact"
+      },
+      {
+        "level": "h2",
+        "text": "Bring tools, teams, and AI together in ClickUp"
+      },
+      {
+        "level": "h2",
+        "text": "The Agent Suite for your strategic initiatives lifecycle"
+      },
+      {
+        "level": "h3",
+        "text": "Plan"
+      },
+      {
+        "level": "h3",
+        "text": "Connect"
+      },
+      {
+        "level": "h3",
+        "text": "Execute"
+      },
+      {
+        "level": "h3",
+        "text": "Track"
+      },
+      {
+        "level": "h3",
+        "text": "Report"
+      },
+      {
+        "level": "h2",
+        "text": "A complete system for strategic execution"
+      },
+      {
+        "level": "h3",
+        "text": "Proven strategy structure ready on day one"
+      },
+      {
+        "level": "h3",
+        "text": "100% context so agents know your priorities"
+      },
+      {
+        "level": "h3",
+        "text": "Alignment you can actually see"
+      },
+      {
+        "level": "h2",
+        "text": "Unlock real value when leaders and AI team up"
+      },
+      {
+        "level": "h3",
+        "text": "5+ Tools"
+      },
+      {
+        "level": "h3",
+        "text": "Total alignment"
+      },
+      {
+        "level": "h3",
+        "text": "60% fewer"
+      },
+      {
+        "level": "h2",
+        "text": "Bring strategic leaders together"
+      },
+      {
+        "level": "h3",
+        "text": "Operations & PMO"
+      },
+      {
+        "level": "h3",
+        "text": "IT & Transformation"
+      },
+      {
+        "level": "h3",
+        "text": "Business Leaders"
+      },
+      {
+        "level": "h2",
+        "text": "Bring your knowledge and data together"
+      },
+      {
+        "level": "h2",
+        "text": "AI-powered strategic teams deliver real results"
+      },
+      {
+        "level": "h2",
+        "text": "Master agent-accelerated strategy execution"
+      },
+      {
+        "level": "h3",
+        "text": "Strategic Initiative Execution AI Playbook"
+      },
+      {
+        "level": "h3",
+        "text": "Proven Frameworks for Strategic Initiatives Execution"
+      },
+      {
+        "level": "h3",
+        "text": "How AI is Transforming Strategic Initiative Execution"
+      },
+      {
+        "level": "h2",
+        "text": "Ready to unlock more strategic impact with Certified Agents?"
+      }
+    ],
+    "paragraphs": [
+      "Intelligence Product Solutions Learn Pricing Enterprise Get a Demo Login Sign Up Strategic Initiatives Agent Suite Unlock more strategic impact with agents Deliver more high-impact outcomes with Certified Agents embedded in critical strategy execution workflows. Get a live demo Build strategy in minutes 25,000+ reviews from Trusted by the best Certified Agents Drive strategic outcomes faster with 24/7 AI teammates Built by ClickUp, ready to embed across your strategy lifecycle—so leaders can focus on decisions, not updates. Get a live demo Objective Alignment Agent Every goal tied to the bigger picture. I evaluate new objectives, flag misalignment, and keep your strategy cohesive. Project Connection Agent Key Results Agent Weekly OKR Agent Certified Agents for Initiatives Every goal tied to the bigger picture. I evaluate new objectives, flag misalignment, and keep your strategy cohesive. Convergence + AI Drive strategic outcomes 40% faster End Work Sprawl with ClickUp's converged AI workspace. Consolidate your tools, teams, and data in one place. Problem Work Sprawl is derailing strategic impact Agents need context to work—but leaders face disconnected tools, endless status meetings, and zero visibility into what's actually working.",
+      "❌ Strategy stays in PowerPoint ❌ Departments work in silos ❌ Manual updates and status meetings ❌ No visibility into what's at risk ❌ Missed targets and wasted resources",
+      "Solution Bring tools, teams, and AI together in ClickUp Leaders and agents have full context with every work app they need, strategy connects to execution, and visibility is automatic.",
+      "✅ Strategy connects to daily work ✅ All departments aligned in one place ✅ AI handles the updates automatically ✅ Instant visibility into all initiatives ✅ Hit targets and maximize impact"
+    ],
+    "images": []
+  },
+  {
+    "route": "/teams/product-management",
+    "status": 403,
+    "title": "Let's get that fixed",
+    "description": "",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "Get the answer you were looking for."
+      },
+      {
+        "level": "h2",
+        "text": "In the meantime"
+      }
+    ],
+    "paragraphs": [
+      "Intelligence Product Solutions Learn Pricing Enterprise Get a Demo Login Sign Up Get the answer you were looking for. Describe what you were trying to do, and we'll surface the most relevant ClickUp guides — all in one place.",
+      "You'll see step-by-step ClickUp guidance pulled from our help center. No email required.",
+      "You may have been looking for one of the following:"
+    ],
+    "images": []
   }
 ]

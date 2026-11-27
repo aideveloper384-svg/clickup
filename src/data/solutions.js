@@ -19,7 +19,13 @@ const definitions = [
   ['/p/task-management-software/retail-chains', 'Consumer & Retail', 'Industries', 'fa-store'],
   ['/teams/construction', 'Construction', 'Industries', 'fa-helmet-safety'],
   ['/p/task-management-software/government', 'Government', 'Industries', 'fa-landmark'],
+  ['/teams/personal', 'Personal productivity', 'Use Cases', 'fa-user'],
+  ['/teams/remote-work', 'Remote Work', 'Use Cases', 'fa-house-laptop'],
   ['/ai-solutions/certified-agents', 'Custom agent solutions', 'Featured', 'fa-robot'],
+  ['/ai-solutions/project-execution', 'Project Execution Agent Suite', 'AI Solutions', 'fa-list-check'],
+  ['/ai-solutions/campaign-execution', 'Campaign Execution Agent Suite', 'AI Solutions', 'fa-bullhorn'],
+  ['/ai-solutions/agile-execution', 'Agile Execution Agent Suite', 'AI Solutions', 'fa-arrows-rotate'],
+  ['/ai-solutions/strategic-initiatives-execution', 'Strategic Initiatives Agent Suite', 'AI Solutions', 'fa-bullseye'],
   ['/solutions/process-miner', 'Process Miner', 'Featured', 'fa-magnifying-glass-chart']
 ];
 

@@ -62,7 +62,8 @@ async function checkRoutes(browser, routes) {
         scrollWidth: document.documentElement.scrollWidth,
         h1: document.querySelectorAll('h1').length,
         title: document.title,
-        emptyLinks: [...document.querySelectorAll('a')].filter(link => !link.getAttribute('href') || link.getAttribute('href') === '#').length
+        emptyLinks: [...document.querySelectorAll('a')].filter(link => !link.getAttribute('href') || link.getAttribute('href') === '#').length,
+        invalidText: document.body.innerText.includes('[object Object]') || document.body.innerText.includes('undefined')
       }));
       result.widths[width].status = response.status();
       result.errors.push(...currentErrors); result.failures.push(...currentFailures);
@@ -74,7 +75,7 @@ async function checkRoutes(browser, routes) {
     }
     result.errors = [...new Set(result.errors)]; result.failures = [...new Set(result.failures)];
     results.push(result);
-    console.log(`${Object.values(result.widths).every(item => item.status === 200 && item.h1 === 1 && item.scrollWidth === item.clientWidth && item.emptyLinks === 0) && !result.errors.length && !result.failures.length ? 'PASS' : 'FAIL'} ${route}`);
+    console.log(`${Object.values(result.widths).every(item => item.status === 200 && item.h1 === 1 && item.scrollWidth === item.clientWidth && item.emptyLinks === 0 && !item.invalidText) && !result.errors.length && !result.failures.length ? 'PASS' : 'FAIL'} ${route}`);
   }
   await page.close();
   return results;
@@ -144,6 +145,7 @@ async function checkInteractions(browser) {
       if (item.h1 !== 1) failures.push(`${result.route} ${width}: ${item.h1} h1 elements`);
       if (item.scrollWidth !== item.clientWidth) failures.push(`${result.route} ${width}: overflow ${item.scrollWidth}/${item.clientWidth}`);
       if (item.emptyLinks) failures.push(`${result.route} ${width}: ${item.emptyLinks} empty links`);
+      if (item.invalidText) failures.push(`${result.route} ${width}: invalid rendered text`);
     }
     result.errors.forEach(error => failures.push(`${result.route}: ${error}`));
     result.failures.forEach(failure => failures.push(`${result.route}: ${failure}`));
