@@ -10,6 +10,9 @@ const catalog = require('../src/templates/catalog');
 const { collectionPage } = require('../src/templates/collections');
 const comparisons = require('../src/data/comparisons');
 const { detailPage, comparisonPage } = require('../src/templates/details');
+const companyData = require('../src/data/company');
+const company = require('../src/templates/company');
+const { legalPages, legalPage, accessibilityPage } = require('../src/templates/legal');
 
 const root = path.resolve(__dirname, '..');
 const dist = path.join(root, 'dist');
@@ -120,6 +123,11 @@ function build() {
     { route: '/resources/', type: 'resources', title: 'Learn, build, and get more done', eyebrow: 'CLICKUP RESOURCES', description: 'Explore articles, templates, videos, guides, and customer stories in one local resource library.', items: collections.resources, sourceUrl: 'https://clickup.com/blog' },
     { route: '/compare/', type: 'comparisons', title: 'Why teams are switching to ClickUp', eyebrow: 'COMPARE CLICKUP', description: 'One converged platform for all your work, powered by context-aware AI across projects, knowledge, and communication.', items: comparisons, sourceUrl: 'https://clickup.com/compare' }
   ];
+  collectionConfigs.push(
+    { route: '/events/', type: 'events', title: 'ClickUp Events', eyebrow: 'CLICKUP COMMUNITY EVENTS', description: 'Sharper conversations on productivity, collaboration, AI, and the future of work.', items: companyData.events, sourceUrl: 'https://clickup.com/events' },
+    { route: '/press/', type: 'press', title: 'ClickUp in the press', eyebrow: 'PRESS & NEWS', description: 'Stories, shoutouts, and spotlights on ClickUp.', items: companyData.press, sourceUrl: 'https://clickup.com/press' },
+    { route: '/research/', type: 'research', title: 'Workplace Productivity Research', eyebrow: 'ORIGINAL RESEARCH', description: 'Original workplace research on AI, meetings, communication, apps, and productivity.', items: companyData.research, sourceUrl: 'https://clickup.com/research' }
+  );
   for (const config of collectionConfigs) renderPage({ route: config.route, title: `${config.title} | ClickUp`, description: config.description, content: collectionPage(config) });
   for (const [type, items] of Object.entries({ articles: collections.articles, templates: collections.templates, integrations: collections.integrations, customers: collections.customers })) {
     for (const item of items) renderPage({ route: item.href, title: `${item.detail.sourceTitle || item.title}`, description: item.detail.description || item.description, content: detailPage(item, type, items) });
@@ -129,6 +137,15 @@ function build() {
   renderPage({ route: '/support-services/', title: 'Support Services | ClickUp', description: 'Explore ClickUp support services.', content: catalog.referenceLanding('/support-services', { eyebrow: 'PREMIUM SUPPORT', icon: 'fa-headset' }) });
   renderPage({ route: '/v4/', title: 'ClickUp 4.0 | The Future of Work', description: 'Explore the next era of convergence in ClickUp 4.0.', content: catalog.referenceLanding('/v4', { eyebrow: 'NEW · CLICKUP 4.0', image: '/assets/images/Projects.png', icon: 'fa-wand-magic-sparkles' }) });
   renderPage({ route: '/brain/compare/', title: 'Brain² vs. ChatGPT, Claude & Gemini | ClickUp', description: 'Compare Brain² with general-purpose AI tools using verified current content.', content: catalog.referenceLanding('/brain/compare', { eyebrow: 'BRAIN² COMPARISON', image: '/assets/images/clickup-brain-2.png', icon: 'fa-brain' }) });
+  renderPage({ route: '/about/', title: 'About ClickUp', description: 'The convergence of software, AI, and humans.', content: company.aboutPage() });
+  renderPage({ route: '/careers/', title: 'Careers | ClickUp', description: 'Change your life with ClickUp.', content: company.careersPage() });
+  renderPage({ route: '/partners/affiliates/', title: 'ClickUp Affiliate Program', description: 'Join the ClickUp affiliate and referral program.', content: catalog.referenceLanding('/partners/affiliates', { eyebrow: 'AFFILIATES & REFERRALS', icon: 'fa-handshake' }) });
+  renderPage({ route: '/reviews/', title: 'ClickUp Reviews', description: 'People love ClickUp, based on 10,000+ reviews.', content: company.reviewsPage() });
+  renderPage({ route: '/brand/', title: 'ClickUp Brand Assets & Guidelines', description: 'ClickUp brand principles, assets, and references.', content: company.brandPage() });
+  renderPage({ route: '/community/', title: 'ClickUp Community', description: 'Join the global ClickUp community.', content: company.communityPage() });
+  renderPage({ route: '/import/', title: 'Import any tool into ClickUp', description: 'Explore current ClickUp import destinations.', content: company.importPage() });
+  for (const route of Object.keys(legalPages)) renderPage({ route: `${route}/`, title: `${legalPages[route].title} | ClickUp`, description: `Captured public ClickUp ${legalPages[route].title} with an authoritative source link.`, content: legalPage(route) });
+  renderPage({ route: '/terms/accessibility/', title: 'Accessibility statement | Website replica', description: 'Accessibility commitments and verification notes for this static website replica.', content: accessibilityPage() });
   console.log('Static pages generated in dist/.');
 }
 

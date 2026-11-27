@@ -86,17 +86,20 @@ async function checkInteractions(browser) {
   const checks = {};
   await page.goto(`${base}/`, { waitUntil: 'networkidle' });
   const product = page.locator('[data-dropdown-toggle="product"]');
-  await product.focus(); await page.keyboard.press('ArrowDown');
+  await product.focus();
+  checks.visibleFocus = await product.evaluate(element => getComputedStyle(element).outlineStyle !== 'none' && getComputedStyle(element).outlineWidth !== '0px');
+  await page.keyboard.press('ArrowDown');
   checks.dropdownKeyboard = await product.getAttribute('aria-expanded') === 'true' && await page.locator('#dropdown-product a').first().evaluate(element => element === document.activeElement);
   await page.keyboard.press('Escape'); checks.dropdownEscape = await product.getAttribute('aria-expanded') === 'false';
+  await product.click(); await page.mouse.click(1400, 800); checks.dropdownOutsideClick = await product.getAttribute('aria-expanded') === 'false';
   await page.locator('#tab-issues').click(); checks.homeTabs = await page.locator('#panel-issues').isVisible() && !(await page.locator('#panel-campaign').isVisible());
 
   await page.setViewportSize({ width: 375, height: 812 }); await page.goto(`${base}/`, { waitUntil: 'domcontentloaded' });
   const mobile = page.locator('[data-mobile-toggle]'); await mobile.click();
-  await page.locator('[data-mobile-submenu=""]').count();
   const nested = page.locator('[data-mobile-submenu]').first(); await nested.click();
   checks.mobileNested = await nested.getAttribute('aria-expanded') === 'true' && await page.locator('#mobile-intelligence').isVisible();
   await page.keyboard.press('Escape'); checks.mobileEscape = await mobile.getAttribute('aria-expanded') === 'false' && !(await page.locator('#mobile-menu').isVisible());
+  await mobile.click(); await page.locator('[data-mobile-close]').click(); checks.mobileCloseButton = await mobile.getAttribute('aria-expanded') === 'false';
 
   await page.setViewportSize({ width: 1440, height: 900 }); await page.goto(`${base}/pricing/`, { waitUntil: 'domcontentloaded' });
   await page.locator('[data-billing="monthly"]').click();
@@ -111,14 +114,21 @@ async function checkInteractions(browser) {
   for (const kind of ['login', 'signup']) {
     await page.goto(`${base}/${kind}/`, { waitUntil: 'domcontentloaded' });
     await page.locator('button[type="submit"]').click(); checks[`${kind}Required`] = await page.locator('[aria-invalid="true"]').count() > 0;
+    const password = page.locator(`#${kind}-password`);
+    await page.locator('[data-password-toggle]').click(); checks[`${kind}PasswordVisibility`] = await password.getAttribute('type') === 'text';
     if (kind === 'login') {
-      await page.locator('#login-email').fill('person@example.com'); await page.locator('#login-password').fill('password123');
+      await page.locator('#login-email').fill('person@example.com'); await password.fill('password123');
     } else {
-      await page.locator('#signup-name').fill('Demo Person'); await page.locator('#signup-email').fill('person@example.com'); await page.locator('#signup-password').fill('password123'); await page.locator('#signup-terms').check();
+      await page.locator('#signup-name').fill('Demo Person'); await page.locator('#signup-email').fill('person@example.com'); await password.fill('password123'); await page.locator('#signup-terms').check();
     }
     await page.locator('button[type="submit"]').click(); checks[`${kind}Success`] = await page.locator('[data-form-success]').isVisible();
   }
-  await page.goto(`${base}/contact/contact-sales/`, { waitUntil: 'domcontentloaded' }); await page.locator('button[type="submit"]').click(); checks.contactRequired = await page.locator('[aria-invalid="true"]').count() === 5;
+  await page.goto(`${base}/contact/contact-sales/`, { waitUntil: 'domcontentloaded' });
+  await page.locator('button[type="submit"]').click(); checks.contactRequired = await page.locator('[aria-invalid="true"]').count() === 5;
+  await page.locator('#contact-name').fill('Demo Person'); await page.locator('#contact-email').fill('person@example.com'); await page.locator('#contact-company').fill('Example Inc'); await page.locator('#contact-size').selectOption('11–50'); await page.locator('#contact-message').fill('A frontend demo request.');
+  await page.locator('button[type="submit"]').click(); checks.contactSuccess = await page.locator('[data-form-success]').isVisible();
+  await page.goto(`${base}/on-demand-demo/`, { waitUntil: 'domcontentloaded' });
+  await page.locator('#demo-name').fill('Demo Person'); await page.locator('#demo-email').fill('person@example.com'); await page.locator('#demo-company').fill('Example Inc'); await page.locator('button[type="submit"]').click(); checks.demoSuccess = await page.locator('[data-form-success]').isVisible();
 
   await page.goto(`${base}/templates/?team=Marketing`, { waitUntil: 'domcontentloaded' });
   checks.templateQueryFilter = (await page.locator('[data-collection-item]:visible').count()) === 1;
@@ -128,10 +138,20 @@ async function checkInteractions(browser) {
   await page.locator('[data-search-input]').fill('no-such-template'); checks.collectionEmpty = await page.locator('[data-empty-state]').isVisible();
   await page.goto(`${base}/blog/`, { waitUntil: 'domcontentloaded' });
   await page.locator('[data-collection-item] a').first().click(); checks.articleDetailLink = page.url().includes('/blog/brain-2-launch/');
+  await page.goto(`${base}/blog/`, { waitUntil: 'domcontentloaded' });
+  await page.locator('#newsletter-email').fill('invalid'); await page.locator('button[type="submit"]').click(); checks.newsletterValidation = await page.locator('#newsletter-email').getAttribute('aria-invalid') === 'true';
+  await page.locator('#newsletter-email').fill('person@example.com'); await page.locator('button[type="submit"]').click(); checks.newsletterSuccess = await page.locator('[data-form-success]').isVisible();
   await page.goto(`${base}/compare/monday-vs-clickup/`, { waitUntil: 'domcontentloaded' });
   const comparisonFaq = page.locator('[data-accordion-button]').first(); await comparisonFaq.click(); checks.comparisonFaq = await comparisonFaq.getAttribute('aria-expanded') === 'true';
 
+  await page.goto(`${base}/terms/cookies/`, { waitUntil: 'domcontentloaded' }); await page.locator('[data-cookie-choice="Necessary only"]').click();
+  checks.cookiePreferences = await page.evaluate(() => localStorage.getItem('clickup-demo-cookie-choice') === 'Necessary only') && (await page.locator('[data-cookie-status]').textContent()).includes('Necessary only');
   const response = await page.goto(`${base}/route-that-does-not-exist/`, { waitUntil: 'domcontentloaded' }); checks.notFound = response.status() === 404 && (await page.locator('h1').count()) === 1;
+  checks.routeAliases = true;
+  for (const [alias, target] of Object.entries({ '/enterprise/': '/plans/enterprise/', '/contact-sales/': '/contact/contact-sales/', '/solutions/': '/teams/' })) {
+    await page.goto(`${base}${alias}`, { waitUntil: 'domcontentloaded' });
+    if (new URL(page.url()).pathname !== target) checks.routeAliases = false;
+  }
   await page.emulateMedia({ reducedMotion: 'reduce' }); await page.goto(`${base}/`, { waitUntil: 'domcontentloaded' });
   checks.reducedMotion = (await page.locator('video').count()) > 0 && await page.locator('video').evaluateAll(videos => videos.every(video => video.paused));
   await page.close();

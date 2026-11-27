@@ -117,7 +117,7 @@ Reference checked on 2026-11-26 against the public [ClickUp website](https://cli
 | Blog article detail type | `https://clickup.com/blog/...` | `/blog/{slug}/` | Blog cards | P1 | Detail sections with title/category/source link and local summary | Article navigation; demo newsletter | Local article imagery | Twelve current article previews with exact routes implemented and QA passed |
 | Comparison index | https://clickup.com/compare | `/compare/` | Product/footer | P1 | Verified comparison overview and comparison links | Comparison selection/links | Verified comparison imagery | Implemented; 27 current comparison links and filters passed |
 | Comparison detail type | `https://clickup.com/compare/...` | `/compare/{slug}/` (preserve nested `/compare/vs/...` where applicable) | Compare cards/footer | P1 | Reusable overview, capability table, FAQ, CTA; no unverified competitor claims | Accessible FAQs | Shared/reference imagery | 27 routes with structured verified tables and FAQs; QA passed |
-| Import | https://clickup.com/import | `/import/` | Footer | P1/P2 | Supported import guidance and CTA | Working related links | Shared icons | Pending |
+| Import | https://clickup.com/import | `/import/` | Footer | P1/P2 | Supported import guidance and CTA | Working related links | Shared icons | Implemented; official external import action and QA passed |
 | ClickUp 4.0 | https://clickup.com/v4 | `/v4/` | Homepage promo | P1 | Standard sections based on verified reference | Standard interactions | Reference imagery | Implemented and four-viewport/browser QA passed |
 | AI execution solution type | `https://clickup.com/ai-solutions/...` | `/ai-solutions/{slug}/` | Homepage use-case CTAs | P1 | Standard sections for project/campaign/agile/strategic execution | Standard interactions | Reference imagery | Four current execution routes implemented and QA passed |
 | Design team | https://clickup.com/teams/design | `/teams/design/` | Homepage use-case CTA | P1 | Standard sections | Standard interactions | Verified solution imagery | Implemented and QA passed |
@@ -128,21 +128,25 @@ Reference checked on 2026-11-26 against the public [ClickUp website](https://cli
 
 | Page name | Original ClickUp URL | Local route | Navigation/footer location | Priority | Required sections | Required interactions | Required assets | Implementation status |
 |---|---|---|---|---|---|---|---|---|
-| About Us | https://clickup.com/about | `/about/` | Footer | P2 | Verified mission/convergence narrative and CTA | Standard interactions | Verified company imagery | Pending |
-| Careers | https://clickup.com/careers | `/careers/` | Footer | P2 | Verified mission, values, benefits, equal-opportunity text, current listed-role links | Job filtering only if implemented | Verified careers imagery | Pending |
-| Affiliates | https://clickup.com/partners/affiliates | `/partners/affiliates/` | Footer | P2 | Program information and contact CTA | Demo-safe form or real links | Shared branding | Pending |
-| Events | https://clickup.com/events | `/events/` | Footer | P2 | Collection sections | Search/filter | Local/reference event imagery | Pending |
-| Reviews | https://clickup.com/reviews | `/reviews/` | Footer | P2 | Verified review-source content and CTA | External review links where known | Verified award assets | Pending |
-| Press | https://clickup.com/press | `/press/` | Footer | P2 | Verified press intro and generated coverage cards | Working article/source links | Verified press images | Pending |
-| Brand | https://clickup.com/brand | `/brand/` | Footer | P2 | Brand guidance and available local assets | Working asset downloads | Existing local logos | Pending |
-| Research | https://clickup.com/research | `/research/` | Footer | P2 | Research collection and external verified reports | Search/filter | Local/reference covers | Pending |
-| Community | https://clickup.com/community | `/community/` | Footer | P2 | Community information and real external/community links | Standard interactions | Shared branding | Pending |
-| Security | https://clickup.com/terms/security-policy | `/terms/security-policy/` | Footer | P2 | Searchable reusable legal layout; sourced security sections | Table of contents | Shared branding | Pending |
-| Privacy | https://clickup.com/terms/privacy | `/terms/privacy/` | Footer | P2 | Reusable legal layout with verified effective date and key sourced sections | Table of contents | Shared branding | Pending |
-| Terms | https://clickup.com/terms | `/terms/` | Footer | P2 | Reusable legal layout with verified effective date and key sourced sections | Table of contents | Shared branding | Pending |
-| Cookies & Tracking | https://clickup.com/terms/cookies | `/terms/cookies/` | Cookie preferences/legal links | P2 | Reusable legal layout and local cookie preferences | Accessible preference controls with local-only storage | Shared branding | Pending |
-| Accessibility | https://clickup.com/terms/accessibility | `/terms/accessibility/` | Legal links | P2 | Accessibility statement with verification limitation clearly noted | Contact links | Shared branding | Pending |
-| Data Protection Addendum | Linked from current Privacy Policy | `/terms/data-protection-addendum/` | Privacy/legal | P2 | Legal overview and authoritative source link; no invented full legal text | Table of contents/source link | Shared branding | Pending |
+| About Us | https://clickup.com/about | `/about/` | Footer | P2 | Verified mission/convergence narrative and CTA | Standard interactions | Verified company imagery | Implemented; four-viewport, content, interaction, console/asset, and link QA passed |
+| Careers | https://clickup.com/careers | `/careers/` | Footer | P2 | Verified mission, values, benefits, equal-opportunity text, current listed-role links | Job filtering only if implemented | Verified careers imagery | Implemented; four-viewport, content, interaction, console/asset, and link QA passed |
+| Affiliates | https://clickup.com/partners/affiliates | `/partners/affiliates/` | Footer | P2 | Program information and contact CTA | Demo-safe form or real links | Shared branding | Implemented; four-viewport, content, interaction, console/asset, and link QA passed |
+| Events | https://clickup.com/events | `/events/` | Footer | P2 | Collection sections | Search/filter | Local/reference event imagery | Implemented; four-viewport, content, interaction, console/asset, and link QA passed |
+| Reviews | https://clickup.com/reviews | `/reviews/` | Footer | P2 | Verified review-source content and CTA | External review links where known | Verified award assets | Implemented; four-viewport, content, interaction, console/asset, and link QA passed |
+| Press | https://clickup.com/press | `/press/` | Footer | P2 | Verified press intro and generated coverage cards | Working article/source links | Verified press images | Implemented; four-viewport, content, interaction, console/asset, and link QA passed |
+| Brand | https://clickup.com/brand | `/brand/` | Footer | P2 | Brand guidance and available local assets | Working asset downloads | Existing local logos | Implemented; four-viewport, content, interaction, console/asset, and link QA passed |
+| Research | https://clickup.com/research | `/research/` | Footer | P2 | Research collection and external verified reports | Search/filter | Local/reference covers | Implemented; four-viewport, content, interaction, console/asset, and link QA passed |
+| Community | https://clickup.com/community | `/community/` | Footer | P2 | Community information and real external/community links | Standard interactions | Shared branding | Implemented; four-viewport, content, interaction, console/asset, and link QA passed |
+| Security | https://clickup.com/terms/security-policy | `/terms/security-policy/` | Footer | P2 | Searchable reusable legal layout; sourced security sections | Table of contents | Shared branding | Implemented; four-viewport, content, interaction, console/asset, and link QA passed |
+| Privacy | https://clickup.com/terms/privacy | `/terms/privacy/` | Footer | P2 | Reusable legal layout with verified effective date and key sourced sections | Table of contents | Shared branding | Implemented; four-viewport, content, interaction, console/asset, and link QA passed |
+| Terms | https://clickup.com/terms | `/terms/` | Footer | P2 | Reusable legal layout with verified effective date and key sourced sections | Table of contents | Shared branding | Implemented; four-viewport, content, interaction, console/asset, and link QA passed |
+| Cookies & Tracking | https://clickup.com/terms/cookies | `/terms/cookies/` | Cookie preferences/legal links | P2 | Reusable legal layout and local cookie preferences | Accessible preference controls with local-only storage | Shared branding | Implemented; four-viewport, content, interaction, console/asset, and link QA passed |
+| Accessibility | https://clickup.com/terms/accessibility | `/terms/accessibility/` | Legal links | P2 | Accessibility statement with verification limitation clearly noted | Contact links | Shared branding | Implemented; four-viewport, content, interaction, console/asset, and link QA passed |
+| Data Protection Addendum | https://clickup.com/terms/dpa | `/terms/dpa/` | Privacy/legal | P2 | Full captured legal text and authoritative source | Table of contents/source link | Shared branding | Implemented at verified current route; QA passed |
+| Subprocessors | https://clickup.com/terms/dpa/subprocessors | `/terms/dpa/subprocessors/` | Legal navigation | P2 | Captured subprocessors and source link | Legal navigation | Shared branding | Implemented; mobile overflow fixed and QA passed |
+| AI Additional Terms | https://clickup.com/terms/ai | `/terms/ai/` | Privacy/legal | P2 | Full captured policy and source link | Legal navigation | Shared branding | Implemented and QA passed |
+| Developer Terms | https://clickup.com/terms/developer-terms | `/terms/developer-terms/` | Privacy/legal | P2 | Full captured policy and source link | Legal navigation | Shared branding | Implemented and QA passed |
+| Integration Manager Terms | https://clickup.com/terms/integration-manager | `/terms/integration-manager/` | Privacy/legal | P2 | Full captured policy and source link | Legal navigation | Shared branding | Implemented and QA passed |
 
 ## External service destinations retained as real links
 
@@ -150,16 +154,16 @@ These are not separate public `clickup.com` marketing page types and will not be
 
 | Destination | Original URL | Location | Status |
 |---|---|---|---|
-| ClickUp University | https://university.clickup.com/ | Learn; footer | External service link pending |
-| 24/7 Help Center | https://help.clickup.com/hc/en-us | Learn; footer | External service link pending |
-| Developer API | https://developer.clickup.com/ | Footer | External service link pending |
-| ClickUp MCP | https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server | Intelligence; footer | External documentation link pending |
-| Status | https://status.clickup.com/ | Footer | External service link pending |
-| Kill Work Sprawl / State of AI | https://sprawl.work/ and `/research/ai-workforce` | Learn; Intelligence | External research links pending |
-| Community platform | Current community destination | Footer | Verify and link; local `/community/` overview pending |
-| iOS, Android, Mac, Windows | Official store/download destinations | Product; footer | Real external/download links pending |
-| LinkedIn, Facebook, Instagram, X | Official ClickUp social profiles | Footer | Verify and link |
-| ClickUp MCP / API | https://developer.clickup.com/ | Integrations | External documentation link pending |
+| ClickUp University | https://university.clickup.com/ | Learn; footer | Implemented as a real external destination |
+| 24/7 Help Center | https://help.clickup.com/hc/en-us | Learn; footer | Implemented as a real external destination |
+| Developer API | https://developer.clickup.com/ | Footer | Implemented as a real external destination |
+| ClickUp MCP | https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server | Intelligence; footer | Implemented as a real external destination |
+| Status | https://status.clickup.com/ | Footer | Implemented as a real external destination |
+| Kill Work Sprawl / State of AI | https://sprawl.work/ and `/research/ai-workforce` | Learn; Intelligence | Implemented as a real external destination |
+| Community platform | Current community destination | Footer | Implemented local community page with verified external destinations |
+| iOS, Android, Mac, Windows | Official store/download destinations | Product; footer | Verified official iOS, Android, Windows, and Brain MAX links implemented |
+| LinkedIn, Facebook, Instagram, X | Official ClickUp social profiles | Footer | Verified current official profiles and linked |
+| ClickUp MCP / API | https://developer.clickup.com/ | Integrations | Implemented as a real external destination |
 
 ## Verification batches and exact remaining-work checklist
 
@@ -179,7 +183,9 @@ Batch 4 evidence is in `qa/batch4/`. All 87 routes passed, including Personal, R
 - [x] Batch 5: implement resource indexes and generated template/integration/customer/blog/comparison detail routes; verify search/filter/empty states and direct detail refreshes.
 
 Batch 5 evidence is in `qa/batch5/`. All 165 routes passed four-width, direct-refresh, h1, invalid-text, console, asset, and empty-link checks. Local template/article card navigation, comparison FAQs, filters, and empty states passed. Detail pages are concise source-linked previews, not full article bodies or gated download/media reproductions. Fifteen company/legal/import links remain for Batch 6.
-- [ ] Batch 6: implement company/legal/remaining footer pages and external links; verify legal source labels and cookie preferences; update statuses and commit.
+- [x] Batch 6: implement company/legal/remaining footer pages and external links; verify legal source labels and cookie preferences.
+
+Batch 6 evidence is in `qa/batch6/`. All 185 routes passed with zero missing internal links, route failures, or interaction failures. Cookie storage, contact/demo success, focus, outside-click, mobile close, and reduced-motion checks passed. Screenshot review fixed brand asset/contrast issues and a 375 px subprocessors overflow. Accessibility content is explicitly project-specific because the reference URL returned 404.
 - [ ] Batch 7: clean-install build, crawl every local link, open every inventoried local route directly, check one `h1`, overflow at all four widths, keyboard controls, reduced motion, console and failed assets, and inspect representative screenshots for every template.
 - [ ] Update README with installation, real development server, build, preview, routing, content updates, collection generation, and known limitations.
 - [ ] Produce final QA summary with tested routes and any genuinely blocked items. Do not call the replica complete while any required batch remains unchecked.

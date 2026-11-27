@@ -61,7 +61,7 @@
   .form-input { @apply min-h-12 w-full rounded-xl border border-gray-300 bg-white px-4 py-3 text-base text-gray-900 placeholder:text-gray-500 focus:border-purple-600; }
   .form-error { @apply mt-1 hidden text-sm font-medium text-red-700; }
   .form-error.is-visible { @apply block; }
-  .prose-legal { @apply mx-auto max-w-3xl text-base leading-7 text-gray-700; }
+  .prose-legal { @apply mx-auto max-w-3xl text-base leading-7 text-gray-700; overflow-wrap: anywhere; }
   .prose-legal h2 { @apply mb-4 mt-10 text-2xl font-bold text-gray-900; }
   .prose-legal h3 { @apply mb-3 mt-8 text-xl font-bold text-gray-900; }
   .prose-legal p { @apply mb-5; }
