@@ -42,6 +42,7 @@
   html { scroll-behavior: smooth; }
   body { overflow-x: hidden; }
   img, video { max-width: 100%; }
+  [hidden] { display: none !important; }
   :focus-visible { @apply outline outline-2 outline-offset-4 outline-purple-700; }
 }
 

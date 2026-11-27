@@ -1,6 +1,13 @@
 const fs = require('fs');
 const path = require('path');
 const navigation = require('../src/data/navigation');
+const features = require('../src/data/features');
+const aiPages = require('../src/data/ai-pages');
+const solutions = require('../src/data/solutions');
+const collections = require('../src/data/collections');
+const core = require('../src/templates/core');
+const catalog = require('../src/templates/catalog');
+const { collectionPage } = require('../src/templates/collections');
 
 const root = path.resolve(__dirname, '..');
 const dist = path.join(root, 'dist');
@@ -76,12 +83,44 @@ function build() {
     content: fs.readFileSync(path.join(root, 'src/pages/home.html'), 'utf8')
   });
   renderPage({
-    route: '/404.html',
-    title: 'Page not found | ClickUp',
-    description: 'The requested page could not be found.',
+    route: '/404.html', title: 'Page not found | ClickUp', description: 'The requested page could not be found.',
     content: fs.readFileSync(path.join(root, 'src/pages/404.html'), 'utf8')
   });
-  console.log('Generated homepage and 404 page in dist/.');
+
+  renderPage({ route: '/brain/', title: 'ClickUp Brain² | One AI to Replace them All', description: 'The best AI is your AI. Meet the converged AI workspace.', content: core.brainPage() });
+  renderPage({ route: '/features/', title: 'ClickUp™ Product Features', description: 'Explore connected ClickUp products and features.', content: core.featuresPage(features) });
+  renderPage({ route: '/pricing/', title: 'ClickUp Pricing and Plans', description: 'Current Free Forever, Core, Business, Enterprise, and Max plan pricing.', content: core.pricingPage() });
+  renderPage({ route: '/plans/enterprise/', title: 'ClickUp Enterprise', description: 'AI infrastructure for enterprise teams, systems, and business-critical workflows.', content: core.enterprisePage() });
+  renderPage({ route: '/contact/contact-sales/', title: 'Contact our sales team | ClickUp™', description: 'Contact Sales frontend demonstration.', content: core.formPage('contact') });
+  renderPage({ route: '/login/', title: 'Login demo | ClickUp', description: 'Frontend-only ClickUp login demonstration.', content: core.formPage('login') });
+  renderPage({ route: '/signup/', title: 'Signup demo | ClickUp', description: 'Frontend-only ClickUp signup demonstration.', content: core.formPage('signup') });
+  renderPage({ route: '/on-demand-demo/', title: 'Get a ClickUp demo', description: 'Request a tailored ClickUp walkthrough in this frontend demonstration.', content: core.formPage('demo') });
+  renderPage({ route: '/download/', title: 'Download ClickUp for every device', description: 'Official ClickUp mobile, desktop, and Brain MAX download destinations.', content: catalog.downloadPage() });
+
+  for (const feature of features) renderPage({ route: `/features/${feature.slug}/`, title: feature.sourceTitle, description: feature.description, content: catalog.featurePage(feature, features) });
+  for (const page of aiPages) renderPage({ route: page.route, title: `${page.title} | ClickUp Brain²`, description: page.description, content: catalog.aiPage(page, aiPages) });
+  for (const page of solutions) {
+    if (page.path === '/plans/enterprise') continue;
+    renderPage({ route: page.route, title: `${page.title} | ClickUp`, description: page.description || `ClickUp for ${page.title}`, content: catalog.solutionPage(page, solutions) });
+  }
+  renderPage({ route: '/teams/', title: 'Project Management Solutions for Every Team | ClickUp™', description: 'The everything app, for every team.', content: catalog.solutionsIndex(solutions) });
+  renderPage({ route: '/industries/', title: 'ClickUp Solutions by Industry', description: 'Explore ClickUp solutions by industry.', content: catalog.solutionsIndex(solutions, true) });
+
+  const collectionConfigs = [
+    { route: '/templates/', type: 'templates', title: 'Jumpstart productivity with ready-made templates', eyebrow: '1,000+ TEMPLATES', description: 'Start off on the right foot with ClickUp project templates for any kind of team.', items: collections.templates, sourceUrl: 'https://clickup.com/templates' },
+    { route: '/integrations/', type: 'integrations', title: 'Connect over 1,000+ tools to ClickUp for free', eyebrow: 'INTEGRATIONS', description: 'Connect your tools, break down silos, and move work forward—all inside ClickUp.', items: collections.integrations, sourceUrl: 'https://clickup.com/integrations' },
+    { route: '/blog/', type: 'blog', title: 'Project management tips & trends, delivered.', eyebrow: 'THE CLICKUP BLOG', description: 'Original content from the creators of ClickUp.', items: collections.articles, sourceUrl: 'https://clickup.com/blog', newsletter: true },
+    { route: '/customers/', type: 'customers', title: 'Software replaced. Results delivered.', eyebrow: 'CUSTOMER STORIES', description: 'Discover how businesses use ClickUp to streamline workflows and achieve results.', items: collections.customers, sourceUrl: 'https://clickup.com/customers' },
+    { route: '/videos/', type: 'videos', title: 'ClickUp’s Video Library', eyebrow: 'LEARN CLICKUP', description: 'A collection of videos to help you get started and customize your setup.', items: collections.videos, sourceUrl: 'https://clickup.com/videos' },
+    { route: '/webinars/', type: 'webinars', title: 'Watch us build it, then go build yours.', eyebrow: 'CLICKUP WEBINARS', description: 'Live sessions and on-demand replays with ClickUp experts.', items: collections.webinars, sourceUrl: 'https://clickup.com/webinars' },
+    { route: '/general-resources/guides-and-reports/', type: 'guides', title: 'ClickUp Guides & Playbooks', eyebrow: 'GUIDES & REPORTS', description: 'Actionable guides, playbooks, and productivity insights.', items: collections.guides, sourceUrl: 'https://clickup.com/general-resources/guides-and-reports' },
+    { route: '/partners/', type: 'partners', title: 'Connect with verified ClickUp partners', eyebrow: 'PARTNER DIRECTORY', description: 'Find consultants and solution partners who can help you unlock more value with ClickUp.', items: collections.partners, sourceUrl: 'https://clickup.com/partners' }
+  ];
+  for (const config of collectionConfigs) renderPage({ route: config.route, title: `${config.title} | ClickUp`, description: config.description, content: collectionPage(config) });
+  renderPage({ route: '/professional-services/', title: 'Professional Services | ClickUp', description: 'Hands-on onboarding, integration, consulting, and training help.', content: catalog.referenceLanding('/professional-services', { eyebrow: 'PROFESSIONAL SERVICES', icon: 'fa-graduation-cap' }) });
+  renderPage({ route: '/support-services/', title: 'Support Services | ClickUp', description: 'Explore ClickUp support services.', content: catalog.referenceLanding('/support-services', { eyebrow: 'PREMIUM SUPPORT', icon: 'fa-headset' }) });
+  renderPage({ route: '/customers/cartoon-network/', title: 'Cartoon Network Customer Story | ClickUp™', description: 'How Cartoon Network doubles output in less time with ClickUp.', content: catalog.referenceLanding('/customers/cartoon-network', { eyebrow: 'CUSTOMER STORY', icon: 'fa-building' }) });
+  console.log(`Generated ${2 + 9 + features.length + aiPages.length + solutions.length - 1 + 2 + collectionConfigs.length + 3} pages in dist/.`);
 }
 
 module.exports = { build, renderPage, escapeHtml, linkAttributes, copyDirectory, root, dist };
