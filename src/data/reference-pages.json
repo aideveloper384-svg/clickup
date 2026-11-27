@@ -10755,5 +10755,1717 @@
       "You may have been looking for one of the following:"
     ],
     "images": []
+  },
+  {
+    "route": "/compare",
+    "status": 200,
+    "title": "Project Management Software Comparison - Compare ClickUp™",
+    "description": "",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "Why teams are switching to ClickUp"
+      },
+      {
+        "level": "h2",
+        "text": "Compare ClickUp"
+      },
+      {
+        "level": "h2",
+        "text": "The best choose ClickUp"
+      },
+      {
+        "level": "h2",
+        "text": "Manage everything in one place"
+      },
+      {
+        "level": "h2",
+        "text": "Keep momentum high with real-time visibility"
+      },
+      {
+        "level": "h2",
+        "text": "Work smarter with built-in AI"
+      },
+      {
+        "level": "h2",
+        "text": "Built to consolidate your work"
+      },
+      {
+        "level": "h2",
+        "text": "Enterprise Security Everywhere"
+      },
+      {
+        "level": "h2",
+        "text": "Have a question? We've got answers."
+      },
+      {
+        "level": "h2",
+        "text": "Make the switch to the world’s most advanced AI work platform"
+      }
+    ],
+    "paragraphs": [],
+    "images": []
+  },
+  {
+    "route": "/brain/compare",
+    "status": 200,
+    "title": "Brain² vs. ChatGPT, Claude & Gemini | ClickUp",
+    "description": "",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "Every AI knows the internet. Brain 2 knows your company."
+      },
+      {
+        "level": "h2",
+        "text": "Real people. Real tasks. One clear winner."
+      },
+      {
+        "level": "h2",
+        "text": "The scoreboard against standalone AI"
+      },
+      {
+        "level": "h2",
+        "text": "Watch the same prompt, side by side"
+      },
+      {
+        "level": "h2",
+        "text": "Four reasons context wins"
+      },
+      {
+        "level": "h3",
+        "text": "AI that already knows your company"
+      },
+      {
+        "level": "h3",
+        "text": "Every frontier model, no lock-in"
+      },
+      {
+        "level": "h3",
+        "text": "Does the work, not just the thinking"
+      },
+      {
+        "level": "h3",
+        "text": "Multiplayer by default"
+      },
+      {
+        "level": "h2",
+        "text": "Everything, side by side"
+      },
+      {
+        "level": "h2",
+        "text": "One subscription replaces three"
+      },
+      {
+        "level": "h2",
+        "text": "What standalone AI can't offer"
+      },
+      {
+        "level": "h3",
+        "text": "Company-wide intelligence"
+      },
+      {
+        "level": "h3",
+        "text": "Super Agents"
+      },
+      {
+        "level": "h3",
+        "text": "Multi-model, one price"
+      },
+      {
+        "level": "h3",
+        "text": "End-to-end execution"
+      },
+      {
+        "level": "h3",
+        "text": "Multiplayer AI"
+      },
+      {
+        "level": "h3",
+        "text": "Connected Search"
+      },
+      {
+        "level": "h2",
+        "text": "Switching questions, answered"
+      },
+      {
+        "level": "h2",
+        "text": "Stop paying for AI that doesn't know your work"
+      }
+    ],
+    "paragraphs": [],
+    "images": []
+  },
+  {
+    "route": "/about",
+    "status": 200,
+    "title": "ClickUp™ | About",
+    "description": "",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "We are ClickUp."
+      },
+      {
+        "level": "h2",
+        "text": "Our mission."
+      },
+      {
+        "level": "h3",
+        "text": "Maximize human productivity."
+      },
+      {
+        "level": "h3",
+        "text": "Save one day, Every week."
+      },
+      {
+        "level": "h2",
+        "text": "The faces behind ClickUp"
+      },
+      {
+        "level": "h2",
+        "text": "Our core values"
+      },
+      {
+        "level": "h3",
+        "text": "Normal f*cking sucks"
+      },
+      {
+        "level": "h3",
+        "text": "Challenge the norms, push the boundaries"
+      },
+      {
+        "level": "h3",
+        "text": "Embrace hard work, do hard things"
+      },
+      {
+        "level": "h3",
+        "text": "Drive urgency"
+      },
+      {
+        "level": "h3",
+        "text": "Grow 1% every day"
+      },
+      {
+        "level": "h2",
+        "text": "Our core values"
+      },
+      {
+        "level": "h3",
+        "text": "Be fun to work with"
+      },
+      {
+        "level": "h3",
+        "text": "Be in the details"
+      },
+      {
+        "level": "h3",
+        "text": "Stay hungry"
+      },
+      {
+        "level": "h3",
+        "text": "Deliver the best customer experience"
+      },
+      {
+        "level": "h3",
+        "text": "Say what you mean, mean what you say"
+      },
+      {
+        "level": "h2",
+        "text": "Our journey."
+      },
+      {
+        "level": "h2",
+        "text": "Life at ClickUp."
+      }
+    ],
+    "paragraphs": [
+      "Intelligence Product Solutions Learn Pricing Enterprise Get a Demo Login Sign Up maximize human productivity We are ClickUp. The Convergence of software, AI, humans.",
+      "Learn more about us Trusted by the best Our mission. Maximize human productivity. We started ClickUp because the way the world works is broken. Teams juggle dozens of disconnected tools - tasks in one place, conversations in another, documents somewhere else - and critical context gets lost in between. We always knew there had to be a better way. So we built one platform to replace them all. While others scramble to bundle fragmented tools or bolt on AI as an afterthought, we've been building toward convergence from the start.",
+      "Today, we're at the most exciting inflection point in the history of software: the convergence of software, AI, and humans. For the first time, technology doesn't just organize your work - it understands it, anticipates it, and acts on it. ClickUp is where this convergence lives. Where humans and AI work side by side, in one place, with full context - and where every team can finally focus on the work that actually matters.",
+      "Millions of teams around the world already rely on ClickUp to power all of their work. We're laser-focused on removing the busywork from work - the constant toggling, the misalignment, the lost context that drains productivity every single day. We envision a world where work feels effortlessly organized, contagiously creative, and endlessly efficient.",
+      "Our mission is clear: maximize human productivity. Not by making people work harder, but by fundamentally reinventing how work gets done - through the convergence of everything.",
+      "ClickUppers are highly passionate, energetic, and unique people who align with the mission of saving people time and making the world more productive. Join us .",
+      "San Diego HQ, United States, Canada, Ireland, United Kingdom, Australia, and across the globe."
+    ],
+    "links": [
+      "https://cdn.cookielaw.org",
+      "/terms/security-policy",
+      "/terms/privacy",
+      "/terms"
+    ],
+    "images": []
+  },
+  {
+    "route": "/careers",
+    "status": 200,
+    "title": "Careers | ClickUp™",
+    "description": "",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "Change your life with ClickUp"
+      },
+      {
+        "level": "h2",
+        "text": "Our mission."
+      },
+      {
+        "level": "h3",
+        "text": "Maximize human productivity."
+      },
+      {
+        "level": "h2",
+        "text": "Who we're looking for"
+      },
+      {
+        "level": "h3",
+        "text": "Growth"
+      },
+      {
+        "level": "h3",
+        "text": "Passion"
+      },
+      {
+        "level": "h3",
+        "text": "Hard Work"
+      },
+      {
+        "level": "h2",
+        "text": "Two roles that will define our next chapter"
+      },
+      {
+        "level": "h3",
+        "text": "100x Operator, Chief Of Staff"
+      },
+      {
+        "level": "h3",
+        "text": "100x Marketer, Chief Marketing Officer"
+      },
+      {
+        "level": "h2",
+        "text": "Be part of something great"
+      },
+      {
+        "level": "h2",
+        "text": "ClickUp perks and benefits"
+      },
+      {
+        "level": "h2",
+        "text": "Our core values"
+      },
+      {
+        "level": "h3",
+        "text": "Normal f*cking sucks"
+      },
+      {
+        "level": "h3",
+        "text": "Challenge the norms, push the boundaries"
+      },
+      {
+        "level": "h3",
+        "text": "Embrace hard work, do hard things"
+      },
+      {
+        "level": "h3",
+        "text": "Drive urgency"
+      },
+      {
+        "level": "h3",
+        "text": "Grow 1% every day"
+      },
+      {
+        "level": "h2",
+        "text": "Our core values"
+      },
+      {
+        "level": "h3",
+        "text": "Be fun to work with"
+      },
+      {
+        "level": "h3",
+        "text": "Be in the details"
+      },
+      {
+        "level": "h3",
+        "text": "Stay hungry"
+      },
+      {
+        "level": "h3",
+        "text": "Deliver the best customer experience"
+      },
+      {
+        "level": "h3",
+        "text": "Say what you mean, mean what you say"
+      },
+      {
+        "level": "h2",
+        "text": "About ClickUp"
+      },
+      {
+        "level": "h2",
+        "text": "Working at ClickUp"
+      },
+      {
+        "level": "h2",
+        "text": "Applying to ClickUp"
+      }
+    ],
+    "paragraphs": [
+      "Intelligence Product Solutions Learn Pricing Enterprise Get a Demo Login Sign Up Change your life with ClickUp At ClickUp, you'll work with exceptional people solving challenging problems that save customers time, the world's most valuable resource. Ready to do the best work of your career?",
+      "Our mission. Maximize human productivity. We started ClickUp because the way the world works is broken. Teams juggle dozens of disconnected tools - tasks in one place, conversations in another, documents somewhere else - and critical context gets lost in between. We always knew there had to be a better way. So we built one platform to replace them all. While others scramble to bundle fragmented tools or bolt on AI as an afterthought, we've been building toward convergence from the start.",
+      "Today, we're at the most exciting inflection point in the history of software: the convergence of software, AI, and humans. For the first time, technology doesn't just organize your work - it understands it, anticipates it, and acts on it. ClickUp is where this convergence lives. Where humans and AI work side by side, in one place, with full context - and where every team can finally focus on the work that actually matters.",
+      "Millions of teams around the world already rely on ClickUp to power all of their work. We're laser-focused on removing the busywork from work - the constant toggling, the misalignment, the lost context that drains productivity every single day. We envision a world where work feels effortlessly organized, contagiously creative, and endlessly efficient.",
+      "Our mission is clear: maximize human productivity. Not by making people work harder, but by fundamentally reinventing how work gets done - through the convergence of everything.",
+      "ClickUp was born from a culture of grit, learning, and breaking the status quo. We hire based on three things:",
+      "You strive to outdo yesterday's version of yourself, embracing challenges, moving fast, and learning even faster.",
+      "You bring energy and bold ideas, inspiring those around you and fueling our shared mission with genuine enthusiasm.",
+      "You roll up your sleeves, take ownership of tough problems, and turn ideas into reality.",
+      "The ClickUp platform isn't just our product—it's the backbone of how we work as a company. You don't need to be an engineer or product manager to dive deep into leveraging AI or the product in innovative ways. We empower every team to contribute their expertise, shaping the tools we deliver to customers and use ourselves. Here, you'll have the chance to learn, innovate, and lead at the forefront of AI, surrounded by a team of driven, brilliant individuals determined to transform how the world works.",
+      "At ClickUp, we assess every candidate based on the potential impact they can have. We hire the best people for the job and support each person's journey to build their boldest career.",
+      "ClickUp is an Equal Opportunity Employer, and qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, or national origin.",
+      "Rare, executive roles reporting directly to the CEO.",
+      "The force multiplier that keeps the CEO in every detail while making the leadership team faster.",
+      "One person. The entire brand marketing engine of a $4B company.",
+      "Love your work. Join your dream team.",
+      "Love your work. Join your dream team.",
+      "ClickUp is one of the fastest-growing companies in SaaS. We surpassed $300M+ in annual recurring revenue and serve 20M+ users worldwide, with 800K+ new team signups every month. We're backed by $535M in funding from leading investors like Andreessen Horowitz, Tiger Global, and others.",
+      "AI is where things get interesting: 400%+ AI sales growth year-to-date, AI usage up 800% YoY, and deals that include AI are 7× larger on average. Over 50% of our customers already use 5+ ClickUp apps, which means people aren't just trying us, they're consolidating their entire stack here.",
+      "ClickUp is the world's first Converged AI Workspace, bringing together all work apps, data, and workflows. ClickUp eliminates all forms of work sprawl to provide 100% context and a single place for humans and agents to work, together."
+    ],
+    "links": [
+      "https://cdn.cookielaw.org",
+      "/terms/security-policy",
+      "/terms/privacy",
+      "/terms"
+    ],
+    "images": []
+  },
+  {
+    "route": "/partners/affiliates",
+    "status": 200,
+    "title": "Join our Partnership Program as a referrer or affiliate and earn rewards for sharing a better way of working!",
+    "description": "",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "Join ClickUp's Affiliate Program"
+      },
+      {
+        "level": "h2",
+        "text": "Earn by Helping Others Boost Productivity"
+      },
+      {
+        "level": "h2",
+        "text": "Tiered Structure"
+      },
+      {
+        "level": "h3",
+        "text": "Starter Affiliates"
+      },
+      {
+        "level": "h3",
+        "text": "Advanced Partners"
+      },
+      {
+        "level": "h3",
+        "text": "Premier Partners"
+      },
+      {
+        "level": "h2",
+        "text": "Guidelines for success"
+      },
+      {
+        "level": "h3",
+        "text": "Please DO:"
+      },
+      {
+        "level": "h3",
+        "text": "Please DON'T:"
+      },
+      {
+        "level": "h2",
+        "text": "FAQs"
+      },
+      {
+        "level": "h3",
+        "text": "What are the conditions?"
+      },
+      {
+        "level": "h3",
+        "text": "How long does the cookie last?"
+      },
+      {
+        "level": "h3",
+        "text": "What qualifies as a successful conversion?"
+      },
+      {
+        "level": "h3",
+        "text": "What is the Payout Schedule?"
+      },
+      {
+        "level": "h3",
+        "text": "Have more questions?"
+      }
+    ],
+    "paragraphs": [
+      "Intelligence Product Solutions Learn Pricing Enterprise Get a Demo Login Sign Up Join ClickUp's Affiliate Program Become an affiliate and get rewarded for sharing the world's fastest-growing productivity platform with your network.",
+      "Payment Details Earn by Helping Others Boost Productivity Get up to $25 for every new free workspace referral—no confusing conditions, just results. Program Details Tiered Structure Starter Affiliates New affiliate benefits:",
+      "Send 200 new signups in a month:",
+      "Your referral will not qualify for referral credit if the customer:",
+      "View the full affiliate program terms here ."
+    ],
+    "links": [
+      "https://cdn.cookielaw.org",
+      "https://clickup.partnerstack.com/?group=standardtermsactivationstandardgeosculinks",
+      "/terms/security-policy",
+      "/terms/privacy",
+      "/terms"
+    ],
+    "images": []
+  },
+  {
+    "route": "/events",
+    "status": 200,
+    "title": "ClickUp Events",
+    "description": "",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "ClickUp Events"
+      },
+      {
+        "level": "h2",
+        "text": "ClickUp Community Events"
+      },
+      {
+        "level": "h3",
+        "text": "The Table"
+      },
+      {
+        "level": "h3",
+        "text": "Brain Food"
+      },
+      {
+        "level": "h2",
+        "text": "What to expect at our Community events."
+      },
+      {
+        "level": "h2",
+        "text": "Browse all upcoming events"
+      },
+      {
+        "level": "h3",
+        "text": "Filter by"
+      },
+      {
+        "level": "h3",
+        "text": "ClickUp Brain Food: Mumbai"
+      },
+      {
+        "level": "h3",
+        "text": "ClickUp Presents: The Table, Dallas"
+      },
+      {
+        "level": "h3",
+        "text": "ClickUp Presents: The Table, Austin"
+      },
+      {
+        "level": "h3",
+        "text": "ClickUp Brain Food: Bengaluru"
+      },
+      {
+        "level": "h3",
+        "text": "ClickUp Presents: The Table, Amsterdam"
+      },
+      {
+        "level": "h3",
+        "text": "ClickUp Presents: The Table, Seattle"
+      },
+      {
+        "level": "h3",
+        "text": "ClickUp Presents: The Table, Washington D.C."
+      },
+      {
+        "level": "h3",
+        "text": "ClickUp Presents: The Table, San Diego"
+      },
+      {
+        "level": "h3",
+        "text": "ClickUp Presents: The Table, Miami"
+      },
+      {
+        "level": "h3",
+        "text": "ClickUp Presents: The Table, San Francisco"
+      },
+      {
+        "level": "h3",
+        "text": "ClickUp Presents: The Table, New York City"
+      },
+      {
+        "level": "h3",
+        "text": "ClickUp Brain Food: Buenos Aires"
+      },
+      {
+        "level": "h3",
+        "text": "How High-Performing Teams Run Projects"
+      },
+      {
+        "level": "h3",
+        "text": "ClickUp Brain Food: São Paulo"
+      }
+    ],
+    "paragraphs": [
+      "Intelligence Product Solutions Learn Pricing Enterprise Get a Demo Login Sign Up ClickUp Events ClickUp Community Events are designed to bring leaders, customers, and professionals together for sharper conversations on productivity, collaboration, AI, and the future of work.",
+      "We host hundreds of events a year across six continents. Executive dinners in London. Hands-on workshops in São Paulo. Roundtables in New York. Whether it's a 24-person fine dining experience with C-suite peers or a hands-on session where your team leaves with a new playbook, every ClickUp event is built to do one thing: make the room worth being in.",
+      "Sharp people, real conversations about AI and the future of work, and food that actually lives up to the invite.",
+      "ClickUp Presents ClickUp Community Events The Table Twenty-four seats. One evening. Zero slides.",
+      "The Table is ClickUp's invite-only executive dining series where C-suite leaders gather for candid, off-the-record conversation on AI acceleration and modern leadership.",
+      "Fine dining meets boardroom honesty: a curated room of VPs and executives from companies shaping the AI era, hosted in standout venues in 30+ cities worldwide. No presentations, no pitches. Just peers navigating the same big bets you are.",
+      "Brain Food Walk in curious. Walk out with Monday's game plan.",
+      "Brain Food is ClickUp's hands-on workshop series for leaders who want ideas they can actually use. Live product demos, expert-led breakouts, and genuinely great food, all designed to help teams cut the noise and work smarter.",
+      "This isn't keynote theory. It's the stuff that changes how your team operates the next morning."
+    ],
+    "links": [
+      "https://cdn.cookielaw.org",
+      "/terms/security-policy",
+      "/terms/privacy",
+      "/terms"
+    ],
+    "images": []
+  },
+  {
+    "route": "/reviews",
+    "status": 200,
+    "title": "ClickUp™ Reviews | The Highest Rated Project Management Platform",
+    "description": "",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "People love us, and we love them back"
+      },
+      {
+        "level": "h2",
+        "text": "Based on 10,000+ reviews"
+      },
+      {
+        "level": "h3",
+        "text": "Collaboration is everything."
+      },
+      {
+        "level": "h3",
+        "text": "Best Value Collaboration Tools"
+      },
+      {
+        "level": "h3",
+        "text": "Project Management Software"
+      },
+      {
+        "level": "h3",
+        "text": "Collaboration is everything."
+      },
+      {
+        "level": "h3",
+        "text": "Best Value Collaboration Tools"
+      },
+      {
+        "level": "h3",
+        "text": "Project Management Software"
+      },
+      {
+        "level": "h2",
+        "text": "User stories"
+      },
+      {
+        "level": "h3",
+        "text": "Zeke Baez"
+      },
+      {
+        "level": "h3",
+        "text": "Evan Starr"
+      },
+      {
+        "level": "h3",
+        "text": "Antti Laitinen"
+      },
+      {
+        "level": "h3",
+        "text": "Patrice Calligaris (@digicalidesign)"
+      },
+      {
+        "level": "h3",
+        "text": "Jose Miguel Villouta"
+      },
+      {
+        "level": "h3",
+        "text": "Jakub Grajcar (@NekroJakub)"
+      },
+      {
+        "level": "h3",
+        "text": "Niclas 💤 (@pLoLock)"
+      },
+      {
+        "level": "h3",
+        "text": "Joshua Centers"
+      },
+      {
+        "level": "h3",
+        "text": "Sam Davis (@Sam_S_Davis)"
+      },
+      {
+        "level": "h3",
+        "text": "Bonny Malarkey @Erica_ofthe_ICT"
+      },
+      {
+        "level": "h3",
+        "text": "Ioannis G"
+      },
+      {
+        "level": "h3",
+        "text": "Chris McMahon (@mctopherganesh)"
+      },
+      {
+        "level": "h3",
+        "text": "Samuel Schneider (@baubeaver)"
+      },
+      {
+        "level": "h3",
+        "text": "Travis E."
+      },
+      {
+        "level": "h3",
+        "text": "Matt Kahl"
+      },
+      {
+        "level": "h3",
+        "text": "Damien Lamar (@damienlamar)"
+      },
+      {
+        "level": "h3",
+        "text": "Grae Olsen"
+      },
+      {
+        "level": "h3",
+        "text": "Jenipur Wapaño"
+      },
+      {
+        "level": "h3",
+        "text": "Daniel MacLean"
+      },
+      {
+        "level": "h3",
+        "text": "Zeke Baez"
+      },
+      {
+        "level": "h3",
+        "text": "Marcus Lemonis (@marcuslemonis)"
+      },
+      {
+        "level": "h3",
+        "text": "Robert, from ZeroHourWeek"
+      },
+      {
+        "level": "h3",
+        "text": "Ozzie Burnham Healthcare Advocacy Systems"
+      },
+      {
+        "level": "h3",
+        "text": "Mitch Agnew Chancellor State College"
+      },
+      {
+        "level": "h3",
+        "text": "O. Karlsen Small law firm"
+      },
+      {
+        "level": "h3",
+        "text": "Nick Rauscher Owner, 3Zero Creative"
+      },
+      {
+        "level": "h3",
+        "text": "Amy Ludlow"
+      },
+      {
+        "level": "h3",
+        "text": "Ilan Shabad Co-Founder, One Egg Digital"
+      },
+      {
+        "level": "h3",
+        "text": "Hirsch Gift (@HirschGift)"
+      },
+      {
+        "level": "h3",
+        "text": "Jerry Messick &lt;br&gt; CEO, Elevate Risk Solutions"
+      },
+      {
+        "level": "h3",
+        "text": "Roger Luechinger &lt;br/&gt; CEO at Smartfactory"
+      }
+    ],
+    "paragraphs": [
+      "Intelligence Product Solutions Learn Pricing Enterprise Get a Demo Login Sign Up People love us, and we love them back ClickUp's productivity platform is always innovating as we release new feature requests every single week. Get started Free Forever. No credit card. Free Forever. No credit card. #1 Productivity App Based on 10,000+ reviews Collaboration is everything. \"ClickUp, a productivity platform, topped Zapier's list of the fastest growing apps - being a tool focused on helping teams collaborate no matter where they're located.\"",
+      "Best Value Collaboration Tools \"ClickUp is the 2019 Best Value in the Collaborations Tools, Task Management, Workflow Management, Project Management, and Time Tracking sections of Capterra\" See More Reviews Project Management Software \"Project management with a beautifully intuitive user interface, industry-leading features, and an all-in-one platform to complete your projects and goals.\" See More Reviews \"ClickUp fits right in the middle between the unusably simple and the overly complex task management platforms. It's built for both managers and team members, without making compromises for either. ClickUp provides a tailored experience for every person on your team.\" See More Reviews \"There is no question that ClickUp has solved everyone's common frustrations with project management.\" See More Reviews \"Remarkable. It is smooth, beautiful and, most importantly, intuitive... ClickUp is on its way to being a household name in this industry.\" See More Reviews \"We train individuals and organizations to build better products. ClickUp allows our community of product managers to increase productivity and collaborate with other",
+      "cross-functional teams such as engineering, design and marketing.\" See More Reviews \"ClickUp is what project management has needed. Easy to use and learn, gives you the ability to customize the platform, and the customer service team goes above and beyond!\" See More Reviews \"The core purpose of ClickUp is to remove the frustrations, inefficiencies, and disconnect caused by the current project management ecosystem. ClickUp takes exceptional design and user experience to another level.\" See More Reviews \"The design, organization and features are way beyond any current platforms! There is no question that ClickUp has solved everyone’s common frustrations with project management.\" See More Reviews \"With ClickUp’s uniquely beautiful design and user experience, they echo for project management tools, what Slack did for communication.\" See More Reviews \"ClickUp nixes the one-size-fits-all approach by letting users customize the software to match their workflow and choose how they want to display projects.\" See More Reviews \"Whether you are a manager, developer, or someone else. ClickUp is designed to help you get things done, your way.\" See More Reviews \"New products are succeeding, not because of new features, but because of user experience. That’s exactly how ClickUp managed to delight us and thousand of other users.\" See More Reviews \"In 2021, ClickUp ranked the 26th fastest growing company in the world.\" \"ClickUp’s easy-to-use product management software keeps your team productive, efficient and headache-free. It lets you integrate with more than 1,000 other services, such as Slack and Zapier, to keep everything your company needs in one convenient place.\" See More Reviews \"ClickUp team productivity app is gorgeous and wildly efficient\" See More Reviews \"The user interface is well-designed. It’s not clunky. It’s very smooth. It’s very elegant. I think it’s better than Asana or Basecamp….It has so many features!\" \"ClickUp team productivity app is gorgeous and wildly efficient\" See More Reviews \"Get your entire task done on a single platform - ClickUp. This incredible productivity software is a lifeline for the business that struggle to achieve goals but lack the resources.\" See More Reviews \"ClickUp is one app to replace them all. It’s the future of work. More than just task management – ClickUp offers docs, reminders, goals, calendars, and even an inbox.\" See More Reviews Collaboration is everything. \"ClickUp, a productivity platform, topped Zapier's list of the fastest growing apps - being a tool focused on helping teams collaborate no matter where they're located.\"",
+      "Best Value Collaboration Tools \"ClickUp is the 2019 Best Value in the Collaborations Tools, Task Management, Workflow Management, Project Management, and Time Tracking sections of Capterra\" See More Reviews Project Management Software \"Project management with a beautifully intuitive user interface, industry-leading features, and an all-in-one platform to complete your projects and goals.\" See More Reviews \"ClickUp fits right in the middle between the unusably simple and the overly complex task management platforms. It's built for both managers and team members, without making compromises for either. ClickUp provides a tailored experience for every person on your team.\" See More Reviews \"There is no question that ClickUp has solved everyone's common frustrations with project management.\" See More Reviews \"Remarkable. It is smooth, beautiful and, most importantly, intuitive... ClickUp is on its way to being a household name in this industry.\" See More Reviews \"We train individuals and organizations to build better products. ClickUp allows our community of product managers to increase productivity and collaborate with other",
+      "cross-functional teams such as engineering, design and marketing.\" See More Reviews \"ClickUp is what project management has needed. Easy to use and learn, gives you the ability to customize the platform, and the customer service team goes above and beyond!\" See More Reviews \"The core purpose of ClickUp is to remove the frustrations, inefficiencies, and disconnect caused by the current project management ecosystem. ClickUp takes exceptional design and user experience to another level.\" See More Reviews \"The design, organization and features are way beyond any current platforms! There is no question that ClickUp has solved everyone’s common frustrations with project management.\" See More Reviews \"With ClickUp’s uniquely beautiful design and user experience, they echo for project management tools, what Slack did for communication.\" See More Reviews \"ClickUp nixes the one-size-fits-all approach by letting users customize the software to match their workflow and choose how they want to display projects.\" See More Reviews \"Whether you are a manager, developer, or someone else. ClickUp is designed to help you get things done, your way.\" See More Reviews \"New products are succeeding, not because of new features, but because of user experience. That’s exactly how ClickUp managed to delight us and thousand of other users.\" See More Reviews \"In 2021, ClickUp ranked the 26th fastest growing company in the world.\" \"ClickUp’s easy-to-use product management software keeps your team productive, efficient and headache-free. It lets you integrate with more than 1,000 other services, such as Slack and Zapier, to keep everything your company needs in one convenient place.\" See More Reviews \"ClickUp team productivity app is gorgeous and wildly efficient\" See More Reviews \"The user interface is well-designed. It’s not clunky. It’s very smooth. It’s very elegant. I think it’s better than Asana or Basecamp….It has so many features!\" \"ClickUp team productivity app is gorgeous and wildly efficient\" See More Reviews \"Get your entire task done on a single platform - ClickUp. This incredible productivity software is a lifeline for the business that struggle to achieve goals but lack the resources.\" See More Reviews \"ClickUp is one app to replace them all. It’s the future of work. More than just task management – ClickUp offers docs, reminders, goals, calendars, and even an inbox.\" See More Reviews Trusted by the best Feedback User stories Zeke Baez Yes, that is correct, I’m coming over from Monday and its the best decision I’ve made since saying yes to my wife.",
+      "Over the last few years I have gone through a number of different project management tools and I can say that by my experience ClickUp is by far the best! As many have already said, even the free version is more versatile than the paid versions of many competitors. So the value for money of the paid version is awesome. Also it is truly special how much they listen their customers and add or improve features that are important to users. Thank you for that!",
+      "Our company is switching from Jira to ClickUp! Jira is good but it's a tool of the past.... you can always do better. Design really matters. Using ClickUp is Apple way.. you feel in love from the beginning and more when you are using it. :-)",
+      "I would honestly integrate ClickUp with my right retina if I could.",
+      "Just discovered @ClickUp_app and holy hell is it potent! Goodbye Asana, goodbye Toggl, hello productivity!",
+      "We aim for radical transparency and involve everyone in creating and maintaining culture/policies. Tools that help keep us honest and accountable are @sliteHQ for knowledge management and @ClickUp_app for task management.",
+      "Big thank you to @ClickUp_app , especially today! ClickUp has really helped curb my crippling anxiety and panic over my expanding task list and projects. Sat down, typed it all out, and felt huge relief once I could see it all laid out.",
+      "you have created literally the most awesome thing I've ever used on the internet..and I literally just started using clickup the other day. thanks so much for creating something and deploying it the right way.",
+      "Now I watched for a year and searched for a better project management tool and finally I found @ClickUp_app . The difference between this and Meistertask? Simple no comparison. A completely different league! Amazing App!! Thanks ClickUp Team!",
+      "I just wanted to say thanks to y'all (from Texas) for the good work y'all are doing! I use ClickUp with my small non-profit ministry, and I'm constantly noticing small changes and improvements. I sampled probably half a dozen project management services (Asana, Monday, Basecamp, Airtable, etc) and was so glad to find ClickUp! As the director of a small non-profit, I have so many spinning plates (the name of one of my projects :) that I have to constantly maintain in order to keep our organization functioning well and serving our clients with the greatest competence, dignity and respect. ClickUp helps me manage the flurry of tasks and information that comes our way.",
+      "I'm so grateful for the work y'all do. If you ever wonder if you're making a difference in the world, know that you are making our lives much more productive and efficient, and vicariously playing a role in changing the lives of the people we serve. I will be back soon to add another seat for newest incoming social work intern.",
+      "Thanks for remaining committed to excellence and making the world a better place.",
+      "I have seriously been swept off my feet by this product.",
+      "I mean... the import process from JIRA and Trello, like c'mon. Go high five the people that worked on that. Such an incredible on-boarding experience.",
+      "Whenever I interview people I ask \"What is a product, tool, activity, etc. that you have been smitten with lately?\" My answer right now is definitely ClickUp.",
+      "Fantastic! Sleek, functional and the best content management software I've experienced in decades. Trust me. I've nearly tested them all. ClickUp 2.0 is the way of the future.",
+      "In my 15+ years of online marketing I have never come across another App that is so customisable and full of features. Well done guys, you have a great work ethic and should be very proud of your business and App. Absolutely brilliant.",
+      "Love at first sight! Even though they still lack some features, I can honestly say this is the best so far. 1. I adore the enable/disable option for features as some teams don't really need everything, unlike other tools that are too jam-packed with features that make the tool too crowded. 2. I like that they are transparent with their plans and they are very open to suggestions. 3. They are super responsive when it comes to bugs. I love it!...",
+      "Yes, this love at first sight seems common. Makes me wonder. There are so many apps like this one. They are all made by ultra competent people. But then, one clicks up. Almost identical to others. But there is this something. Guys the next challenge for you will be to not ruin it. It's so typical. Make it complex, slow, losing intuitiveness, losing an ear for our needs as users. Please hold on.",
+      "I was not expecting to receive 2.0 early at all, until I saw the welcome email from Zeb. THANK YOU! You have literally made my work life 150% better, and could not be more excited. I’ve explained to Sophia (who is just the best) about my switch from Monday.com to ClickUp, and it being the best decision I’ve made since marrying my wife.",
+      "You honestly don’t realize what you’re missing out on until you get ahold of it. And that’s what ClickUp was for me, I was ALL IN from the start. From your customer service, to the actual ClickUp app itself, there are not enough words to explain the product/necessity you all are working hard on. Hell, if I lived in CA, I’d be kicking down your doors with a resume in hand.",
+      "Keep up the great work and let me know if there is ANYTHING I can do to help spread the word of ClickUp, please let me know.",
+      "Thank you again, and cheers to you and your team!",
+      "Wanted to share this app. Found it to be super helpful @ClickUp_app , we all struggle to keep things straight and deflate.",
+      "I am literally baffled at how ClickUp is this incredible. This is 10 years ahead of every P.M and it's f-ing STABLE - holy cow. I love you.",
+      "We used Basecamp since version 1.0, Trello, Meistertask, Taskworld, Monday, Wrike, Todoist, Things, and a dozen we didn't make through the trial. I can't express my amazement - As soon as the iOS versions rock, we will be in heaven. The features that you have are the best, the design is SEXY - the amount of nuance in this app is STUNNING. My team this week has ACTUALLY been excited to work - the report area \"box\" WOW. I've never been able to see such detail. I'm sending 100 pizza's to your office - this is INSANE.",
+      "All I can say is that it is phenomenal, and it keeps getting better. The rate at which new features are implemented and bugs fixed etc. is amazing and like nothing we have used before. I get excited every time I log in and see the ‘what’s new’ box pop up, I can’t wait to see what your future looks like! As I said before, it’s changed the way we work, and all for the better. The ability to have conversations, docs, tasks, gantt charts, calendars and everything else ClickUp boasts all in one place, and implemented to such as high standard is huge and the best thing that has ever happened to me.",
+      "The flexibility and integrations you and the ClickUp team continue to add is amazing too, we are actually using ClickUp to power a content management system for all of our social media accounts allowing us to approve posts before they are posted. All social content comes from our students so this allows them to be in control but means we still have some oversight.",
+      "I also have to add that your support and community is one of a kind, it is that sort of experience that makes me like it just that bit more and is very refreshing.",
+      "A5: I try to institute my own deadlines, because I do work better the closer I get to one. Click-up ( clickup.com ) is helping us TREMENDOUSLY in regards to productivity / motivation.",
+      "Dear CEO Person: Your Team could have quit trying on this. Really, they could have. I love the platform and would have continued to login as-is, but they wouldn't accept mediocrity...they kept swinging. Do you know what successful leadership is? It's empowering people to KEEP TRYING. To KEEP DIGGING until you find the answer. They honestly could have stopped and I would have been okay with it, but THEY DIDN'T. This is the very definition of incredible service and I wanted to make sure and compliment you for retaining winners. You and your Team keep up the good work!!!",
+      "You guys rock so much it hurts :-) I could slap myself for staying with Atlassian for so long. We should have made the move to ClickUp a long time ago. Thanks a lot for your great support, I appreciate it!"
+    ],
+    "links": [
+      "https://cdn.cookielaw.org",
+      "/terms/security-policy",
+      "/terms/privacy",
+      "/terms"
+    ],
+    "images": []
+  },
+  {
+    "route": "/press",
+    "status": 200,
+    "title": "ClickUp™ In the News | Brand Press",
+    "description": "",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "ClickUp in the press"
+      },
+      {
+        "level": "h3",
+        "text": "The Total Economic Impact™ Of ClickUp"
+      },
+      {
+        "level": "h3",
+        "text": "Project management platform ClickUp eyes IPO"
+      },
+      {
+        "level": "h3",
+        "text": "ClickUp Is Named to the 2025 Forbes Cloud 100, for 4th Straight Year"
+      },
+      {
+        "level": "h3",
+        "text": "Platforms like Brain Max seek to simplify cross-app integration"
+      },
+      {
+        "level": "h3",
+        "text": "ClickUp takes on Slack and Teams with its own AI-powered 'everything' chat"
+      },
+      {
+        "level": "h3",
+        "text": "ClickUp is launching a revamped calendar tool for task and meeting management"
+      },
+      {
+        "level": "h3",
+        "text": "Managers want workers back in the office in the name of productivity"
+      },
+      {
+        "level": "h3",
+        "text": "ClickUp wants to take on Notion and Confluence with its new AI-based Knowledge Base"
+      }
+    ],
+    "paragraphs": [
+      "Intelligence Product Solutions Learn Pricing Enterprise Get a Demo Login Sign Up ClickUp in the press We’re on a mission to make the world more productive—and the world is taking note. Dive into the latest stories, shoutouts, and spotlights on ClickUp."
+    ],
+    "links": [
+      "https://cdn.cookielaw.org",
+      "/terms/security-policy",
+      "/terms/privacy",
+      "/terms"
+    ],
+    "images": []
+  },
+  {
+    "route": "/brand",
+    "status": 200,
+    "title": "Brand Assets & Guidelines | ClickUp™",
+    "description": "",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "ClickUp Brand"
+      },
+      {
+        "level": "h2",
+        "text": "Logos"
+      },
+      {
+        "level": "h3",
+        "text": "Full Lockup"
+      },
+      {
+        "level": "h3",
+        "text": "Symbol"
+      },
+      {
+        "level": "h3",
+        "text": "Special-Use Cases"
+      },
+      {
+        "level": "h3",
+        "text": "ClickUp Brain"
+      },
+      {
+        "level": "h3",
+        "text": "Brain MAX"
+      },
+      {
+        "level": "h3",
+        "text": "In Context"
+      },
+      {
+        "level": "h2",
+        "text": "Core colors"
+      },
+      {
+        "level": "h3",
+        "text": "Gradients"
+      },
+      {
+        "level": "h2",
+        "text": "Typography"
+      },
+      {
+        "level": "h3",
+        "text": "Plus Jakarta Sans"
+      },
+      {
+        "level": "h3",
+        "text": "Inter"
+      },
+      {
+        "level": "h3",
+        "text": "Sometype Mono"
+      },
+      {
+        "level": "h2",
+        "text": "Logo Guidance"
+      },
+      {
+        "level": "h3",
+        "text": "Clear space"
+      },
+      {
+        "level": "h3",
+        "text": "Things to avoid"
+      },
+      {
+        "level": "h2",
+        "text": "Co-branding"
+      },
+      {
+        "level": "h3",
+        "text": "Lockup + Partner Logo"
+      },
+      {
+        "level": "h2",
+        "text": "Product screens"
+      },
+      {
+        "level": "h3",
+        "text": "PROJECTS"
+      },
+      {
+        "level": "h3",
+        "text": "BRAIN"
+      },
+      {
+        "level": "h3",
+        "text": "CHATS"
+      },
+      {
+        "level": "h3",
+        "text": "DOCS"
+      },
+      {
+        "level": "h3",
+        "text": "CALENDAR"
+      },
+      {
+        "level": "h3",
+        "text": "SCHEDULING"
+      },
+      {
+        "level": "h2",
+        "text": "Application examples"
+      }
+    ],
+    "paragraphs": [
+      "Intelligence Product Solutions Learn Pricing Enterprise Get a Demo Login Sign Up ClickUp Brand Principles, assets and references.",
+      "Symbol Special-Use Cases Our logo can appear in black or white when necessary.",
+      "ClickUp Brain The identity of our intelligence layer.",
+      "Brain MAX The visual identity of the Brain MAX app.",
+      "In Context Our logo in real environments.",
+      "The gradients that shape the visual language of the brand.",
+      "The three typefaces that define the brand.",
+      "Used for captions and illustrations.",
+      "Reference these guidelines when using the ClickUp identity.",
+      "Don't use on colored background",
+      "Some partnerships may be approved for the creation of a ClickUp-partner logo lock-up.",
+      "Product screens The product experience, visualized."
+    ],
+    "links": [
+      "https://cdn.cookielaw.org",
+      "/terms/security-policy",
+      "/terms/privacy",
+      "/terms"
+    ],
+    "images": []
+  },
+  {
+    "route": "/research",
+    "status": 200,
+    "title": "Original Research and Data Studies by ClickUp",
+    "description": "",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "Workplace Productivity Research"
+      },
+      {
+        "level": "h2",
+        "text": "The Hidden Costs of Work Sprawl"
+      },
+      {
+        "level": "h2",
+        "text": "Chat Overload at Work"
+      },
+      {
+        "level": "h2",
+        "text": "The Reality of Meeting Inefficiency"
+      },
+      {
+        "level": "h2",
+        "text": "Why We Procrastinate at Work"
+      },
+      {
+        "level": "h2",
+        "text": "AI Agents in 2026"
+      },
+      {
+        "level": "h2",
+        "text": "The State of AI Maturity"
+      },
+      {
+        "level": "h3",
+        "text": "Adoption"
+      },
+      {
+        "level": "h3",
+        "text": "Measurement"
+      },
+      {
+        "level": "h3",
+        "text": "Fragmentation"
+      },
+      {
+        "level": "h3",
+        "text": "Governance"
+      },
+      {
+        "level": "h2",
+        "text": "How Voice-First Workflows Unlock Wellness"
+      },
+      {
+        "level": "h2",
+        "text": "According to a study by Forrester, ClickUp saves the average company over 30k hours per year."
+      },
+      {
+        "level": "h2",
+        "text": "The State of Productivity"
+      },
+      {
+        "level": "h3",
+        "text": "Disconnected Tools"
+      },
+      {
+        "level": "h3",
+        "text": "Fragmented Comms"
+      },
+      {
+        "level": "h3",
+        "text": "Data Silos"
+      },
+      {
+        "level": "h3",
+        "text": "Complex Workflow"
+      }
+    ],
+    "paragraphs": [
+      "Intelligence Product Solutions Learn Pricing Enterprise Get a Demo Login Sign Up Insights from ClickUp Workplace Productivity Research A centralized library of original workplace research on how modern teams use AI, run meetings, manage communication, juggle apps, and stay productive. Featured 2025 Research Study The Hidden Costs of Work Sprawl See the real price organizations pay for fragmented tools, scattered processes, and lost context. This flagship report exposes the silent productivity drain of Work Sprawl.",
+      "61% of knowledge workers say they spend more time managing work than actually doing it.",
+      "The average employee toggles between apps 1,200 times a day",
+      "54% of employees say the software stack at their company influenced their decision to quit or stay.",
+      "Companies lose an estimated $2.5 million per 1,000 employees every year due to inefficiency,",
+      "February 2026 Research Study Chat Overload at Work Half of knowledge workers report spending 2 or more hours a day managing chat, simply triaging the conversation around them. Read the Report January 2026 Research Study The Reality of Meeting Inefficiency Nearly 30% of meetings could be replaced with asynchronous work, yet teams still rely on real-time discussions Read the report February 2026 Research Study Why We Procrastinate at Work 42% describe feeling overwhelmed and defaulting to procrastination, as a recurring pattern in their work life. Read the report January 2026 Research Study AI Agents in 2026 40% of our respondents say that they are curious but still not sure what even counts as an “agent.” Read the study Featured 2025 Research Study The State of AI Maturity This report examines the current state of AI adoption, exposes the convergence gap holding organizations back, and provides a practical framework for moving from fragmented systems to Ambient AI.",
+      "Only 12% said AI is fully integrated and context-aware in their company.",
+      "47% of people said they don't measure AI's impact at all.",
+      "54% report scattered or mostly scattered work systems.",
+      "53% have no AI governance or only informal guidelines.",
+      "November 2025 Research Study How Voice-First Workflows Unlock Wellness 72% of workers experience typing-related discomfort that degrades performance Read the report According to a study by Forrester, ClickUp saves the average company over 30k hours per year. Get the study Feature 2024 Research Study The State of Productivity This report examines the current state of AI adoption, exposes the convergence gap holding organizations back, and provides a practical framework for moving from fragmented systems to Ambient AI.",
+      "Low performing teams are four times more likely to use 15 or more tools.",
+      "Only 26% of low performing teams believe their teams work collaboratively.",
+      "Low performing teams are five times more likely to lack central access to work details.",
+      "80% of low performing teams still struggle with busywork due to lack of automation."
+    ],
+    "links": [
+      "https://cdn.cookielaw.org",
+      "/terms/security-policy",
+      "/terms/privacy",
+      "/terms"
+    ],
+    "images": []
+  },
+  {
+    "route": "/community",
+    "status": 200,
+    "title": "Join ClickUp's Global Community | ClickUp™",
+    "description": "",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "Join our global community."
+      },
+      {
+        "level": "h2",
+        "text": "Help us make ClickUp even better."
+      },
+      {
+        "level": "h2",
+        "text": "Join the productivity conversation"
+      },
+      {
+        "level": "h3",
+        "text": "Facebook"
+      },
+      {
+        "level": "h3",
+        "text": "Reddit"
+      },
+      {
+        "level": "h3",
+        "text": "X.com"
+      },
+      {
+        "level": "h3",
+        "text": "LinkedIn"
+      },
+      {
+        "level": "h2",
+        "text": "Become a ClickUp champion."
+      },
+      {
+        "level": "h3",
+        "text": "Get verified."
+      },
+      {
+        "level": "h3",
+        "text": "Get certified."
+      },
+      {
+        "level": "h3",
+        "text": "Get paid."
+      },
+      {
+        "level": "h2",
+        "text": "Take your ClickUp skills to the next level."
+      },
+      {
+        "level": "h3",
+        "text": "Find quick answers."
+      },
+      {
+        "level": "h3",
+        "text": "Sharpen your skills."
+      },
+      {
+        "level": "h3",
+        "text": "Learn live."
+      },
+      {
+        "level": "h3",
+        "text": "Get hands on."
+      },
+      {
+        "level": "h3",
+        "text": "Build your own ClickUp apps."
+      },
+      {
+        "level": "h3",
+        "text": "Learn the latest in productivity."
+      },
+      {
+        "level": "h2",
+        "text": "Stay up-to-date on all things ClickUp."
+      },
+      {
+        "level": "h3",
+        "text": "Upcoming Events"
+      },
+      {
+        "level": "h3",
+        "text": "New Product Releases"
+      },
+      {
+        "level": "h2",
+        "text": "Partner with us or our consultants."
+      },
+      {
+        "level": "h3",
+        "text": "Partner Program"
+      },
+      {
+        "level": "h3",
+        "text": "Verified Consultants"
+      }
+    ],
+    "paragraphs": [
+      "Intelligence Product Solutions Learn Pricing Enterprise Get a Demo Login Sign Up Join our global community. If you love ClickUp, you're in the right place. See how you can deepen your knowledge, show off your skills, and connect with the wider productivity-community.",
+      "Share Your Ideas Help us make ClickUp even better. Have a great idea to improve the ClickUp experience? Share it with us on Canny! Submit Your Idea Get Social Join the productivity conversation Meet other ClickUp users on social media and share your voice. Facebook Connect with fellow ClickUppers. Reddit Share your use cases and ideas. X.com Keep up with the latest in productivity.",
+      "Choose from a host of approved ClickUp partners committed to your success—or even become one yourself."
+    ],
+    "links": [
+      "https://cdn.cookielaw.org",
+      "/terms/security-policy",
+      "/terms/privacy",
+      "/terms"
+    ],
+    "images": []
+  },
+  {
+    "route": "/import",
+    "status": 200,
+    "title": "Import anything into ClickUp™",
+    "description": "",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "Import any tool into ClickUp"
+      },
+      {
+        "level": "h2",
+        "text": "Import from Asana"
+      },
+      {
+        "level": "h2",
+        "text": "Import from Monday"
+      },
+      {
+        "level": "h2",
+        "text": "Import from Jira"
+      },
+      {
+        "level": "h2",
+        "text": "Import from Confluence"
+      },
+      {
+        "level": "h2",
+        "text": "Import from Trello"
+      },
+      {
+        "level": "h2",
+        "text": "Import from Todoist"
+      },
+      {
+        "level": "h2",
+        "text": "Import from Basecamp"
+      },
+      {
+        "level": "h2",
+        "text": "Import from Wrike"
+      },
+      {
+        "level": "h2",
+        "text": "Import from CSV or Excel"
+      },
+      {
+        "level": "h2",
+        "text": "Import from Notion"
+      }
+    ],
+    "paragraphs": [
+      "Intelligence Product Solutions Learn Pricing Enterprise Get a Demo Login Sign Up Import any tool into ClickUp Move away from your outdated PM software, in less than 60 seconds. For free.",
+      "Asana Monday Jira Confluence Trello Todoist Basecamp Wrike CSV Notion Asana Import from Asana In just a few simple steps, import any of your Asana projects into ClickUp! Map your projects to an existing Folder in ClickUp, or create a brand new Space.",
+      "Monday Import from Monday Bring any of your Monday.com boards into ClickUp in just a few simple steps! Map your boards to an existing Folder in ClickUp, or create a brand new Space.",
+      "Jira Import from Jira Say goodbye to 1999! Import your Jira projects into ClickUp. Include attachments and easily turn JIRA issue types into separate ClickUp Lists.",
+      "Confluence Import from Confluence Elevate the way you work and import your entire knowledge-base into ClickUp to access ClickUp's AI Knowledge Manager.",
+      "Trello Import from Trello Easily house your Trello boards as Spaces when you import into ClickUp. Create a brand new Space or Folder, or simply add you work into an existing area of your Workspace.",
+      "Todoist Import from Todoist Create a Space in ClickUp to quickly import your Todoist projects or simply map your work during your import to an existing Folder in your Workspace!",
+      "Basecamp Import from Basecamp Bring your projects out of the wilderness. Import Basecamp to-dos into your ClickUp Workspace quicker than you can say campfire.",
+      "Wrike Import from Wrike With a few clicks, import any of your Wrike spaces! We'll bring over all your tasks so you can say sayonara to having more than one place to manage your projects.",
+      "CSV Import from CSV or Excel Import as many columns you want in whatever order you want and easily map them into Lists in ClickUp. With a CSV import, you can quickly turn spreadsheets into action items!",
+      "Notion Import from Notion Bring everything into one place. Import your entire knowledge-base into ClickUp to access ClickUp's AI Knowledge Manager alongside all of your other work."
+    ],
+    "links": [
+      "https://cdn.cookielaw.org",
+      "/terms/security-policy",
+      "/terms/privacy",
+      "/terms"
+    ],
+    "images": []
+  },
+  {
+    "route": "/terms",
+    "status": 200,
+    "title": "ClickUp™ | Terms of Service",
+    "description": "",
+    "headings": [
+      {
+        "level": "h2",
+        "text": "Terms of Service"
+      }
+    ],
+    "paragraphs": [
+      "Intelligence Product Solutions Learn Pricing Enterprise Get a Demo Login Sign Up Terms of Service Privacy Policy Security Policy Cookie Policy Developer terms DPA Subprocessors ClickUp AI Additional Integration Manager Terms of Service These Terms of Service are effective as of June 27, 2025.",
+      "These Terms of Service (“Terms”) and all Policies listed on clickup.com/terms govern and apply to your use of the free and paid services, software and websites (the “Service(s)”) provided by Mango Technologies, Inc. DBA ClickUp (“ClickUp”, “we”, “our”, etc.), and any data, text, files, information, usernames, images, graphics, photos, profiles, audio and video clips, sounds, musical works, works of authorship, applications, links, created tasks and associated information, text, files and other content or materials (together, the “Content”) uploaded, downloaded, or appearing on our websites or applications.",
+      "If you’re using our Service on behalf of an organization or entity (“Organization”), then you are agreeing to these Terms on behalf of that Organization and you represent and warrant that you have the authority to bind the Organization to these Terms. In that case, “you” and “your” refers to that Organization.",
+      "Our Terms and Privacy Policy affect your legal rights and obligations. If you do not agree to be bound by all of these, please do not access or use our Service.",
+      "1. Your User Account. You will at all times be responsible for the following while using the Service:",
+      "1.1. Accurate Information. Providing accurate information when you create your ClickUp account;",
+      "1.2. Safeguarding of your Account. Safeguarding any passwords and for all activities that occur in your account; and",
+      "1.3. Security Notification. Immediately notifying ClickUp if you become aware of any breach of security or unauthorized use of your account.",
+      "1.4. Appropriate Permissions. You may never use another user’s account without permission.",
+      "1.5. Restrictions on Use. You may not disassemble, decompile, or reverse engineer the Service or attempt or assist anyone else to do so, unless such restriction is prohibited by law.",
+      "1.6. Human Intervention. Your account must be registered by a human. Accounts registered by \"bots\" or other automated methods are not permitted.",
+      "1.7. Age Restrictions. By registering for a ClickUp account, you represent and warrant that you are at least 16 years of age or older.",
+      "1.8. Unauthorized Use. You may not use the Service for any illegal or unauthorized purpose. You agree to comply with all laws, rules, and regulations (for example, federal, state, local and provincial) applicable to your use of the Service and your Content (defined below), including but not limited to copyright laws.",
+      "1.9. Fees Payable. In the event you have a paid account, in exchange and consideration for the Services, you will pay all applicable fees as they become due. This includes but is not limited to any additional fees for all add-ons, guest-types user roles or limited members, or overages. Fees for any overages may be billed in arrears. If such fees are being paid via credit card or other electronic means, you authorize us to charge such fees using your selected payment method. You are responsible for providing complete and accurate billing information to ClickUp. We may suspend or terminate your use of the Service if fees become past due. All fees are non-refundable except as required by law or as set forth in Section 1.14.",
+      "1.10. Taxes. You are responsible for all taxes (excluding taxes on our net income), and we will charge tax if required to do so by law. If you have any tax-exemptions which you would like applied to your invoice, you must provide proof of such exemption at the time of your purchase for it to apply.",
+      "1.11. Purchase Orders. If you require the use of a purchase order or purchase order number, you (a) must provide the purchase order number at the time of purchase; and (b) agree that any terms and conditions on your purchase order will not apply and are null and void.",
+      "1.12. Automatic Renewal. By default, customer accounts are set to automatically renew and we may automatically charge you for such renewal on or after the renewal date associated with your account unless you have cancelled the Service. For customers on an annual Services plan, you must provide us with notice of any downgrades or cancellations to your purchased Services (including but not limited to full cancellations of your account, reductions in user counts, changes to your Services packages, or the discontinuation of any add-ons or upgrades) at least thirty days prior to your Services renewal date or your Services will automatically renew for an additional twelve month period.",
+      "1.13. Revised Fees. We may revise the fees for the Service from time to time and will provide you with email notice of any changes in fees at least thirty (30) days prior to your Service renewal date.",
+      "1.14. Satisfaction Guarantee. ClickUp provides customers purchasing Services for the first time (or who are purchasing new products) with a satisfaction guarantee (“Satisfaction Guarantee”). Except as otherwise stated below, (a) if you are not satisfied with your initial purchase of ClickUp Services for any reason, simply contact us within thirty (30) days, and we will be happy to issue a full refund, and (b) in the event that you upgrade your Services plan or purchase new Services features (each, an “Upgraded Plan”), the Satisfaction Guarantee will apply during the first thirty (30) days after the purchase of the Upgraded Plan. The Satisfaction Guarantee does not apply to (a) Services initially purchased through or with the assistance of a ClickUp sales representative or reseller (or any associated Upgraded Plans); (b) renewals or expansions of previously purchased Services or Upgraded Plans, or; (c) instances where you have completed a pilot or trial period of the Services prior to initial purchase. If you exercise the Satisfaction Guarantee during the first thirty (30) days of your Upgraded Plan, we will revert your account to your prior plan and refund the cost difference between the prior plan and the Upgraded Plan. We reserve the right to reject any refund request or revoke refund privileges (on an individual basis) under this section if we determine abuse of this policy has occurred or where such request violates these Terms.",
+      "2.1. You must not change, modify, adapt, or alter the Service or change, modify, or alter another website so as to falsely imply that it is associated with the Service or with us.",
+      "2.2. You must not access our private API by means other than those expressly permitted by us.",
+      "2.3. You must not interfere or disrupt the Service or servers or networks connected to the Service, including by transmitting any worms, viruses, spyware, malware, or any other code of a destructive or disruptive nature. You may not inject content or code or otherwise alter or interfere with the way any of our pages is rendered or displayed in a user's browser or device.",
+      "2.4. You must not attempt to restrict another user from using or enjoying the Service and you must not encourage or facilitate violations of these Terms or any of our other Policies.",
+      "2.5. You agree that you will not copy, reproduce, republish, frame, download, transmit, modify, display, reverse engineer, sell, or participate in any sale of, rent, lease, loan, assign, distribute, license, sublicense, or exploit in any way, in whole or in part, Our Content, the Services, the Software, or any related software, except as expressly stated in these Terms.",
+      "2.6. Violation of these Terms may, in our sole discretion, result in termination of your account. Furthermore, we reserve the right to investigate and prosecute violations of any of these Terms to the fullest extent of the law. We may involve and cooperate with law enforcement authorities in prosecuting Users who violate the Terms. You acknowledge that we have no obligation to prescreen or monitor your access to or use of our Service or any information, materials or other content provided or made available through our Service, but have the right to do so. You hereby agree that we may, in the exercise of our sole discretion, remove or delete any data, accounts or other content that violates these Terms or that is otherwise objectionable.",
+      "2.7. If you elect to utilize any third-party application in connection with your use of the Service, by doing so you are consenting to your Content being shared with such third-party application. To understand how such third-party application providers utilize your Content and other information, you should review their privacy policies.",
+      "3.1. We may suspend or terminate your account(s) or cease providing you with all or part of our Services at any time without liability to you for any reason, including, but not limited to, if we reasonably believe: (i) you have violated these Terms, (ii) you create risk or possible legal exposure for us; (iii) you have a free account that has not had any activity (replies or logins) for sixty (60) days, or trial accounts without a payment method thirty (30) days after expiration, (iv) our provision of our Services to you is no longer commercially viable, or (v) your use of the Services is intended, in our sole discretion, to abuse the intended use of any trial offers, discount periods, promotional offerings, pilot or beta programs, or free forever offerings. We will make reasonable efforts to notify you through our Service, the next time you attempt to access your account, or by an email address or phone number you have provided us (if applicable).",
+      "3.2. Upon termination, all access rights, licenses, and/or other rights granted to you in these Terms will immediately cease. If we terminate your access to the Service, your Content and all other data will no longer be accessible through your account.",
+      "3.3. We reserve the right, in our sole discretion, to change these Terms and/or our Services offered from time to time (“Updated Terms”). Unless we make a change for legal or administrative reasons, we will provide reasonable advance notice before the Updated Terms become effective. You agree that we may notify you of the Updated Terms by posting them on the Service, and that your use of the Service after the effective date of the Updated Terms (or engaging in such other conduct as we may reasonably specify) constitutes your agreement to the Updated Terms. Therefore, you should review these Terms and any Updated Terms before using the Service. The Updated Terms will be effective as of the time of posting, or such later date as may be specified in the Updated Terms, and will apply to your use of the Service from that point forward. These Terms will govern any disputes arising before the effective date of the Updated Terms.",
+      "3.4. We reserve the right to refuse access to the Service to anyone for any reason at any time.",
+      "3.5. You hereby authorize us, directly or through third parties, to make any inquiries we consider necessary to validate your identity and/or authenticate your identity and account information. This may include asking you for further information and/or documentation about your account usage or identity, or requiring you to take steps to confirm ownership of your email address, wireless/cellular telephone number or financial instruments, and verifying your information against third party databases or through other sources. This process is for internal verification purposes. You further understand that we may charge a fee for this verification process.",
+      "3.6. We may, but have no obligation to, remove, edit, block, and/or monitor Content or accounts containing Content that we determine in our sole discretion violates these Terms.",
+      "3.7. You agree that you are responsible for all data charges you incur through use of the Service.",
+      "3.8. By creating an Account, you agree that the Services may send you informational and promotional text (SMS) messages as part of the normal business operation of your use of the Services. You may opt-out of receiving text (SMS) messages from us at any time by texting the word STOP to (650) 203-2403 from the mobile device receiving the messages. You acknowledge that opting out of receiving text (SMS) messages may impact your use of the Services.",
+      "3.9. We prohibit crawling, scraping, caching or otherwise accessing any content on the Service via automated means (except as may be the result of standard search engine protocols or technologies used by a search engine with our express consent).",
+      "3.10. In some cases, it is necessary for our employees, contractors, or agents to access your account and content in order to diagnose a problem. When you contact our support team, it is implied that you are allowing us to access your account if necessary, in order to be helpful. If you wish to receive assistance without granting permission to your account, please specify as much in your communication with our support team and those requests will be honored to the extent possible.",
+      "3.11. In connection with providing you the Service, we may transfer, store and process your Content in the U.S. or in any other country in which we or our agents maintain facilities. By using the Service, you consent to this transfer, processing and storage of your Content.",
+      "4.1. Definitions. For purposes of these Terms: (i) \"Content\" means any data, text, files, information, usernames, images, graphics, photos, profiles, audio and video clips, sounds, musical works, works of authorship, applications, links, created tasks and associated information, text, files and other content or materials; and (ii) \"User Content\" means any Content that Account holders (including you) provide to be made available through the Services. Content includes without limitation User Content.",
+      "4.2. ClickUp Content. Unless otherwise stated, all materials contained on or within the Services, including, but not limited to, text, graphics, images, code, illustrations, designs, icons, photographs, video clips, and written and other materials (collectively, \"ClickUp Content\"), as well as their selection and arrangement, are and at all times owned by ClickUp and protected by copyright, trademark, trade dress, patent, and/or other intellectual property laws, and unauthorized use of ClickUp Content may violate such laws and these Terms. Except as expressly provided in these Terms, we do not grant any express or implied rights to use ClickUp Content.",
+      "4.3. Restriction to Use of ClickUp Content and Intellectual Property. You agree that you will not copy, reproduce, republish, frame, download, transmit, modify, display, reverse engineer, sell, or participate in any sale of, rent, lease, loan, assign, distribute, license, sublicense, or exploit in any way, in whole or in part, ClickUp Content, the Services or any related software or Software as defined above, except as expressly stated in these Terms. You agree not to remove, alter, or obscure any copyright, trademark, service mark, or other proprietary rights notices incorporated in or accompanying the Services or ClickUp Content.",
+      "4.4. Rights in Customer Content. We claim no ownership rights over the Content submitted or created exclusively by you in your ClickUp Service account (“Customer Content”). As between you and ClickUp, any Customer Content that is your intellectual property shall remain yours. These Terms of Service do not grant us any licenses or rights to Customer Content except for the limited rights needed for us to provide the ClickUp Service to you.",
+      "4.5. Limited Use of Customer Content. Notwithstanding the foregoing, we may access Content to determine how we can improve our Service, and to determine customer satisfaction. Similarly, any reporting data we collect from your use of the ClickUp Service remains yours. By using the ClickUp Service you agree that we can use this data to provide the ClickUp Service to you, and you also agree that as long as the data is anonymized and does not identify you, we can combine this data with the anonymized data of other companies to provide benchmarking, public reports or to otherwise use it to provide the ClickUp Service.",
+      "4.6. Alerts and Notification. As part of the Services we provide, you may (if enabled) receive push notifications, text messages, alerts, emails, or other types of messages directly sent to you outside or inside the Services (\"Notifications\"). You have control over the Notifications settings, and can opt in or out of these Notifications through the Services (with the possible exception of infrequent, important service announcements and administrative messages).",
+      "4.7. Advertising. Some of the Service may be supported by advertising revenue and may display advertisements and promotions, and you hereby agree that we may place such advertising and promotions on the Service or on, about, or in conjunction with your Content. The manner, mode and extent of such advertising and promotions are subject to change without specific notice to you. You acknowledge that we may not always identify paid services, sponsored content, or commercial communications as such.",
+      "4.8. Your Representations and Warranties. You represent and warrant that: (i) you own the Content posted by you on or through the Service or otherwise have the right to grant the rights and licenses set forth in these Terms of Services; (ii) the posting and use of your Content on or through the Service does not violate, misappropriate, or infringe on the rights of any third party, including, without limitation, privacy rights, publicity rights, copyrights, trademark, and/or other intellectual property rights; (iii) you agree to pay for all royalties, fees, and any other monies owed by reason of Content you post on or through the Service; and (iv) you have the legal right and capacity to enter into these Terms of Service in your jurisdiction.",
+      "4.9. Trademarks. The ClickUp and Mango Technologies, Inc. name and logo are our trademarks, and may not be copied, imitated or used, in whole or in part, without our prior written permission. In addition, all page headers, custom graphics, button icons, and scripts are our service marks, trademarks, and/or trade dress, and may not be copied, imitated or used, in whole or in part, without prior written permission from us.",
+      "4.10. Service Availability and Backups. Although it is our intention for the Service to be available as much as possible, there will be occasions when the Service may be interrupted, including, without limitation, for scheduled maintenance or upgrades, for emergency repairs, for unscheduled downtime, for system and server failures, or due to failure of telecommunications links and/or equipment. Consequently, we encourage you to maintain your own backup of your Content. In other words, we are not a backup service and you agree that you will not rely on the Service for the purposes of Content backup or storage. We will not be liable to you for any modification, suspension, or discontinuation of the Services, or the loss of any Content. You also acknowledge that the Internet may be subject to breaches of security and that the submission of Content or other information may not be secure.",
+      "4.11. Content Responsibility. You agree that we are not responsible for, and do not endorse, Content posted within the Service. We do not have any obligation to prescreen, monitor, edit, or remove any Content. If your Content violates these Terms, you may bear legal responsibility for that Content.",
+      "4.12. Non-Confidentiality. Except as otherwise described in the Service's Privacy Policy, as between you and us, any Content will be non-confidential and nonproprietary and we will not be liable for any use or disclosure of Content. You acknowledge and agree that your relationship with us is not a confidential, fiduciary, or other type of special relationship, and that your decision to submit any Content does not place us in a position that is any different from the position held by members of the general public, including with regard to your Content. None of your Content will be subject to any obligation of confidence on our part, and we will not be liable for any use or disclosure of any Content you provide.",
+      "4.13. Access Rights. Subject to your agreement and continuing compliance with these Terms and any of our other relevant Policies, we grant you a non-exclusive, non-transferable, revocable access right to use the Service solely for its intended purposes. The access right granted herein does not include any right to: a. the distribution, public performance, or public display of Our Content; b. the modifying or otherwise making any derivative uses of the Services or Our Content, or any portion thereof; c. the use of any scraping, data mining, robots, or similar data gathering or extraction methods; d. the downloading of (other than page caching) any portion of the Services, Our Content, or any information contained therein, except as expressly permitted on the Services; e. access our API with an unauthorized or third-party client; or, f. any use of the Services or Our Content other than for their intended purposes."
+    ],
+    "links": [
+      "https://clickup.com/terms",
+      "https://cdn.cookielaw.org",
+      "https://clickup.com/terms/privacy",
+      "https://clickup.com/terms/security-policy",
+      "https://clickup.com/terms/cookies",
+      "https://clickup.com/terms/developer-terms",
+      "https://clickup.com/terms/dpa",
+      "https://clickup.com/terms/dpa/subprocessors",
+      "https://clickup.com/terms/ai",
+      "https://clickup.com/terms/integration-manager",
+      "http://clickup.com/terms",
+      "https://clickup.com/terms/prior",
+      "/terms/security-policy",
+      "/terms/privacy",
+      "/terms"
+    ],
+    "images": []
+  },
+  {
+    "route": "/terms/privacy",
+    "status": 200,
+    "title": "ClickUp™ | Privacy Policy",
+    "description": "",
+    "headings": [
+      {
+        "level": "h2",
+        "text": "Privacy Policy"
+      },
+      {
+        "level": "h3",
+        "text": "Scope of this Privacy Policy"
+      },
+      {
+        "level": "h3",
+        "text": "What Information do we Collect?"
+      },
+      {
+        "level": "h3",
+        "text": "Why do we Need your Personal Data?"
+      },
+      {
+        "level": "h3",
+        "text": "Where and when is information collected?"
+      },
+      {
+        "level": "h3",
+        "text": "Where will Data be Transferred?"
+      },
+      {
+        "level": "h3",
+        "text": "How Long will Data be Stored?"
+      },
+      {
+        "level": "h3",
+        "text": "Do we Collect Information from Children under 16 years of age?"
+      },
+      {
+        "level": "h3",
+        "text": "What do we do with the information we Collect?"
+      },
+      {
+        "level": "h3",
+        "text": "When do we Disclose Information to Third Parties?"
+      },
+      {
+        "level": "h3",
+        "text": "Could my Information be Transferred to other Countries?"
+      },
+      {
+        "level": "h3",
+        "text": "California Privacy Rights"
+      },
+      {
+        "level": "h3",
+        "text": "What Choices do I have regarding the Collection, Disclosure and Distribution of Personally Identifiable Information?"
+      },
+      {
+        "level": "h3",
+        "text": "Whom do I Contact if I have any Privacy Questions?"
+      }
+    ],
+    "paragraphs": [
+      "Intelligence Product Solutions Learn Pricing Enterprise Get a Demo Login Sign Up Privacy Policy Security Policy Cookie Policy Terms of Service Developer terms DPA Subprocessors ClickUp AI Additional Integration Manager Privacy Policy Effective as of: June 2, 2026",
+      "Your privacy is extremely important to us. To better protect you, we provide this notice explaining our online information practices and the choices you can make about the way your information is collected and used.",
+      "This Privacy Policy relates to information collected by Mango Technologies, Inc. DBA ClickUp (referred to in this Privacy Policy as \"ClickUp\" \"we\" or \"us\" or \"our\") through your use of our website and our Services, features, browser extensions, integrations, API, mobile or desktop applications, information available on our website or app, or when you otherwise interact with us (which are collectively referred to in this Privacy Policy as the \"ClickUp Service\").",
+      "If you do not agree to our use of your personal data in line with this policy, please do not use the ClickUp Services.",
+      "Please be aware that this Privacy Policy does not govern all the information ClickUp may process. Our commitment to customers and service providers is governed by a separate Data Protection Addendum . This Privacy Policy is also incorporated into and governed by our Terms of Use . Any capitalized words we use in this Privacy Policy that we haven't defined here will have the same meaning that they're given in our Terms of Use.",
+      "Our commitments to employees are governed by our internal employment policies.",
+      "In all instances we are committed to transparency with our customers, employees, and to protecting your data privacy.",
+      "You will be required to establish an account in order to take advantage of certain features of the ClickUp Service. If you wish to establish an account you will be required to provide us with information (including personally identifiable information and non-personally identifiable information). In addition, we may obtain your personally identifiable information from you if you identify yourself to us by sending us an e-mail with questions or comments.",
+      "Depending on your use of the ClickUp Service, we collect two types of information: personally identifiable information and non-personally identifiable information.",
+      "Personally identifiable information identifies you or can be used to identify or contact you. Examples of personally identifiable information may include your name, IP address, company name, job title, address, e-mail address, telephone number, and billing and credit card information.",
+      "Non-personally identifiable information is information, any single item of which, by itself, cannot be used to identify or contact you, which may include demographic information (such as age, profession, company industry, gender, current location, or zip code), IP addresses, browser types, domain names, and statistical data involving the use of the ClickUp Service. Certain non-personally identifiable information may be considered a part of your personally identifiable information if it were combined with other identifiers (for example, combining your zip code with your street address) in a way that enables you to be identified. But the same pieces of information may be considered non-personally identifiable information when they are taken alone or combined only with other non-personally identifiable information (for example, your account preferences).",
+      "We do not sell any data, including your personal data. We will only collect and process your personal data in accordance with applicable data protection and privacy laws. We need to collect and process certain personal data in order to provide you with access to ClickUp. If you registered with us, you will have been asked to check a tick box indicating your agreement to provide this data in order to access our services. This consent provides us with the legal basis we require under applicable law to process your data. You maintain the right to withdraw such consent at any time.",
+      "We collect information about you when you use our Services, such as browsing our websites and taking certain actions within the Services, including:",
+      "Your use of the Services: We keep track of certain information about you when you visit and interact with any of our Services. This information includes the features you use; the tasks, projects, teams and other links you click on; the type, size and filenames of attachments you upload to the Services; frequently used search terms; and how you interact with others on the Services. We also collect information about the teams and people you work with and how you interact with them, like who you collaborate and communicate with most frequently.",
+      "Device and Connection Information: We collect information about your computer, phone, tablet, or other devices you use to access the Services. This device information includes your connection type and settings when you install, access, update, or use our Services. We also collect information through your device about your operating system, browser type, IP address, URLs of referring/exit pages, device identifiers, and crash data. We use your IP address and/or country preference in order to approximate your location to provide you with a better Service experience. How much of this information we collect depends on the type and settings of the device you use to access the Services.",
+      "Cookies and Other Tracking Technologies: ClickUp and our third-party partners, such as our advertising and analytics partners, use cookies and other tracking technologies (e.g., web beacons, device identifiers and pixels) to provide functionality and to recognize you across different Services and devices. For more information, please see our Cookies and Tracking policy , which includes information on how to control or opt out of these cookies and tracking technologies.",
+      "Log files: We collect non-personally identifiable information through our Internet log files, which record data such as user IP addresses, browser types, domain names, and other anonymous statistical data involving the use of the ClickUp Service. This information may be used to analyze trends, to administer the ClickUp Service, to monitor the use of the ClickUp Service, and to gather general demographic information. We may link this information to personally identifiable information for these and other purposes, such as personalizing your experience on the ClickUp Service, and evaluating the ClickUp Service in general.",
+      "We receive information about you from other Service users, from third party services, and from our business and channel partners.",
+      "Other users of the Services: Other users of our Services may provide information about you when they submit content through the Services. For example, you may be mentioned by someone else on a task, or a team member may upload content about you to ClickUp. We also receive your email address from other Service users when they provide it in order to invite you to the Services. Similarly, an administrator may provide your contact information when they designate you as another administrator for a task, team or an Enterprise or Unlimited Account.",
+      "Other services you link to your account: We receive information about you when you or your administrator enable third-party apps or integrate or link a third-party service with our Services. For example, you or your administrator may also integrate our Services with other services you use, such as to allow you to access, store, share and edit certain content from a third-party through our Services. For example, you may authorize our Services to access and display files from a third-party document-sharing service within the Services interface. The information we receive when you link or integrate our Services with a third-party service depends on the settings, permissions and privacy policy controlled by that third-party service. You should always check the privacy settings and notices in these third-party services to understand what data may be disclosed to us or shared with our Services.",
+      "Other partners: We may receive information about you and your activities on and off the Services from third-party partners, such as advertising and market research partners who provide us with information about your interest in, and engagement with, our Services and online advertisements, or in cases where you give such third parties permission to share information with us or where the information is publicly available online or through your device or browser data.",
+      "ClickUp's use of information received, and ClickUp's transfer of information to any other app, from Google APIs will adhere to Google's API Services User Data Policy , including the Limited Use Requirements.",
+      "Under applicable data protection law (including GDPR), you have the following rights regarding your personal data:",
+      "To exercise any of these rights, contact us at support@clickup.com or by mail to 350 Tenth Ave 5th floor, San Diego, CA 92101.",
+      "Your data, including personal data that we collect from you, may be transferred to, stored at and processed by us and other third parties outside the country in which you reside, including, but not limited to the United States, where data protection and privacy regulations may not offer the same level of protection as in other parts of the world. By using our platform, you agree to this transfer, storing or processing subject to the terms of our Data Protection Addendum. We will take all steps reasonably necessary to ensure that your data is treated securely and in accordance with this policy. Except as otherwise provided in our Data Protection Addendum, your team's project and task data will never be transferred to third parties. The only data we share with third parties is for analytics, error tracking, and marketing.",
+      "We will only retain your personal data as long as reasonably required for you to use the Site/Application(s) and/or to provide you with the Services unless a longer retention period is required or permitted by law (for example, for regulatory purposes).",
+      "We are committed to protecting the privacy of children. The ClickUp Service is not designed for or directed to children under the age of 16. We do not collect personally identifiable information from any person we actually know is under the age of 16.",
+      "In general, we use the information collected to provide you with a great overall experience using the ClickUp Service, to help us understand who uses the ClickUp Service, for internal operations such as operating and improving the ClickUp Service, to contact you for customer service and billing purposes, and to facilitate the delivery of our advertising in some cases.",
+      "We use your information to send you a welcome e-mail after you create an account, when you are invited to ClickUp, or when you sign up for a demo, webinar or to receive our newsletter. We may also use your information to send other e-mail communication related to the ClickUp website and to give you the option to reactivate an inactive account. When required, we will always give you the option to unsubscribe in any email we send you.",
+      "We may also use the information gathered to perform statistical analysis of user behavior or to evaluate and improve the ClickUp Service. We may link some of this information to personally identifiable information for internal purposes or to improve your experience with the ClickUp Service.",
+      "Except as set forth in this Privacy Policy, the Cookie Policy , or the ClickUp Data Protection Addendum or as specifically authorized by you, we will not disclose any information to third parties outside of ClickUp.",
+      "We may disclose your information (including personally identifiable information) if we believe in good faith that we are required to do so in order to comply with an applicable statute, regulation, rule or law, a subpoena, a search warrant, a court or regulatory order, or other valid legal process. We may disclose personally identifiable information in special circumstances when we have reason to believe that disclosing this information is necessary to identify, contact, or bring legal action against someone who may be violating our Terms of Service, to detect fraud, or to protect the safety and/or security of our users, the ClickUp Service or the general public. We are subject to the investigatory and enforcement powers of the Federal Trade Commission (FTC).",
+      "We also may be required to disclose an individual's personal information in response to a lawful request by public authorities, including to meet national security or law enforcement requirements.",
+      "We may employ independent contractors, vendors and suppliers (collectively, \"Outside Contractors\") to provide specific services and products related to the ClickUp Service, such as hosting, credit card processing and fraud screening, and mailing list hosting for the ClickUp Service. In the course of providing products or services to us, these Outside Contractors may have access to information collected through the ClickUp Service, including your personally identifiable information. We require that these contractors agree to (1) protect the privacy of your personally identifiable information consistent with this Privacy Policy or the Data Protection Addendum and (2) not use or disclose your personally identifiable information for any purpose other than providing us with the products or services for which we contracted or as required by law. Please see our Data Protection Addendum for more information about subprocessors.",
+      "We reserve the right to transfer information to a third party in the event of a sale, merger or other transfer of all or substantially all of the assets of ClickUp or any of its Corporate Affiliates (as defined herein), or that portion of ClickUp or any of its Corporate Affiliates to which the Service relates, or in the event that we discontinue our business or file a petition or have filed against us a petition in bankruptcy, reorganization or similar proceeding, provided that the third party agrees to adhere to the terms of this Privacy Policy.",
+      "We may disclose information (including personally identifiable information) about you to our Corporate Affiliates. For purposes of this Privacy Policy, \"Corporate Affiliate\" means any person or entity which directly or indirectly controls, is controlled by or is under common control with ClickUp, whether by ownership or otherwise. Any information relating to you that we provide to our Corporate Affiliates will be treated by those Corporate Affiliates in accordance with the terms of this Privacy Policy.",
+      "The ClickUp Service may provide you with access to other websites and services. Please be aware that we are not responsible for the privacy practices of any websites or services other than the ClickUp Service. We encourage you to read the privacy policies or statements of each and every such website and service. This Privacy Policy applies solely to information collected by us through the ClickUp Service.",
+      "We take precautions to protect the security of your information. We have physical, electronic, and managerial procedures to help safeguard, prevent unauthorized access, maintain data security, and correctly use your information. However, neither people nor security systems are foolproof, including encryption systems. In addition, people can commit intentional crimes, make mistakes or fail to follow policies. If applicable law imposes any non-disclaimable duty to protect your personally identifiable information, you agree that intentional misconduct will be the standards used to measure our compliance with that duty. For more information about our policies and standards used to ensure security, please see our Security Policy .",
+      "Personally identifiable information collected on the ClickUp Service may be transferred from time to time to our offices or personnel, or to third parties, located throughout the world, and the ClickUp Service may be viewed and hosted anywhere in the world, including countries that may not have laws of general applicability regulating the use and transfer of such data. To the fullest extent allowed by applicable law, by using the ClickUp Service and submitting such information on it, you voluntarily consent to the trans-border transfer and hosting of such information. To the fullest extent allowed by applicable law, if you are a User accessing the ClickUp Service from a jurisdiction with laws or regulations governing personal data collection, use, and disclosure that differ from those of the United States, please be advised that all aspects of the ClickUp Service are governed by the internal laws of the United States and the State of California, USA, regardless of your location.",
+      "ClickUp complies with the California Consumer Privacy Act (referred to in this Privacy Policy as \"CCPA\") as amended by the California Privacy Rights Act (\"CPRA\") as set forth by the State of California. If the CCPA applies to your personal information this Privacy Policy provides you with information regarding how to receive information about our privacy practices, as well as request access to, and deletion of your personal information.",
+      "ClickUp does not sell the personal information we collect. We only share your personal information as described in this Privacy Policy. For detailed information about the personal information we have collected over the last 12 months, and the categories of sources of such information, please see the \"Information we collect automatically when you use the Services\" and \"Information we receive from other sources\" . We collect this information for business purposes set forth in the \"What do we do with the information we Collect?\" . We share this information with the categories of third parties as set forth in the \"When do we Disclose Information to Third Parties?\" Please note that we do use third-party cookies as further set forth in the \"Cookie Policy.\"",
+      "California consumers may make a request pursuant to their rights under the CCPA by contacting support@clickup.com . Upon receiving a request, we will verify your request using the information associated with the ClickUp Services, including your email address. Government identification may be required. Consumer can also designate an authorized agent to exercise these rights on the consumer's behalf.",
+      "Except as otherwise described in this Privacy Policy or in the Data Protection Addendum, we will only use personally identifiable information for the purposes described above, or as otherwise disclosed at the time we request such information from you. You must \"opt in\" and give us permission to use your personally identifiable information for any other purpose. You may also change your preference and \"opt out\" of receiving certain marketing communications from us by clicking the unsubscribe link included at the bottom of all such communications, by visiting clickup.com/remove , or by contacting us via email .",
+      "We may send you text messages (SMS/MMS) in connection with the ClickUp Service, including account verification, security alerts, and marketing or promotional communications where you have opted in to receive them. Message frequency varies. Message and data rates may apply. Text messaging originator opt-in data and consent will not be shared with any third parties, excluding aggregators and providers of the text messaging services used to deliver such messages.",
+      "The term \"Do Not Track\" refers to an HTTP header offered by certain web browsers to request that websites refrain from tracking the user. We take no action in response to Do Not Track requests.",
+      "The rights you have to request updates or corrections to the information ClickUp collects depend on your relationship with ClickUp.",
+      "Customers have the right to request the restriction of certain uses and disclosures of personally identifiable information as follows. You can contact us in order to (1) update or correct your personally identifiable information, (2) change your preferences with respect to communications and other information you receive from us, or (3) delete the personally identifiable information maintained about you in our systems (subject to the following paragraph), up to and including by deleting your team. Such updates, corrections, changes and deletions will have no effect on other information that we maintain, or information that we have provided to third parties in accordance with this Privacy Policy prior to such update, correction, change or deletion. To protect your privacy and security, we may take reasonable steps (such as requesting a unique password) to verify your identity before granting you profile access or making corrections. You are responsible for maintaining the secrecy of your unique password and account information at all times.",
+      "You should be aware that it is not technologically possible to remove each and every record of the information you have provided to us from our system. The need to back up our systems to protect information from inadvertent loss means that a copy of in a non-erasable form that will be difficult or impossible for us to locate. Promptly after receiving your request, all personal information stored in databases we actively use, and other readily searchable media will be updated, corrected, changed or deleted, as appropriate, as soon as and to the extent reasonably and technically practicable.",
+      "If you are an end user in a Workspace not owned by you and wish to update, delete, or receive any information we have about you, you may do so by contacting the organization who owns your ClickUp Workspace.",
+      "We may revise this Privacy Policy from time to time. We will not make changes that result in significant additional uses or disclosures of your personally identifiable information without notifying you of such changes via email. We may also make non-significant changes to this Privacy Policy that generally will not significantly affect our use of your personally identifiable information, for which an email is not required. We encourage you to check this page periodically for any changes. If any non-significant changes to this Privacy Policy are unacceptable to you, you must immediately contact us and, stop using the ClickUp Service until the issue is resolved. Your continued use of the ClickUp Service following the posting of non-significant changes to this Privacy Policy constitutes your acceptance of those changes."
+    ],
+    "links": [
+      "https://clickup.com/terms/privacy",
+      "https://cdn.cookielaw.org",
+      "https://clickup.com/terms/security-policy",
+      "https://clickup.com/terms/cookies",
+      "https://clickup.com/terms",
+      "https://clickup.com/terms/developer-terms",
+      "https://clickup.com/terms/dpa",
+      "https://clickup.com/terms/dpa/subprocessors",
+      "https://clickup.com/terms/ai",
+      "https://clickup.com/terms/integration-manager",
+      "/terms/dpa",
+      "/terms",
+      "/terms/cookies",
+      "https://developers.google.com/terms/api-services-user-data-policy#additional_requirements_for_specific_api_scopes",
+      "/terms/security-policy",
+      "/terms/privacy"
+    ],
+    "images": []
+  },
+  {
+    "route": "/terms/security-policy",
+    "status": 200,
+    "title": "ClickUp™ | Security Policy",
+    "description": "",
+    "headings": [
+      {
+        "level": "h2",
+        "text": "Security Policy"
+      },
+      {
+        "level": "h3",
+        "text": "1. Purpose, Scope, and Organization"
+      },
+      {
+        "level": "h3",
+        "text": "2. Personnel and Office Environment"
+      },
+      {
+        "level": "h3",
+        "text": "3. Personnel Identity and Access Management"
+      },
+      {
+        "level": "h3",
+        "text": "4. Provenance of Technology"
+      },
+      {
+        "level": "h3",
+        "text": "5. Data Classification and Processing"
+      },
+      {
+        "level": "h3",
+        "text": "6. Vulnerability and Incident Management"
+      },
+      {
+        "level": "h3",
+        "text": "7. Business Continuity and Disaster Recovery"
+      },
+      {
+        "level": "h2",
+        "text": "Questions about security or compliance?"
+      }
+    ],
+    "paragraphs": [
+      "Intelligence Product Solutions Learn Pricing Enterprise Get a Demo Login Sign Up Security Policy Privacy Policy Cookie Policy Terms of Service Developer terms DPA Subprocessors ClickUp AI Additional Integration Manager Security Policy ClickUp employs strict security standards and measures throughout the entire organization. Every team member is trained and kept up to date on the latest security protocols. We regularly undergo testing, training, and auditing of our practices and policies.",
+      "What is this document, why does it exist, what does it cover, and who is in charge of it?",
+      "This policy defines behavioral, process, technical, and governance controls pertaining to security at ClickUp that all personnel are required to implement in order to ensure the confidentiality, integrity, and availability of the ClickUp service and data (\"Policy\"). All personnel must review and be familiar with the rules and actions set forth below.",
+      "This Policy defines security requirements for:",
+      "all ClickUp employees, contractors, consultants and any other third parties providing services to ClickUp (\"personnel\"),",
+      "management of systems, both hardware and software and regardless of locale, used to create, maintain, store, access, process or transmit information on behalf of ClickUp, including all systems owned by ClickUp, connected to any network controlled by ClickUp, or used in service of ClickUp's business, including systems owned third party service providers, and",
+      "circumstances in which ClickUp has a legal, contractual, or fiduciary duty to protect data or resources in its custody.",
+      "In the event of a conflict, the more restrictive measures apply.",
+      "This Policy was created in close collaboration with and approved by ClickUp executives. At least annually, it is reviewed and modified as needed to ensure clarity, sufficiency of scope, concern for customer and personnel interests, and general responsiveness to the evolving security landscape and industry best practices.",
+      "The ClickUp security team oversees the implementation of this Policy, including",
+      "procurement, provisioning, maintenance, retirement, and reclamation of corporate computing resources,",
+      "all aspects of service development and operation related to security, privacy, access, reliability, and survivability,",
+      "ongoing risk assessment, vulnerability management, incident response, and",
+      "security-related human resources controls and personnel training.",
+      "The security team maintains a Risk Management Framework derived from NIST SP 800-39 - \"Managing Information Security Risk: Organization, Mission, and System View\" and NIST SP 800-30 - \"Guide for Conducting Risk Assessments\". Risk assessment exercises inform prioritization for ongoing improvements to ClickUp's security posture, which may include changes to this Policy itself.",
+      "Our Risk Management Framework incorporates the following:",
+      "Identification of relevant, potential threats.",
+      "A scheme for assessing the strength of implemented controls.",
+      "A scheme for assessing current risks and evaluating their severity.",
+      "A scheme for responding to risks.",
+      "What are ClickUp's expectations of its personnel and the workplace regarding systems and data?",
+      "ClickUp is committed to protecting its customers, personnel, partners, and the company from illegal or damaging actions by individuals, either knowingly or unknowingly in the context of its established employment culture of openness, trust, maturity, and integrity.",
+      "This section outlines expected personnel behaviors affecting security and the acceptable use of computer systems at ClickUp. These rules are in place to protect our personnel and ClickUp itself, in that inappropriate use may expose customers and partners to risks including malware, viruses, compromise of networked systems and services, and legal issues.",
+      "The first line of defense in data security is the informed behavior of personnel, who play a significant role in ensuring the security of all data, regardless of format. Such behaviors include those listed in this section as well as any additional requirements specified in the employee handbook, specific security processes, and other applicable codes of conduct.",
+      "All employees and contractors must complete the ClickUp security awareness and data handling training programs at least annually.",
+      "Unrecognized Persons and Visitors",
+      "It is the responsibility of all personnel to take positive action to maintain physical security. Challenge any unrecognized person present in a restricted office location. Any challenged person who does not respond appropriately should be immediately reported to supervisory staff and the security team. All visitors to ClickUp offices must be registered as such or accompanied by a ClickUp employee.",
+      "Personnel should maintain workspaces clear of sensitive or confidential material and take care to clear workspaces of such material at the end of each workday.",
+      "Unattended devices must be locked. All devices will have an automatic screen lock function set to automatically activate upon no more than fifteen minutes of inactivity.",
+      "Systems are to be used for business purposes in serving the interests of the company, and of our clients and partners in the course of normal business operations. Personnel are responsible for exercising good judgment regarding the reasonableness of personal use of systems. Only ClickUp-managed hardware and software is permitted to be connected to or installed on corporate equipment or networks and used to access ClickUp data. ClickUp-managed hardware and software includes those either owned by ClickUp or owned by ClickUp personnel but enrolled in a ClickUp device management system. Only software that has been approved for corporate use by ClickUp may be installed on corporate equipment. All personnel must read and understand the list of prohibited activities outlined in this Policy. Modifications or configuration changes are not permitted without explicit written consent by the ClickUp security team.",
+      "Removable Storage, No Backups, Use of Cloud Storage",
+      "Use of removable media such as USB drives is prohibited. Personnel may not configure work devices to make backups or copies of data outside corporate policies. Instead, personnel are expected to operate primarily \"in the cloud\" and treat local storage on computing devices as ephemeral. ClickUp data must be saved to company-approved secure cloud storage (e.g. Google Docs) to ensure that even in the event of a corporate device being lost, stolen, or damaged, such artifacts will be immediately recoverable on a replacement device.",
+      "The following activities are prohibited. Under certain conditions and with the explicit written consent of the security team, personnel may be exempted from certain of these restrictions during the course of their legitimate job responsibilities (e.g. planned penetration testing, systems administration staff may have a need to disable the network access of a host if that host is disrupting production services).",
+      "The list below is by no means exhaustive, but attempts to provide a framework for activities which fall into the category of unacceptable use.",
+      "Under no circumstances are personnel of ClickUp authorized to engage in any activity that is illegal under local, state, federal or international law while utilizing ClickUp-owned resources.",
+      "Violations of the rights of any person or company protected by copyright, trade secret, patent or other intellectual property, or similar laws or regulations including, but not limited to, the installation or distribution of \"pirated\" or other software products that are not appropriately licensed for use by ClickUp.",
+      "Violating or attempting to violate the terms of use or license agreement of any software product used by ClickUp is strictly prohibited.",
+      "Unauthorized copying of copyrighted material including, but not limited to, digitization and distribution of photographs from magazines, books or other copyrighted sources, copyrighted music, and the installation of any copyrighted software for which ClickUp or the end user does not have an active license is strictly prohibited.",
+      "Exporting software, technical information, encryption software or technology may result in a violation of international or regional export control laws. The appropriate management should be consulted prior to export of any material that is in question.",
+      "Revealing your account password to others or allowing use of your account by others. This includes colleagues, as well as family and other household members when work is being done at home.",
+      "Making fraudulent offers of products, items, or services originating from any ClickUp account.",
+      "Making statements about warranty, expressly or implied, unless it is a part of normal job duties and then only to the extent the warranties are consistent with ClickUp's authorized warranties.",
+      "Introduction of malicious programs into the network or server (e.g., viruses, worms, Trojan horses, e-mail bombs, etc.).",
+      "Effecting security breaches or disruptions of network communication. Security breaches include, but are not limited to, accessing data of which the employee is not an intended recipient or logging into a server or account that the employee is not expressly authorized to access. For purposes of this section, \"disruption\" includes, but is not limited to, network sniffing, ping floods, packet spoofing, denial of service, and forged routing information for malicious or unlawful purposes.",
+      "Except by or under the direct supervision of the security team, port scanning or security scanning, or other such software designed to exploit or find computer, software, or network vulnerabilities.",
+      "Executing any form of network monitoring which will intercept data not intended for the employee's host, unless this activity is a part of the employee's normal job/duty.",
+      "Circumventing user authentication or security of any host, network or account or attempting to break into an information resource or to bypass a security feature. This includes running password-cracking programs or sniffer programs, and attempting to circumvent file or other resource permissions.",
+      "Attempting to interfere with or deny service to any other user.",
+      "Providing information about, or lists of, ClickUp personnel to parties outside ClickUp.",
+      "Installation of software which installs or includes any form of malware, spyware, or adware as defined by the security team."
+    ],
+    "links": [
+      "https://clickup.com/terms/security-policy",
+      "https://cdn.cookielaw.org",
+      "https://clickup.com/terms/privacy",
+      "https://clickup.com/terms/cookies",
+      "https://clickup.com/terms",
+      "https://clickup.com/terms/developer-terms",
+      "https://clickup.com/terms/dpa",
+      "https://clickup.com/terms/dpa/subprocessors",
+      "https://clickup.com/terms/ai",
+      "https://clickup.com/terms/integration-manager",
+      "/terms/security-policy",
+      "/terms/privacy",
+      "/terms"
+    ],
+    "images": []
+  },
+  {
+    "route": "/terms/cookies",
+    "status": 200,
+    "title": "ClickUp™ | Cookies",
+    "description": "",
+    "headings": [
+      {
+        "level": "h2",
+        "text": "Cookie Policy"
+      },
+      {
+        "level": "h3",
+        "text": "What are cookies, web beacons, and similar technologies?"
+      },
+      {
+        "level": "h3",
+        "text": "What do we do with these technologies?"
+      },
+      {
+        "level": "h3",
+        "text": "Your options when it comes cookies, web beacons and similar technologies"
+      }
+    ],
+    "paragraphs": [
+      "Intelligence Product Solutions Learn Pricing Enterprise Get a Demo Login Sign Up Cookie Policy Privacy Policy Security Policy Terms of Service Developer terms DPA ClickUp AI Additional Integration Manager Cookie Policy Hi, we’re ClickUp. You’re probably here because you’re interested to know more about how we use cookies, web beacons and other similar technologies. As a part of our commitment to upholding a high standard of transparency in our Privacy Policy , we’ve created this guide to explain the tracking technologies we use on our sites.",
+      "Typically, there are two types of tracking technologies we might use on our sites:",
+      "Cookies : these aren’t the type you eat they’re actually a small data file sent from a server to your web browser or mobile device that is stored on your browser cache or mobile device. There are ways you can control your cookies preferences and set whether you want to accept or reject cookies (see what your options are below).",
+      "Clear gifs, web beacons, web bugs : These are tiny graphics with a unique identifier similar in function to cookies, and are used to track the movements of web users between pages and websites. Unlike cookies, which are cached on a user’s computer, clear gifs, web beacons and web bugs are embedded invisibly on web pages and are about the size of a single pixel.",
+      "We use these tracking technologies for a few general purposes like:",
+      "We might sometimes partner with third-party services who may use various tracking technologies to provide certain services or features on our sites, including targeted online marketing or relevant on-site messaging. These third-party services use cookies to anonymously collect data and allow them to recognize your computer or mobile device each time you visit any of our sites. No personally identifiable information is collected by these cookies. The anonymous data they collect is kept separate from the personal information about you as a user that we collect.",
+      "You can change your web browser’s settings to reflect your cookie preferences. Use these links to find out more information about cookie settings for these common browsers:",
+      "Also, you can opt out of third party advertising cookies at any time by visiting this page .",
+      "Just keep in mind that if you disable cookies, web beacons and similar technologies there might be some functionality that will not work or not operate correctly on our sites.",
+      "If you have any questions about our privacy practices, please contact our Privacy Agent ClickUp in writing at 350 Tenth Ave 5th floor, San Diego, CA 92101 or help@clickup.com."
+    ],
+    "links": [
+      "https://clickup.com/terms/cookies",
+      "https://cdn.cookielaw.org",
+      "https://clickup.com/terms/privacy",
+      "https://clickup.com/terms/security-policy",
+      "https://clickup.com/terms",
+      "https://clickup.com/terms/developer-terms",
+      "https://clickup.com/terms/dpa",
+      "https://clickup.com/terms/ai",
+      "https://clickup.com/terms/integration-manager",
+      "/terms/privacy",
+      "http://windows.microsoft.com/en-US/windows7/Block-enable-or-allow-cookies",
+      "https://support.mozilla.org/en-US/kb/cookies-information-websites-store-on-your-computer",
+      "/terms/security-policy",
+      "/terms"
+    ],
+    "images": []
+  },
+  {
+    "route": "/terms/accessibility",
+    "status": 403,
+    "title": "Let's get that fixed",
+    "description": "",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "Get the answer you were looking for."
+      },
+      {
+        "level": "h2",
+        "text": "In the meantime"
+      }
+    ],
+    "paragraphs": [
+      "Intelligence Product Solutions Learn Pricing Enterprise Get a Demo Login Sign Up Get the answer you were looking for. Describe what you were trying to do, and we'll surface the most relevant ClickUp guides — all in one place.",
+      "You'll see step-by-step ClickUp guidance pulled from our help center. No email required.",
+      "You may have been looking for one of the following:"
+    ],
+    "links": [
+      "https://cdn.cookielaw.org",
+      "/terms/security-policy",
+      "/terms/privacy",
+      "/terms"
+    ],
+    "images": []
+  },
+  {
+    "route": "/terms/data-protection-addendum",
+    "status": 403,
+    "title": "Let's get that fixed",
+    "description": "",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "Get the answer you were looking for."
+      },
+      {
+        "level": "h2",
+        "text": "In the meantime"
+      }
+    ],
+    "paragraphs": [
+      "Intelligence Product Solutions Learn Pricing Enterprise Get a Demo Login Sign Up Get the answer you were looking for. Describe what you were trying to do, and we'll surface the most relevant ClickUp guides — all in one place.",
+      "You'll see step-by-step ClickUp guidance pulled from our help center. No email required.",
+      "You may have been looking for one of the following:"
+    ],
+    "links": [
+      "https://cdn.cookielaw.org",
+      "/terms/security-policy",
+      "/terms/privacy",
+      "/terms"
+    ],
+    "images": []
   }
 ]

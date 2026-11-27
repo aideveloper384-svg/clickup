@@ -8,6 +8,8 @@ const collections = require('../src/data/collections');
 const core = require('../src/templates/core');
 const catalog = require('../src/templates/catalog');
 const { collectionPage } = require('../src/templates/collections');
+const comparisons = require('../src/data/comparisons');
+const { detailPage, comparisonPage } = require('../src/templates/details');
 
 const root = path.resolve(__dirname, '..');
 const dist = path.join(root, 'dist');
@@ -114,14 +116,20 @@ function build() {
     { route: '/videos/', type: 'videos', title: 'ClickUp’s Video Library', eyebrow: 'LEARN CLICKUP', description: 'A collection of videos to help you get started and customize your setup.', items: collections.videos, sourceUrl: 'https://clickup.com/videos' },
     { route: '/webinars/', type: 'webinars', title: 'Watch us build it, then go build yours.', eyebrow: 'CLICKUP WEBINARS', description: 'Live sessions and on-demand replays with ClickUp experts.', items: collections.webinars, sourceUrl: 'https://clickup.com/webinars' },
     { route: '/general-resources/guides-and-reports/', type: 'guides', title: 'ClickUp Guides & Playbooks', eyebrow: 'GUIDES & REPORTS', description: 'Actionable guides, playbooks, and productivity insights.', items: collections.guides, sourceUrl: 'https://clickup.com/general-resources/guides-and-reports' },
-    { route: '/partners/', type: 'partners', title: 'Connect with verified ClickUp partners', eyebrow: 'PARTNER DIRECTORY', description: 'Find consultants and solution partners who can help you unlock more value with ClickUp.', items: collections.partners, sourceUrl: 'https://clickup.com/partners' }
+    { route: '/partners/', type: 'partners', title: 'Connect with verified ClickUp partners', eyebrow: 'PARTNER DIRECTORY', description: 'Find consultants and solution partners who can help you unlock more value with ClickUp.', items: collections.partners, sourceUrl: 'https://clickup.com/partners' },
+    { route: '/resources/', type: 'resources', title: 'Learn, build, and get more done', eyebrow: 'CLICKUP RESOURCES', description: 'Explore articles, templates, videos, guides, and customer stories in one local resource library.', items: collections.resources, sourceUrl: 'https://clickup.com/blog' },
+    { route: '/compare/', type: 'comparisons', title: 'Why teams are switching to ClickUp', eyebrow: 'COMPARE CLICKUP', description: 'One converged platform for all your work, powered by context-aware AI across projects, knowledge, and communication.', items: comparisons, sourceUrl: 'https://clickup.com/compare' }
   ];
   for (const config of collectionConfigs) renderPage({ route: config.route, title: `${config.title} | ClickUp`, description: config.description, content: collectionPage(config) });
+  for (const [type, items] of Object.entries({ articles: collections.articles, templates: collections.templates, integrations: collections.integrations, customers: collections.customers })) {
+    for (const item of items) renderPage({ route: item.href, title: `${item.detail.sourceTitle || item.title}`, description: item.detail.description || item.description, content: detailPage(item, type, items) });
+  }
+  for (const page of comparisons) renderPage({ route: page.route, title: page.sourceTitle, description: page.description, content: comparisonPage(page, comparisons) });
   renderPage({ route: '/professional-services/', title: 'Professional Services | ClickUp', description: 'Hands-on onboarding, integration, consulting, and training help.', content: catalog.referenceLanding('/professional-services', { eyebrow: 'PROFESSIONAL SERVICES', icon: 'fa-graduation-cap' }) });
   renderPage({ route: '/support-services/', title: 'Support Services | ClickUp', description: 'Explore ClickUp support services.', content: catalog.referenceLanding('/support-services', { eyebrow: 'PREMIUM SUPPORT', icon: 'fa-headset' }) });
-  renderPage({ route: '/customers/cartoon-network/', title: 'Cartoon Network Customer Story | ClickUp™', description: 'How Cartoon Network doubles output in less time with ClickUp.', content: catalog.referenceLanding('/customers/cartoon-network', { eyebrow: 'CUSTOMER STORY', icon: 'fa-building' }) });
   renderPage({ route: '/v4/', title: 'ClickUp 4.0 | The Future of Work', description: 'Explore the next era of convergence in ClickUp 4.0.', content: catalog.referenceLanding('/v4', { eyebrow: 'NEW · CLICKUP 4.0', image: '/assets/images/Projects.png', icon: 'fa-wand-magic-sparkles' }) });
-  console.log(`Generated ${2 + 10 + features.length + aiPages.length + solutions.length - 1 + 2 + collectionConfigs.length + 3} pages in dist/.`);
+  renderPage({ route: '/brain/compare/', title: 'Brain² vs. ChatGPT, Claude & Gemini | ClickUp', description: 'Compare Brain² with general-purpose AI tools using verified current content.', content: catalog.referenceLanding('/brain/compare', { eyebrow: 'BRAIN² COMPARISON', image: '/assets/images/clickup-brain-2.png', icon: 'fa-brain' }) });
+  console.log('Static pages generated in dist/.');
 }
 
 module.exports = { build, renderPage, escapeHtml, linkAttributes, copyDirectory, root, dist };

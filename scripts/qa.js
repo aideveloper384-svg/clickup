@@ -122,11 +122,18 @@ async function checkInteractions(browser) {
 
   await page.goto(`${base}/templates/?team=Marketing`, { waitUntil: 'domcontentloaded' });
   checks.templateQueryFilter = (await page.locator('[data-collection-item]:visible').count()) === 1;
+  await page.locator('[data-collection-item]:visible a').click();
+  checks.templateDetailLink = page.url().includes('/templates/integrated-campaigns-t-901104575506/') && (await page.locator('h1').count()) === 1;
+  await page.goto(`${base}/templates/`, { waitUntil: 'domcontentloaded' });
   await page.locator('[data-search-input]').fill('no-such-template'); checks.collectionEmpty = await page.locator('[data-empty-state]').isVisible();
+  await page.goto(`${base}/blog/`, { waitUntil: 'domcontentloaded' });
+  await page.locator('[data-collection-item] a').first().click(); checks.articleDetailLink = page.url().includes('/blog/brain-2-launch/');
+  await page.goto(`${base}/compare/monday-vs-clickup/`, { waitUntil: 'domcontentloaded' });
+  const comparisonFaq = page.locator('[data-accordion-button]').first(); await comparisonFaq.click(); checks.comparisonFaq = await comparisonFaq.getAttribute('aria-expanded') === 'true';
 
   const response = await page.goto(`${base}/route-that-does-not-exist/`, { waitUntil: 'domcontentloaded' }); checks.notFound = response.status() === 404 && (await page.locator('h1').count()) === 1;
   await page.emulateMedia({ reducedMotion: 'reduce' }); await page.goto(`${base}/`, { waitUntil: 'domcontentloaded' });
-  checks.reducedMotion = await page.locator('video[autoplay]').evaluateAll(videos => videos.every(video => video.paused));
+  checks.reducedMotion = (await page.locator('video').count()) > 0 && await page.locator('video').evaluateAll(videos => videos.every(video => video.paused));
   await page.close();
   return checks;
 }
