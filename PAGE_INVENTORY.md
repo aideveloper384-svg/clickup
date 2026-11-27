@@ -165,7 +165,7 @@ These are not separate public `clickup.com` marketing page types and will not be
 | LinkedIn, Facebook, Instagram, X | Official ClickUp social profiles | Footer | Verified current official profiles and linked |
 | ClickUp MCP / API | https://developer.clickup.com/ | Integrations | Implemented as a real external destination |
 
-## Verification batches and exact remaining-work checklist
+## Verification batches and completion checklist
 
 - [x] Inspect source HTML, input/generated CSS, Tailwind config, scripts, redirects, local images/logos/fonts, and assets.
 - [x] Run untouched homepage and capture/inspect 1440 px and 375 px baseline screenshots.
@@ -186,6 +186,8 @@ Batch 5 evidence is in `qa/batch5/`. All 165 routes passed four-width, direct-re
 - [x] Batch 6: implement company/legal/remaining footer pages and external links; verify legal source labels and cookie preferences.
 
 Batch 6 evidence is in `qa/batch6/`. All 185 routes passed with zero missing internal links, route failures, or interaction failures. Cookie storage, contact/demo success, focus, outside-click, mobile close, and reduced-motion checks passed. Screenshot review fixed brand asset/contrast issues and a 375 px subprocessors overflow. Accessibility content is explicitly project-specific because the reference URL returned 404.
-- [ ] Batch 7: clean-install build, crawl every local link, open every inventoried local route directly, check one `h1`, overflow at all four widths, keyboard controls, reduced motion, console and failed assets, and inspect representative screenshots for every template.
-- [ ] Update README with installation, real development server, build, preview, routing, content updates, collection generation, and known limitations.
-- [ ] Produce final QA summary with tested routes and any genuinely blocked items. Do not call the replica complete while any required batch remains unchecked.
+- [x] Batch 7: clean-install build, crawl every local link, open every inventoried local route directly, check one `h1`, overflow at all four widths, keyboard controls, reduced motion, console and failed assets, and inspect representative screenshots for every template.
+- [x] Update README with installation, real development server, build, preview, routing, content updates, collection generation, and known limitations.
+- [x] Produce final QA summary with tested routes and any genuinely blocked items.
+
+Final evidence is in `qa/final/` (ignored by Git). The clean `npm ci` and production build passed. All 185 routes and 32 interaction checks passed with zero route failures, missing internal links, console errors, failed responses, overflow, empty links, or invalid rendered text. The README contains the grouped route-level QA summary. No inventoried local route remains blocked; reference/scope limitations remain explicitly documented.

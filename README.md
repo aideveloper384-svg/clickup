@@ -129,3 +129,65 @@ The local JSON snapshots make the build reproducible and document what was check
 - Help Center, University, developer documentation, status, social sites, app stores, and other third-party services remain real external destinations.
 - ClickUp branding and assets are used for the requested replica. No commercially reusable rights or trademark permissions are implied.
 - Automated browser checks and screenshot review do not replace a full manual audit with screen readers and other assistive technologies.
+
+## Final QA summary
+
+Final clean-install acceptance run completed on 2026-11-26.
+
+- `npm ci` and the production build passed.
+- All **185 generated routes** loaded directly and refreshed successfully at 375, 768, 1024, and 1440 pixels.
+- All **32 interaction checks** passed, including navigation, forms, pricing, filters, FAQs, carousel, local details, cookie preferences, focus, reduced motion, aliases, and 404 behavior.
+- Zero missing internal links, browser console errors, failed asset responses, horizontal page overflow, empty links, or invalid rendered text remained.
+- Desktop and mobile screenshots were captured for every route; representative screenshots for every template and the baseline homepage were visually inspected.
+- The real development server returned 200 for homepage/direct routes and 404 for an unknown route. Alias redirects also passed.
+- `npm audit --omit=dev` reported zero production vulnerabilities. The full audit reports nine development-tooling advisories.
+
+### Tested routes
+
+Every route below was included in the final passing run:
+
+- **Home (1):** `/`
+- **about (1):** `/about/`
+- **ai-solutions (5):** `/ai-solutions/agile-execution/`, `/ai-solutions/campaign-execution/`, `/ai-solutions/certified-agents/`, `/ai-solutions/project-execution/`, `/ai-solutions/strategic-initiatives-execution/`
+- **blog (13):** `/blog/`, `/blog/ai-maturity-from-pilots-to-scale/`, `/blog/ai-powered-project-execution/`, `/blog/ai-super-agents-improve-project-management/`, `/blog/ai-team-morale-monitoring/`, `/blog/automation-examples/`, `/blog/brain-2-launch/`, `/blog/context-switching/`, `/blog/how-clickup-marketing-team-uses-clickup/`, `/blog/project-management-spreadsheet/`, `/blog/project-management-vs-task-management-difference/`, `/blog/roi-consolidating-apps-clickup-accelerator/`, `/blog/why-smart-teams-make-worse-decisions-as-they-scale/`
+- **brain (18):** `/brain/`, `/brain/agents/`, `/brain/ai-notetaker/`, `/brain/ambient-agents/`, `/brain/artifacts/`, `/brain/browser-automation/`, `/brain/cloud-agents/`, `/brain/compare/`, `/brain/context-engine/`, `/brain/creative-studio/`, `/brain/custom-apps/`, `/brain/enterprise-search/`, `/brain/max/`, `/brain/projects/`, `/brain/skills/`, `/brain/subagents/`, `/brain/voice/`, `/brain/workflows/`
+- **brand (1):** `/brand/`
+- **careers (1):** `/careers/`
+- **community (1):** `/community/`
+- **companies (1):** `/companies/small-business-suite/`
+- **compare (28):** `/compare/`, `/compare/airtable-vs-clickup/`, `/compare/akiflow-vs-clickup/`, `/compare/asana-vs-clickup/`, `/compare/asana-vs-jira/`, `/compare/asana-vs-todoist/`, `/compare/asana-vs-trello/`, `/compare/basecamp-vs-clickup/`, `/compare/coda-alternative/`, `/compare/glean-vs-clickup/`, `/compare/google-workspace-vs-clickup/`, `/compare/jira-vs-clickup/`, `/compare/lark-vs-clickup/`, `/compare/microsoft-project-vs-clickup/`, `/compare/microsoft-teams-vs-clickup/`, `/compare/monday-vs-clickup/`, `/compare/motion-vs-clickup/`, `/compare/notion-vs-clickup/`, `/compare/slack-vs-clickup/`, `/compare/smartsheet-vs-clickup/`, `/compare/sunsama-vs-clickup/`, `/compare/teamwork-vs-clickup/`, `/compare/todoist-vs-clickup/`, `/compare/trello-vs-clickup/`, `/compare/vs/microsoft-teams/`, `/compare/vs/salesforce-sales-cloud/`, `/compare/vs/servicenow-customer-service-management/`, `/compare/wrike-vs-clickup/`
+- **contact (1):** `/contact/contact-sales/`
+- **customers (9):** `/customers/`, `/customers/bell-direct/`, `/customers/cartoon-network/`, `/customers/finastra/`, `/customers/lids/`, `/customers/miami-university/`, `/customers/ovative-group/`, `/customers/seismic/`, `/customers/vaynerx/`
+- **download (1):** `/download/`
+- **events (1):** `/events/`
+- **features (23):** `/features/`, `/features/automations/`, `/features/calendar/`, `/features/chat/`, `/features/clips/`, `/features/dashboards/`, `/features/docs/`, `/features/forms/`, `/features/gantt-chart-view/`, `/features/goals/`, `/features/inbox/`, `/features/kanban-board/`, `/features/knowledge-management/`, `/features/mind-maps/`, `/features/notepad/`, `/features/project-time-tracking/`, `/features/scheduling/`, `/features/sheets/`, `/features/sprints/`, `/features/sync-up/`, `/features/tasks/`, `/features/views/`, `/features/whiteboards/`
+- **general-resources (1):** `/general-resources/guides-and-reports/`
+- **import (1):** `/import/`
+- **industries (1):** `/industries/`
+- **integrations (26):** `/integrations/`, `/integrations/bitbucket/`, `/integrations/box-cloud-storage/`, `/integrations/cloud-storage-google-drive/`, `/integrations/dropbox-cloud-storage/`, `/integrations/everhour/`, `/integrations/front/`, `/integrations/github/`, `/integrations/gitlab/`, `/integrations/google-calendar-task-sync/`, `/integrations/hangouts-chat/`, `/integrations/harvest/`, `/integrations/hubspot/`, `/integrations/intercom/`, `/integrations/make/`, `/integrations/microsoft-teams/`, `/integrations/onedrive-cloud-storage/`, `/integrations/outlook/`, `/integrations/sentry/`, `/integrations/slack/`, `/integrations/timedoctor/`, `/integrations/toggl/`, `/integrations/unito/`, `/integrations/webhooks/`, `/integrations/zendesk/`, `/integrations/zoom/`
+- **login (1):** `/login/`
+- **on-demand-demo (1):** `/on-demand-demo/`
+- **p (2):** `/p/task-management-software/government/`, `/p/task-management-software/retail-chains/`
+- **partners (2):** `/partners/`, `/partners/affiliates/`
+- **plans (1):** `/plans/enterprise/`
+- **press (1):** `/press/`
+- **pricing (1):** `/pricing/`
+- **professional-services (1):** `/professional-services/`
+- **research (1):** `/research/`
+- **resources (1):** `/resources/`
+- **reviews (1):** `/reviews/`
+- **signup (1):** `/signup/`
+- **solutions (1):** `/solutions/process-miner/`
+- **support-services (1):** `/support-services/`
+- **teams (17):** `/teams/`, `/teams/construction/`, `/teams/creative-agencies/`, `/teams/design/`, `/teams/education/`, `/teams/health/`, `/teams/human-resources/`, `/teams/it-pmo/`, `/teams/marketing/`, `/teams/non-profit/`, `/teams/operations/`, `/teams/personal/`, `/teams/project-management/`, `/teams/remote-work/`, `/teams/sales/`, `/teams/software/`, `/teams/startup/`
+- **templates (5):** `/templates/`, `/templates/agency-management-t-90100000747/`, `/templates/agile-scrum-management-t-48349780/`, `/templates/executive-meeting-template-t-900902792580/`, `/templates/integrated-campaigns-t-901104575506/`
+- **terms (10):** `/terms/`, `/terms/accessibility/`, `/terms/ai/`, `/terms/cookies/`, `/terms/developer-terms/`, `/terms/dpa/`, `/terms/dpa/subprocessors/`, `/terms/integration-manager/`, `/terms/privacy/`, `/terms/security-policy/`
+- **v4 (1):** `/v4/`
+- **videos (1):** `/videos/`
+- **webinars (1):** `/webinars/`
+
+Also verified: `/enterprise/`, `/contact-sales/`, and `/solutions/` aliases; unmatched URLs return the custom 404 page with HTTP 404.
+
+### Blocked items
+
+No inventoried local implementation route is blocked. Reference and scope limitations are listed above, including the representative collection previews, external services, the local-only Resources aggregate, and the reference 404 for ClickUp’s accessibility URL.
