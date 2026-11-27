@@ -118,11 +118,11 @@ Reference checked on 2026-11-26 against the public [ClickUp website](https://cli
 | Comparison index | https://clickup.com/compare | `/compare/` | Product/footer | P1 | Verified comparison overview and comparison links | Comparison selection/links | Verified comparison imagery | Pending |
 | Comparison detail type | `https://clickup.com/compare/...` | `/compare/{slug}/` (preserve nested `/compare/vs/...` where applicable) | Compare cards/footer | P1 | Reusable overview, capability table, FAQ, CTA; no unverified competitor claims | Accessible FAQs | Shared/reference imagery | Pending |
 | Import | https://clickup.com/import | `/import/` | Footer | P1/P2 | Supported import guidance and CTA | Working related links | Shared icons | Pending |
-| ClickUp 4.0 | https://clickup.com/v4 | `/v4/` | Homepage promo | P1 | Standard sections based on verified reference | Standard interactions | Reference imagery | Pending |
-| AI execution solution type | `https://clickup.com/ai-solutions/...` | `/ai-solutions/{slug}/` | Homepage use-case CTAs | P1 | Standard sections for project/campaign/agile/strategic execution | Standard interactions | Reference imagery | Pending |
-| Design team | https://clickup.com/teams/design | `/teams/design/` | Homepage use-case CTA | P1 | Standard sections | Standard interactions | Verified solution imagery | Pending |
-| Personal/task management | Linked from Teams reference | `/teams/personal/` | Teams index | P1 | Standard sections | Standard interactions | Verified solution imagery | Pending |
-| Remote teams | Linked from Teams reference | `/teams/remote-teams/` | Teams index | P1 | Standard sections | Standard interactions | Verified solution imagery | Pending |
+| ClickUp 4.0 | https://clickup.com/v4 | `/v4/` | Homepage promo | P1 | Standard sections based on verified reference | Standard interactions | Reference imagery | Implemented and four-viewport/browser QA passed |
+| AI execution solution type | `https://clickup.com/ai-solutions/...` | `/ai-solutions/{slug}/` | Homepage use-case CTAs | P1 | Standard sections for project/campaign/agile/strategic execution | Standard interactions | Reference imagery | Four current execution routes implemented and QA passed |
+| Design team | https://clickup.com/teams/design | `/teams/design/` | Homepage use-case CTA | P1 | Standard sections | Standard interactions | Verified solution imagery | Implemented and QA passed |
+| Personal/task management | https://clickup.com/teams/personal | `/teams/personal/` | Teams index | P1 | Standard sections | Standard interactions | Verified solution imagery | Implemented and QA passed |
+| Remote teams | https://clickup.com/teams/remote-work | `/teams/remote-work/` | Teams index | P1 | Standard sections | Standard interactions | Verified solution imagery | Implemented at current verified route; QA passed |
 
 ## P2 — company, support, and legal destinations
 
@@ -173,7 +173,9 @@ Batch 2 evidence is in `qa/batch2/` (ignored by Git). The 1024 px header overflo
 - [x] Batch 3: implemented every P0 route and alias; verified pricing toggle values, forms, navigation, 404 behavior, routes, four viewports, console/network, and screenshots.
 
 Batch 3 evidence is in `qa/batch3/` (ignored by Git). All 80 generated routes passed direct load and refresh, one-h1, four-width overflow, empty-link, console, and failed-request checks. Pricing monthly/yearly, FAQs, carousel, tabs, dropdown keyboard behavior, mobile nesting/Escape, login/signup/contact validation and demo success, template query filtering, empty states, and reduced motion passed. The 28 pending internal links belong to later comparison/company/legal batches.
-- [ ] Batch 4: implement P1 feature/solution pages from structured data; verify routes/interactions/viewports/console/network/screenshots; update statuses and commit.
+- [x] Batch 4: implement P1 feature/solution pages from structured data; verify routes/interactions/viewports/console/network/screenshots.
+
+Batch 4 evidence is in `qa/batch4/`. All 87 routes passed, including Personal, Remote Work, four AI execution suites, and ClickUp 4.0. Screenshot inspection caught and fixed an object-to-string template bug; the final rerun also rejected invalid rendered text and passed with zero route/interaction failures.
 - [ ] Batch 5: implement resource indexes and generated template/integration/customer/blog/comparison detail routes; verify search/filter/empty states and direct detail refreshes; update statuses and commit.
 - [ ] Batch 6: implement company/legal/remaining footer pages and external links; verify legal source labels and cookie preferences; update statuses and commit.
 - [ ] Batch 7: clean-install build, crawl every local link, open every inventoried local route directly, check one `h1`, overflow at all four widths, keyboard controls, reduced motion, console and failed assets, and inspect representative screenshots for every template.
